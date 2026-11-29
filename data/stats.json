@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T20:18:14.740372+00:00",
+ "updated": "2026-11-29T07:41:00.569734+00:00",
  "competitions": {
   "EPL": {
    "name": "프리미어리그",
@@ -362,17 +362,6 @@
     },
     {
      "pos": 2,
-     "team": "Real Madrid",
-     "crest": "https://crests.football-data.org/86.png",
-     "played": 14,
-     "won": 11,
-     "draw": 1,
-     "lost": 2,
-     "gd": 22,
-     "pts": 34
-    },
-    {
-     "pos": 3,
      "team": "Atleti",
      "crest": "https://crests.football-data.org/78.png",
      "played": 14,
@@ -381,6 +370,17 @@
      "lost": 2,
      "gd": 17,
      "pts": 34
+    },
+    {
+     "pos": 3,
+     "team": "Real Madrid",
+     "crest": "https://crests.football-data.org/86.png",
+     "played": 14,
+     "won": 11,
+     "draw": 0,
+     "lost": 3,
+     "gd": 21,
+     "pts": 33
     },
     {
      "pos": 4,
@@ -428,6 +428,17 @@
     },
     {
      "pos": 8,
+     "team": "Alavés",
+     "crest": "https://crests.football-data.org/263.png",
+     "played": 14,
+     "won": 5,
+     "draw": 4,
+     "lost": 5,
+     "gd": 1,
+     "pts": 19
+    },
+    {
+     "pos": 9,
      "team": "Sevilla FC",
      "crest": "https://crests.football-data.org/559.png",
      "played": 13,
@@ -436,17 +447,6 @@
      "lost": 4,
      "gd": -2,
      "pts": 19
-    },
-    {
-     "pos": 9,
-     "team": "Alavés",
-     "crest": "https://crests.football-data.org/263.png",
-     "played": 14,
-     "won": 4,
-     "draw": 5,
-     "lost": 5,
-     "gd": 0,
-     "pts": 17
     },
     {
      "pos": 10,
@@ -573,6 +573,13 @@
    "results": [
     {
      "date": "2026-11-28",
+     "home": "Real Madrid",
+     "away": "Alavés",
+     "hs": 1,
+     "as": 2
+    },
+    {
+     "date": "2026-11-28",
      "home": "Elche",
      "away": "Atleti",
      "hs": 2,
@@ -619,13 +626,6 @@
      "away": "Málaga",
      "hs": 1,
      "as": 0
-    },
-    {
-     "date": "2026-11-22",
-     "home": "Santander",
-     "away": "Real Sociedad",
-     "hs": 3,
-     "as": 2
     }
    ],
    "scorers": [
@@ -638,7 +638,7 @@
     {
      "name": "Kylian Mbappé",
      "team": "Real Madrid",
-     "goals": 13,
+     "goals": 14,
      "assists": 3
     },
     {
@@ -707,6 +707,17 @@
     },
     {
      "pos": 2,
+     "team": "Inter",
+     "crest": "https://crests.football-data.org/108.png",
+     "played": 13,
+     "won": 10,
+     "draw": 2,
+     "lost": 1,
+     "gd": 19,
+     "pts": 32
+    },
+    {
+     "pos": 3,
      "team": "Roma",
      "crest": "https://crests.football-data.org/100.png",
      "played": 12,
@@ -714,17 +725,6 @@
      "draw": 3,
      "lost": 0,
      "gd": 25,
-     "pts": 30
-    },
-    {
-     "pos": 3,
-     "team": "Inter",
-     "crest": "https://crests.football-data.org/108.png",
-     "played": 13,
-     "won": 9,
-     "draw": 3,
-     "lost": 1,
-     "gd": 15,
      "pts": 30
     },
     {
@@ -799,10 +799,10 @@
      "crest": "https://crests.football-data.org/107.png",
      "played": 13,
      "won": 5,
-     "draw": 2,
-     "lost": 6,
-     "gd": -3,
-     "pts": 17
+     "draw": 1,
+     "lost": 7,
+     "gd": -7,
+     "pts": 16
     },
     {
      "pos": 11,
@@ -918,6 +918,13 @@
    "results": [
     {
      "date": "2026-11-28",
+     "home": "Inter",
+     "away": "Genoa",
+     "hs": 4,
+     "as": 0
+    },
+    {
+     "date": "2026-11-28",
      "home": "Torino",
      "away": "Lazio",
      "hs": 1,
@@ -964,13 +971,6 @@
      "away": "Genoa",
      "hs": 0,
      "as": 2
-    },
-    {
-     "date": "2026-11-22",
-     "home": "Bologna",
-     "away": "Udinese",
-     "hs": 1,
-     "as": 1
     }
    ],
    "scorers": [
@@ -991,6 +991,12 @@
      "team": "Frosinone",
      "goals": 8,
      "assists": 0
+    },
+    {
+     "name": "Marcus Thuram-Ulien",
+     "team": "Inter",
+     "goals": 8,
+     "assists": 3
     },
     {
      "name": "Nikola Krstović",
@@ -1015,12 +1021,6 @@
      "team": "Genoa",
      "goals": 6,
      "assists": 1
-    },
-    {
-     "name": "Marcus Thuram-Ulien",
-     "team": "Inter",
-     "goals": 6,
-     "assists": 3
     },
     {
      "name": "Tijjani Noslin",
@@ -1367,11 +1367,11 @@
      "team": "PSG",
      "crest": "https://crests.football-data.org/524.png",
      "played": 12,
-     "won": 8,
-     "draw": 3,
+     "won": 9,
+     "draw": 2,
      "lost": 1,
-     "gd": 13,
-     "pts": 27
+     "gd": 15,
+     "pts": 29
     },
     {
      "pos": 2,
@@ -1386,17 +1386,6 @@
     },
     {
      "pos": 3,
-     "team": "Lille",
-     "crest": "https://crests.football-data.org/521.png",
-     "played": 12,
-     "won": 6,
-     "draw": 4,
-     "lost": 2,
-     "gd": 6,
-     "pts": 22
-    },
-    {
-     "pos": 4,
      "team": "Brest",
      "crest": "https://crests.football-data.org/512.png",
      "played": 12,
@@ -1404,6 +1393,17 @@
      "draw": 3,
      "lost": 3,
      "gd": 8,
+     "pts": 21
+    },
+    {
+     "pos": 4,
+     "team": "Lille",
+     "crest": "https://crests.football-data.org/521.png",
+     "played": 12,
+     "won": 6,
+     "draw": 3,
+     "lost": 3,
+     "gd": 5,
      "pts": 21
     },
     {
@@ -1419,6 +1419,17 @@
     },
     {
      "pos": 6,
+     "team": "Nice",
+     "crest": "https://crests.football-data.org/522.png",
+     "played": 12,
+     "won": 6,
+     "draw": 2,
+     "lost": 4,
+     "gd": 5,
+     "pts": 20
+    },
+    {
+     "pos": 7,
      "team": "Marseille",
      "crest": "https://crests.football-data.org/516.png",
      "played": 11,
@@ -1426,17 +1437,6 @@
      "draw": 0,
      "lost": 5,
      "gd": 7,
-     "pts": 18
-    },
-    {
-     "pos": 7,
-     "team": "Nice",
-     "crest": "https://crests.football-data.org/522.png",
-     "played": 12,
-     "won": 5,
-     "draw": 3,
-     "lost": 4,
-     "gd": 2,
      "pts": 18
     },
     {
@@ -1463,17 +1463,6 @@
     },
     {
      "pos": 10,
-     "team": "Lorient",
-     "crest": "https://crests.football-data.org/525.png",
-     "played": 12,
-     "won": 4,
-     "draw": 5,
-     "lost": 3,
-     "gd": 1,
-     "pts": 17
-    },
-    {
-     "pos": 11,
      "team": "Stade Rennais",
      "crest": "https://crests.football-data.org/529.png",
      "played": 11,
@@ -1482,6 +1471,17 @@
      "lost": 4,
      "gd": 0,
      "pts": 17
+    },
+    {
+     "pos": 11,
+     "team": "Lorient",
+     "crest": "https://crests.football-data.org/525.png",
+     "played": 12,
+     "won": 4,
+     "draw": 4,
+     "lost": 4,
+     "gd": -1,
+     "pts": 16
     },
     {
      "pos": 12,
@@ -1496,45 +1496,45 @@
     },
     {
      "pos": 13,
+     "team": "Le Mans",
+     "crest": "https://crests.football-data.org/535.png",
+     "played": 12,
+     "won": 3,
+     "draw": 5,
+     "lost": 4,
+     "gd": -5,
+     "pts": 14
+    },
+    {
+     "pos": 14,
      "team": "Strasbourg",
      "crest": "https://crests.football-data.org/576.png",
      "played": 12,
      "won": 4,
      "draw": 1,
      "lost": 7,
-     "gd": -4,
+     "gd": -3,
      "pts": 13
     },
     {
-     "pos": 14,
-     "team": "Le Mans",
-     "crest": "https://crests.football-data.org/535.png",
-     "played": 12,
-     "won": 2,
-     "draw": 6,
-     "lost": 4,
-     "gd": -6,
-     "pts": 12
-    },
-    {
      "pos": 15,
-     "team": "Troyes",
-     "crest": "https://crests.football-data.org/531.png",
-     "played": 12,
-     "won": 3,
-     "draw": 3,
-     "lost": 6,
-     "gd": -8,
-     "pts": 12
-    },
-    {
-     "pos": 16,
      "team": "Auxerre",
      "crest": "https://crests.football-data.org/519.png",
      "played": 11,
      "won": 3,
      "draw": 2,
      "lost": 6,
+     "gd": -11,
+     "pts": 11
+    },
+    {
+     "pos": 16,
+     "team": "Troyes",
+     "crest": "https://crests.football-data.org/531.png",
+     "played": 12,
+     "won": 3,
+     "draw": 2,
+     "lost": 7,
      "gd": -11,
      "pts": 11
     },
@@ -1557,11 +1557,46 @@
      "won": 0,
      "draw": 2,
      "lost": 10,
-     "gd": -16,
+     "gd": -17,
      "pts": 2
     }
    ],
    "results": [
+    {
+     "date": "2026-11-28",
+     "home": "PSG",
+     "away": "Lorient",
+     "hs": 2,
+     "as": 0
+    },
+    {
+     "date": "2026-11-28",
+     "home": "Le Havre",
+     "away": "Strasbourg",
+     "hs": 1,
+     "as": 3
+    },
+    {
+     "date": "2026-11-28",
+     "home": "Nice",
+     "away": "Troyes",
+     "hs": 4,
+     "as": 1
+    },
+    {
+     "date": "2026-11-28",
+     "home": "Le Mans",
+     "away": "Lille",
+     "hs": 2,
+     "as": 1
+    },
+    {
+     "date": "2026-11-28",
+     "home": "Angers SCO",
+     "away": "RC Lens",
+     "hs": 2,
+     "as": 5
+    },
     {
      "date": "2026-11-27",
      "home": "Brest",
@@ -1582,41 +1617,6 @@
      "away": "Stade Rennais",
      "hs": 1,
      "as": 1
-    },
-    {
-     "date": "2026-11-22",
-     "home": "Paris FC",
-     "away": "Angers SCO",
-     "hs": 4,
-     "as": 0
-    },
-    {
-     "date": "2026-11-21",
-     "home": "Strasbourg",
-     "away": "Brest",
-     "hs": 0,
-     "as": 1
-    },
-    {
-     "date": "2026-11-21",
-     "home": "Lille",
-     "away": "Olympique Lyon",
-     "hs": 0,
-     "as": 1
-    },
-    {
-     "date": "2026-11-21",
-     "home": "RC Lens",
-     "away": "Toulouse",
-     "hs": 1,
-     "as": 1
-    },
-    {
-     "date": "2026-11-21",
-     "home": "Monaco",
-     "away": "Auxerre",
-     "hs": 1,
-     "as": 1
     }
    ],
    "scorers": [
@@ -1625,6 +1625,12 @@
      "team": "Paris FC",
      "goals": 9,
      "assists": 5
+    },
+    {
+     "name": "Sepe Elye Wahi",
+     "team": "Nice",
+     "goals": 9,
+     "assists": 2
     },
     {
      "name": "Amine Gouiri",
@@ -1639,16 +1645,16 @@
      "assists": 0
     },
     {
-     "name": "Cameron Archer",
-     "team": "Auxerre",
+     "name": "Louis Mafouta",
+     "team": "Le Mans",
      "goals": 6,
      "assists": 0
     },
     {
-     "name": "Sepe Elye Wahi",
-     "team": "Nice",
+     "name": "Cameron Archer",
+     "team": "Auxerre",
      "goals": 6,
-     "assists": 2
+     "assists": 0
     },
     {
      "name": "Abdallah Sima",
@@ -1667,12 +1673,6 @@
      "team": "RC Lens",
      "goals": 5,
      "assists": 9
-    },
-    {
-     "name": "Louis Mafouta",
-     "team": "Le Mans",
-     "goals": 5,
-     "assists": 0
     },
     {
      "name": "Ferrán Torres",
