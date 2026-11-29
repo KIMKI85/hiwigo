@@ -1,5 +1,18 @@
 [
  {
+  "id": "928a41670d9f",
+  "title": "Liverpool news: Agreement reached as Newcastle 'ask for world-record transfer fee'",
+  "player": null,
+  "title_ko": "리버풀 뉴스: 뉴캐슬이 '세계 최고액의 이적료'를 요구하며 합의에 도달",
+  "league": "EPL",
+  "status": "herewego",
+  "lv": 3,
+  "src": "Mirror Football",
+  "url": "https://www.mirror.co.uk/sport/football/transfer-news/liverpool-news-transfer-lewis-hall-37925434",
+  "fee": null,
+  "published": "2026-11-29T05:00:00+00:00"
+ },
+ {
   "id": "f46b449e8eb4",
   "title": "Wagner wechselt den Sieg ein - und will sich an nichts erinnern",
   "player": "Drei Siege",
@@ -1285,18 +1298,5 @@
   "url": "https://www.bbc.co.uk/sport/football/articles/c60qj1924wyeo?at_medium=RSS&at_campaign=rss",
   "fee": null,
   "published": "2026-11-20T20:06:51+00:00"
- },
- {
-  "id": "885fc6ddd7ed",
-  "title": "Conte: ‘I would love to join an organised club, rather than always adding value’",
-  "player": "Antonio Conte",
-  "title_ko": "콘테: '저는 항상 가치를 더하기보다는 체계적인 클럽에 합류하고 싶습니다.'",
-  "league": "SERIEA",
-  "status": "rumor",
-  "lv": 2,
-  "src": "Football Italia",
-  "url": "https://football-italia.net/conte-i-would-love-to-join-an-organised-club/",
-  "fee": null,
-  "published": "2026-11-20T18:57:54+00:00"
  }
 ]
