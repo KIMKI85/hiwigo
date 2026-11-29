@@ -1,5 +1,18 @@
 [
  {
+  "id": "1708fa13f419",
+  "title": "Oli McBurnie on target again as Hull hold off late Crystal Palace rally",
+  "player": "Thomas Frank",
+  "title_ko": "올리 맥버니가 다시 골을 넣으며 헐시티가 크리스털 팰리스의 막판 반격을 막아냈습니다.",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "Guardian Football",
+  "url": "https://www.theguardian.com/football/2026/nov/29/crystal-palace-hull-premier-league-match-report",
+  "fee": null,
+  "published": "2026-11-29T16:17:49+00:00"
+ },
+ {
   "id": "5be77b6ec536",
   "title": "LIVE! Beide Teams ohne Wechsel: Meppen beim SVWW zu Gast",
   "player": "Beide Teams",
@@ -1283,19 +1296,6 @@
   "lv": 3,
   "src": "kicker Bundesliga (DE)",
   "url": "https://www.kicker.de/live-auch-schalke-wechselt-mittelstaedt-sieht-erste-gelbe-karte-der-partie-1272758/artikel#omrss",
-  "fee": null,
-  "published": "2026-11-21T17:00:34+00:00"
- },
- {
-  "id": "f64b992232e0",
-  "title": "LIVE! Wiederanpfiff ohne Wechsel - Schalker Führung liegt in der Luft",
-  "player": "Schalker Führung",
-  "title_ko": "라이브! 교체 없이 다시 시작 - 샬케의 리드가 임박했습니다",
-  "league": "BUND",
-  "status": "rumor",
-  "lv": 3,
-  "src": "kicker Bundesliga (DE)",
-  "url": "https://www.kicker.de/live-wiederanpfiff-ohne-wechsel-schalker-fuehrung-liegt-in-der-luft-1272758/artikel#omrss",
   "fee": null,
   "published": "2026-11-21T17:00:34+00:00"
  }
