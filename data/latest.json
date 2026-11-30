@@ -1,5 +1,18 @@
 [
  {
+  "id": "b42c74d32e09",
+  "title": "Jamie Carragher singles out Liverpool's worst player and demands January transfer to replace him",
+  "player": "Jamie Carragher",
+  "title_ko": "제이미 캐러거, 리버풀 최악의 선수 지목하며 1월 이적 시장에서 그를 대체할 선수 영입 요구",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 1,
+  "src": "Mirror Football",
+  "url": "https://www.mirror.co.uk/sport/football/news/carragher-liverpool-transfers-frimpong-kerkez-37929108",
+  "fee": null,
+  "published": "2026-11-30T12:58:24+00:00"
+ },
+ {
   "id": "4ad786c28fa8",
   "title": "Deal noch am Montag: Maza verlängert bei Bayer bis 2031",
   "player": "Ibrahim Maza",
@@ -1285,18 +1298,5 @@
   "url": "https://www.theguardian.com/football/2026/nov/21/liverpool-chelsea-london-city-lionesses-crystal-palace-wsl",
   "fee": null,
   "published": "2026-11-21T20:54:39+00:00"
- },
- {
-  "id": "9de591a6303e",
-  "title": "Roma race to extend Malen’s contract after four-goal show at Parma",
-  "player": "Donyell Malen",
-  "title_ko": "파르마전에서 4골을 터뜨린 말렌의 계약 연장을 위해 로마가 서두르고 있습니다.",
-  "league": "SERIEA",
-  "status": "rumor",
-  "lv": 2,
-  "src": "Football Italia",
-  "url": "https://football-italia.net/roma-race-to-extend-malen-contract/",
-  "fee": null,
-  "published": "2026-11-21T19:54:02+00:00"
  }
 ]
