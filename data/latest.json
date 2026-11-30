@@ -1,5 +1,18 @@
 [
  {
+  "id": "93c42a167d41",
+  "title": "Mauricio Pochettino makes demand to Man Utd board as they rip up January transfer plans",
+  "player": "Mauricio Pochettino",
+  "title_ko": "마우리시오 포체티노 감독, 맨유 이사회에 1월 이적 계획 철회 요구",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 1,
+  "src": "Mirror Football",
+  "url": "https://www.mirror.co.uk/sport/football/news/mauricio-pochettino-man-utd-newcastle-37929699",
+  "fee": null,
+  "published": "2026-11-30T15:27:04+00:00"
+ },
+ {
   "id": "458576a20a05",
   "title": "Official: Bologna hand contract extension to Bernardeschi",
   "player": "Federico Bernardeschi",
@@ -1283,19 +1296,6 @@
   "lv": 4,
   "src": "Sky Sports Football",
   "url": "https://www.skysports.com/football/news/12040/13614990/bruno-fernandes-man-utd-captain-confirms-contract-offer-but-says-negotiations-are-on-hold",
-  "fee": null,
-  "published": "2026-11-22T07:00:00+00:00"
- },
- {
-  "id": "c45c696a2d9f",
-  "title": "'I joined Liverpool after leaving Man Utd – I wanted to punch the boss after how it ended'",
-  "player": null,
-  "title_ko": "'맨유를 떠나 리버풀에 입단했습니다. 맨유와의 관계가 끝난 방식 때문에 감독에게 주먹을 날리고 싶었습니다.'",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 1,
-  "src": "Mirror Football",
-  "url": "https://www.mirror.co.uk/sport/football/news/liverpool-man-utd-premier-league-37890634",
   "fee": null,
   "published": "2026-11-22T07:00:00+00:00"
  }
