@@ -1,5 +1,18 @@
 [
  {
+  "id": "440bd07e498f",
+  "title": "Report: Kaka calls Endrick to push Milan move from Real Madrid",
+  "player": "Matteo Moretto",
+  "title_ko": "보도: 카카, 엔드릭에게 레알 마드리드에서 밀란으로 이적하도록 권유",
+  "league": "LALIGA",
+  "status": "rumor",
+  "lv": 2,
+  "src": "Football Italia",
+  "url": "https://football-italia.net/report-kaka-calls-endrick-milan-real-madrid/",
+  "fee": null,
+  "published": "2026-12-01T14:18:47+00:00"
+ },
+ {
   "id": "420e88b052de",
   "title": "Tonali: ‘I knew everything’ about De Zerbi before Tottenham move",
   "player": "De Zerbi",
@@ -1285,18 +1298,5 @@
   "url": "https://www.mirror.co.uk/sport/football/news/mauricio-pochettino-man-utd-family-37887913",
   "fee": null,
   "published": "2026-11-22T14:00:00+00:00"
- },
- {
-  "id": "f59e529a6b0f",
-  "title": "Bruno Fernandes reveals talks over new Manchester United contract are on hold",
-  "player": "Bruno Fernandes",
-  "title_ko": "브루노 페르난데스가 맨체스터 유나이티드와의 새로운 계약 협상이 중단되었다고 밝혔습니다.",
-  "league": "EPL",
-  "status": "nego",
-  "lv": 4,
-  "src": "Guardian Football",
-  "url": "https://www.theguardian.com/football/2026/nov/22/bruno-fernandes-reveals-talks-over-new-manchester-united-contract-are-on-hold",
-  "fee": null,
-  "published": "2026-11-22T11:33:54+00:00"
  }
 ]
