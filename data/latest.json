@@ -1,5 +1,18 @@
 [
  {
+  "id": "57d0d2decd9c",
+  "title": "Mercato: le portrait-robot du joueur qui pourrait pousser le PSG à recruter cet hiver",
+  "player": "Désiré Doué",
+  "title_ko": "이적 시장: 이번 겨울 PSG가 영입할 수 있는 선수의 프로필",
+  "league": "LIGUE1",
+  "status": "rumor",
+  "lv": 3,
+  "src": "RMC Sport (FR)",
+  "url": "https://rmcsport.bfmtv.com/football/transferts/mercato-le-pourtrait-robot-du-joueur-qui-pourrait-pousser-le-psg-a-recruter-cet-hiver_AV-202612010955.html",
+  "fee": null,
+  "published": "2026-12-01T21:50:17+00:00"
+ },
+ {
   "id": "1ec60c7f2fac",
   "title": "Gouiri, Hojbjerg, Aguerd... L'OM pourra-t-il se permettre de garder ses leaders lors du mercato hivernal?",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://www.skysports.com/football/news/12040/13615514/man-utd-transfer-news-fulham-defender-calvin-bassey-is-in-talks-over-new-contract-amid-man-utd-links-paper-talk",
   "fee": null,
   "published": "2026-11-23T08:00:00+00:00"
- },
- {
-  "id": "9936842a2446",
-  "title": "Arsenal face major transfer headache ahead of January after star's serious injury",
-  "player": null,
-  "title_ko": "스타 선수의 심각한 부상으로 인해 아스널이 1월 이적 시장을 앞두고 큰 고민에 빠졌습니다.",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 1,
-  "src": "Mirror Football",
-  "url": "https://www.mirror.co.uk/sport/football/transfer-news/arsenal-january-target-psg-latest-37904827",
-  "fee": null,
-  "published": "2026-11-23T07:37:03+00:00"
  }
 ]
