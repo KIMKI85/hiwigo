@@ -1,5 +1,31 @@
 [
  {
+  "id": "1434cc68103e",
+  "title": "Bayern still want Ngumoha deal - Wednesday's gossip",
+  "player": "Rio Ngumoha",
+  "title_ko": "바이에른, 여전히 응고모하 영입을 원한다 - 수요일 가십",
+  "league": "BUND",
+  "status": "rumor",
+  "lv": 3,
+  "src": "BBC Sport Football",
+  "url": "https://www.bbc.co.uk/sport/football/articles/c85y12w992vqo?at_medium=RSS&at_campaign=rss",
+  "fee": null,
+  "published": "2026-12-01T22:51:38+00:00"
+ },
+ {
+  "id": "643b50370629",
+  "title": "Koné, Gusto, Cherki... Quel mercato d'hiver pour les joueurs de l'équipe de France?",
+  "player": "Manu Koné",
+  "title_ko": "코네, 구스토, 체르키... 프랑스 대표팀 선수들에게는 어떤 겨울 이적 시장이 기다리고 있을까요?",
+  "league": "LIGUE1",
+  "status": "rumor",
+  "lv": 3,
+  "src": "RMC Sport (FR)",
+  "url": "https://rmcsport.bfmtv.com/football/transferts/kone-gusto-cherki-quel-mercato-d-hiver-pour-les-joueurs-de-l-equipe-de-france_AV-202612010974.html",
+  "fee": null,
+  "published": "2026-12-01T22:47:08+00:00"
+ },
+ {
   "id": "2e4caa891dcd",
   "title": "Man Utd identify new transfer target as Mauricio Pochettino takes charge after Jason Wilcox exit",
   "player": "Mauricio Pochettino",
@@ -1272,31 +1298,5 @@
   "url": "https://www.kicker.de/wechsel-in-leipzigs-abwehr-lukeba-faellt-aus-esteve-vor-premiere-1274247/artikel#omrss",
   "fee": null,
   "published": "2026-11-23T13:06:06+00:00"
- },
- {
-  "id": "d936c7392ba9",
-  "title": "Woltemade better than any Newcastle attacker during Juventus loan spell",
-  "player": "Nick Woltemade",
-  "title_ko": "유벤투스 임대 기간 동안 뉴캐슬의 어떤 공격수보다 나은 활약을 펼친 볼테마데",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 2,
-  "src": "Football Italia",
-  "url": "https://football-italia.net/woltemade-better-newcastle-attacker-2026-27/",
-  "fee": null,
-  "published": "2026-11-23T12:05:29+00:00"
- },
- {
-  "id": "85eb115f950a",
-  "title": "Blessure de Désiré Doué: le PSG observe avant d’agir, mais ses pistes pour le mercato sont déjà identifiées",
-  "player": "Désiré Doué",
-  "title_ko": "데지레 두에의 부상: PSG는 행동에 앞서 관망 중이지만, 이적 시장을 위한 후보는 이미 파악했습니다.",
-  "league": "LIGUE1",
-  "status": "rumor",
-  "lv": 3,
-  "src": "RMC Sport (FR)",
-  "url": "https://rmcsport.bfmtv.com/football/clubs/paris-saint-germain/blessure-de-desire-doue-le-psg-observe-avant-d-agir-mais-ses-pistes-pour-le-mercato-sont-deja-identifiees_AV-202611230423.html",
-  "fee": null,
-  "published": "2026-11-23T10:07:25+00:00"
  }
 ]
