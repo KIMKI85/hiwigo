@@ -117,6 +117,19 @@
   "published": "2026-11-30T05:00:00+00:00"
  },
  {
+  "id": "69bc5b6d7bd0",
+  "title": "Transfer Centre LIVE! Man Utd, Man City and Arsenal targets on our podcast!",
+  "player": null,
+  "title_ko": "이적 센터 라이브! 맨유, 맨시티, 아스널의 영입 대상에 대한 팟캐스트!",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "Sky Sports Football",
+  "url": "https://www.skysports.com/football/live-blog/12040/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+  "fee": null,
+  "published": "2026-11-29T20:00:00+00:00"
+ },
+ {
   "id": "6b6a74a29ba7",
   "title": "Raspadori joins Atalanta injury list for trip to Lecce",
   "player": "Giacomo Raspadori",
@@ -1285,18 +1298,5 @@
   "url": "https://www.mirror.co.uk/sport/football/news/bruno-fernandes-manchester-united-contract-37903138",
   "fee": null,
   "published": "2026-11-22T09:45:10+00:00"
- },
- {
-  "id": "49ac4e88486f",
-  "title": "'Armstrong plays down talk of Rangers transfer' - gossip",
-  "player": "Dinamo Bucharest",
-  "title_ko": "'암스트롱, 레인저스 이적설을 축소하다' - 가십",
-  "league": "LIGUE1",
-  "status": "rumor",
-  "lv": 3,
-  "src": "BBC Sport Football",
-  "url": "https://www.bbc.co.uk/sport/football/articles/ckdd1epzz60eo?at_medium=RSS&at_campaign=rss",
-  "fee": null,
-  "published": "2026-11-22T09:10:02+00:00"
  }
 ]
