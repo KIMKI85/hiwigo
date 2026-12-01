@@ -1,5 +1,18 @@
 [
  {
+  "id": "1ec60c7f2fac",
+  "title": "Gouiri, Hojbjerg, Aguerd... L'OM pourra-t-il se permettre de garder ses leaders lors du mercato hivernal?",
+  "player": null,
+  "title_ko": "구이리, 호이비에르, 아게르드... L'OM은 겨울 이적 시장에서 핵심 선수들을 지킬 수 있을까요?",
+  "league": "LIGUE1",
+  "status": "rumor",
+  "lv": 3,
+  "src": "RMC Sport (FR)",
+  "url": "https://rmcsport.bfmtv.com/football/clubs/olympique-marseille/gouiri-hojbjerg-aguerd-l-om-pourra-t-il-se-permettre-de-garder-ses-leaders-lors-du-mercato-hivernal_AV-202612010877.html",
+  "fee": null,
+  "published": "2026-12-01T20:03:42+00:00"
+ },
+ {
   "id": "d026ffe5ffc5",
   "title": "Vinicius, Estevao, Kroupi… qui serait la recrue idéale pour le PSG ?",
   "player": "Désiré Doué",
@@ -1285,18 +1298,5 @@
   "url": "https://www.mirror.co.uk/sport/football/transfer-news/arsenal-january-target-psg-latest-37904827",
   "fee": null,
   "published": "2026-11-23T07:37:03+00:00"
- },
- {
-  "id": "079fa3df7177",
-  "title": "DIRECT. Mercato: suivez les infos et rumeurs du 23 novembre 2026 sur le marché des transferts en live",
-  "player": null,
-  "title_ko": "라이브. 이적 시장: 2026년 11월 23일 이적 시장 관련 뉴스 및 소식을 실시간으로 확인하세요.",
-  "league": "LIGUE1",
-  "status": "rumor",
-  "lv": 3,
-  "src": "RMC Sport (FR)",
-  "url": "https://rmcsport.bfmtv.com/football/transferts/direct-mercato-suivez-les-infos-et-rumeurs-du-23-novembre-2026-sur-le-marche-des-transferts-en-live_LN-202611230274.html",
-  "fee": null,
-  "published": "2026-11-23T07:27:21+00:00"
  }
 ]
