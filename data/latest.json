@@ -1,5 +1,18 @@
 [
  {
+  "id": "51cfcd621f84",
+  "title": "Man Utd news: Player sent home at half-time as three more put on transfer list by club",
+  "player": null,
+  "title_ko": "맨유 뉴스: 선수 한 명이 하프타임에 퇴출당하고, 세 명의 선수가 이적 명단에 올랐습니다.",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 1,
+  "src": "Mirror Football",
+  "url": "https://www.mirror.co.uk/sport/football/news/man-utd-news-player-sent-37930926",
+  "fee": null,
+  "published": "2026-12-01T05:00:00+00:00"
+ },
+ {
   "id": "b17e78f05fcf",
   "title": "Roma plan Malen contract extension past 2030",
   "player": "Donyell Malen",
@@ -1285,18 +1298,5 @@
   "url": "https://www.theguardian.com/football/live/2026/nov/22/liverpool-v-manchester-united-buildup-and-more-premier-league-news-matchday-live",
   "fee": null,
   "published": "2026-11-22T10:04:45+00:00"
- },
- {
-  "id": "ced7f2a99463",
-  "title": "Bruno Fernandes breaks silence on Man Utd future after double contract rejection",
-  "player": "Bruno Fernandes",
-  "title_ko": "브루노 페르난데스, 두 차례의 계약 거절 후 맨유에서의 미래에 대해 침묵을 깨고 입을 열다",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 1,
-  "src": "Mirror Football",
-  "url": "https://www.mirror.co.uk/sport/football/news/bruno-fernandes-manchester-united-contract-37903138",
-  "fee": null,
-  "published": "2026-11-22T09:45:10+00:00"
  }
 ]
