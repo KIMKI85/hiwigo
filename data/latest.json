@@ -1,5 +1,18 @@
 [
  {
+  "id": "2e4caa891dcd",
+  "title": "Man Utd identify new transfer target as Mauricio Pochettino takes charge after Jason Wilcox exit",
+  "player": "Mauricio Pochettino",
+  "title_ko": "제이슨 윌콕스가 떠난 후 마우리시오 포체티노가 지휘봉을 잡으면서 맨유가 새로운 영입 대상을 물색",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 1,
+  "src": "Mirror Football",
+  "url": "https://www.mirror.co.uk/sport/football/transfer-news/man-utd-transfers-roberto-fernandez-37935161",
+  "fee": null,
+  "published": "2026-12-01T22:31:02+00:00"
+ },
+ {
   "id": "57d0d2decd9c",
   "title": "Mercato: le portrait-robot du joueur qui pourrait pousser le PSG à recruter cet hiver",
   "player": "Désiré Doué",
@@ -1285,18 +1298,5 @@
   "url": "https://rmcsport.bfmtv.com/football/clubs/paris-saint-germain/blessure-de-desire-doue-le-psg-observe-avant-d-agir-mais-ses-pistes-pour-le-mercato-sont-deja-identifiees_AV-202611230423.html",
   "fee": null,
   "published": "2026-11-23T10:07:25+00:00"
- },
- {
-  "id": "1824ff68ef12",
-  "title": "Papers: Bassey seeking new Fulham deal rather than Man Utd move",
-  "player": null,
-  "title_ko": "기사: 바시, 맨유 이적보다는 풀럼과의 새로운 계약을 원해",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 3,
-  "src": "Sky Sports Football",
-  "url": "https://www.skysports.com/football/news/12040/13615514/man-utd-transfer-news-fulham-defender-calvin-bassey-is-in-talks-over-new-contract-amid-man-utd-links-paper-talk",
-  "fee": null,
-  "published": "2026-11-23T08:00:00+00:00"
  }
 ]
