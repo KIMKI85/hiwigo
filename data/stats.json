@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T02:35:09.441349+00:00",
+ "updated": "2026-12-02T03:02:01.808035+00:00",
  "competitions": {
   "EPL": {
    "name": "프리미어리그",
@@ -149,6 +149,17 @@
     },
     {
      "pos": 14,
+     "team": "Coventry City",
+     "crest": "https://crests.football-data.org/1076.png",
+     "played": 13,
+     "won": 5,
+     "draw": 0,
+     "lost": 8,
+     "gd": -9,
+     "pts": 15
+    },
+    {
+     "pos": 15,
      "team": "Nottingham",
      "crest": "https://crests.football-data.org/351.png",
      "played": 12,
@@ -159,25 +170,14 @@
      "pts": 12
     },
     {
-     "pos": 15,
+     "pos": 16,
      "team": "Ipswich Town",
      "crest": "https://crests.football-data.org/349.png",
-     "played": 12,
+     "played": 13,
      "won": 3,
      "draw": 3,
-     "lost": 6,
-     "gd": -7,
-     "pts": 12
-    },
-    {
-     "pos": 16,
-     "team": "Coventry City",
-     "crest": "https://crests.football-data.org/1076.png",
-     "played": 12,
-     "won": 4,
-     "draw": 0,
-     "lost": 8,
-     "gd": -11,
+     "lost": 7,
+     "gd": -9,
      "pts": 12
     },
     {
@@ -227,6 +227,13 @@
    ],
    "results": [
     {
+     "date": "2026-12-01",
+     "home": "Coventry City",
+     "away": "Ipswich Town",
+     "hs": 2,
+     "as": 0
+    },
+    {
      "date": "2026-11-29",
      "home": "Arsenal",
      "away": "Man City",
@@ -274,13 +281,6 @@
      "away": "Aston Villa",
      "hs": 2,
      "as": 2
-    },
-    {
-     "date": "2026-11-28",
-     "home": "Man United",
-     "away": "Brentford",
-     "hs": 0,
-     "as": 4
     }
    ],
    "scorers": [
