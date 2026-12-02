@@ -1,5 +1,18 @@
 [
  {
+  "id": "4cf203461a8e",
+  "title": "Official: Lazio extend director of sport Fabiani contract to 2032",
+  "player": "Angelo Mariano Fabiani",
+  "title_ko": "공식 발표: 라치오, 스포츠 디렉터 파비아니의 계약을 2032년까지 연장",
+  "league": "SERIEA",
+  "status": "official",
+  "lv": 4,
+  "src": "Football Italia",
+  "url": "https://football-italia.net/official-lazio-extend-director-sport-fabiani/",
+  "fee": null,
+  "published": "2026-12-02T16:31:47+00:00"
+ },
+ {
   "id": "3c622b5d0fbc",
   "title": "Man Utd hand transfer guru new deal despite backlash over summer signings",
   "player": "Jason Wilcox",
@@ -1285,18 +1298,5 @@
   "url": "https://football-italia.net/milan-strike-5m-agreement-for-krosche/",
   "fee": "€5M",
   "published": "2026-11-23T16:01:20+00:00"
- },
- {
-  "id": "e18e73aceb4d",
-  "title": "Große Überraschung: Berger wechselt im Winter zu Union",
-  "player": "Ann-Katrin Berger",
-  "title_ko": "깜짝 놀랄 소식: 베르거, 겨울 이적 시장에서 우니온으로 이적",
-  "league": "SERIEA",
-  "status": "rumor",
-  "lv": 3,
-  "src": "kicker Fussball (DE)",
-  "url": "https://www.kicker.de/grosse-ueberraschung-berger-wechselt-im-winter-zu-union-1274205/artikel#omrss",
-  "fee": null,
-  "published": "2026-11-23T15:07:20+00:00"
  }
 ]
