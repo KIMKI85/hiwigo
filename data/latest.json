@@ -1,5 +1,18 @@
 [
  {
+  "id": "ec227b8f5e74",
+  "title": "Liverpool offer Mac Allister new deal - Thursday's gossip",
+  "player": "Mac Allister",
+  "title_ko": "리버풀, 맥 앨리스터에게 새 계약 제안 - 목요일 가십",
+  "league": "EPL",
+  "status": "nego",
+  "lv": 4,
+  "src": "BBC Sport Football",
+  "url": "https://www.bbc.co.uk/sport/football/articles/cqm2l1rlgkpwo?at_medium=RSS&at_campaign=rss",
+  "fee": null,
+  "published": "2026-12-02T20:16:50+00:00"
+ },
+ {
   "id": "264e571b3497",
   "title": "Report Dodo in talks with Atletico Madrid, Fiorentina contract expires June 2027",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://www.mirror.co.uk/sport/football/news/tottenham-luca-williams-barnett-chelsea-37907559",
   "fee": null,
   "published": "2026-11-23T18:58:02+00:00"
- },
- {
-  "id": "636b369927d5",
-  "title": "Bruno Guimaraes spills the beans on dressing room apology after Arsenal transfer",
-  "player": "Bruno Guimaraes",
-  "title_ko": "브루노 기마랑스가 아스널 이적 후 라커룸에서 사과한 사실을 털어놓다",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 1,
-  "src": "Mirror Football",
-  "url": "https://www.mirror.co.uk/sport/football/news/arsenal-bruno-guimaraes-apology-newcastle-37907390",
-  "fee": null,
-  "published": "2026-11-23T16:31:38+00:00"
  }
 ]
