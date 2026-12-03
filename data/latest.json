@@ -1,5 +1,18 @@
 [
  {
+  "id": "0e0d9080d093",
+  "title": "DIRECT. Mercato: \"Aucune chance\", le père de Neymar annonce la décision pour l'avenir de son fils",
+  "player": null,
+  "title_ko": "직접 보도. 이적 시장: \"전혀 가능성 없음\", 네이마르의 아버지가 아들의 미래에 대한 결정을 발표하다",
+  "league": "LIGUE1",
+  "status": "rumor",
+  "lv": 3,
+  "src": "RMC Sport (FR)",
+  "url": "https://rmcsport.bfmtv.com/football/transferts/direct-mercato-suivez-en-live-les-infos-et-rumeurs-du-3-decembre-2026_LN-202612030190.html",
+  "fee": null,
+  "published": "2026-12-03T06:34:13+00:00"
+ },
+ {
   "id": "ec227b8f5e74",
   "title": "Liverpool offer Mac Allister new deal - Thursday's gossip",
   "player": "Mac Allister",
@@ -1285,18 +1298,5 @@
   "url": "https://www.skysports.com/football/news/12040/13615767/chelsea-must-sign-centre-back-or-will-achieve-nothing-with-levi-colwill-and-wesley-fofana-says-jamie-carragher",
   "fee": null,
   "published": "2026-11-23T19:37:00+00:00"
- },
- {
-  "id": "4d806c2a2091",
-  "title": "Tottenham avoid Chelsea transfer battle with Luca Williams-Barnett set to sign new contract",
-  "player": "Luca Williams-Barnett",
-  "title_ko": "토트넘, 루카 윌리엄스-바넷과 새 계약을 체결하며 첼시와의 이적 경쟁을 피하다",
-  "league": "EPL",
-  "status": "herewego",
-  "lv": 3,
-  "src": "Mirror Football",
-  "url": "https://www.mirror.co.uk/sport/football/news/tottenham-luca-williams-barnett-chelsea-37907559",
-  "fee": null,
-  "published": "2026-11-23T18:58:02+00:00"
  }
 ]
