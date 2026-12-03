@@ -1,5 +1,18 @@
 [
  {
+  "id": "d8a085ca7ccc",
+  "title": "Journalist drops Sergio Ramos transfer hint amid Atalanta speculation",
+  "player": "Sergio Ramos",
+  "title_ko": "기자가 아탈란타 이적설 속에서 세르히오 라모스 이적 힌트를 흘림",
+  "league": "SERIEA",
+  "status": "rumor",
+  "lv": 2,
+  "src": "Football Italia",
+  "url": "https://football-italia.net/journalist-sergio-ramos-transfer-atalanta-hint/",
+  "fee": null,
+  "published": "2026-12-03T12:07:37+00:00"
+ },
+ {
   "id": "2efe63d59013",
   "title": "Today’s Papers – Endrick pushes for Milan move, Spalletti still trusts Kolo Muani",
   "player": "Kolo Muani",
@@ -1285,18 +1298,5 @@
   "url": "https://www.mirror.co.uk/sport/football/news/man-utd-transfer-news-wilcox-37907863",
   "fee": null,
   "published": "2026-11-24T05:00:00+00:00"
- },
- {
-  "id": "aa909907f2de",
-  "title": "Papers: Brentford defender emerges as Man Utd target as January budget revealed",
-  "player": null,
-  "title_ko": "기사: 1월 이적 예산이 공개되면서 브렌트퍼드 수비수가 맨유의 영입 대상으로 부상",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 3,
-  "src": "Sky Sports Football",
-  "url": "https://www.skysports.com/football/news/12040/13615837/man-utd-transfer-news-brentford-defender-nathan-collins-emerges-as-january-target-paper-talk",
-  "fee": null,
-  "published": "2026-11-23T22:40:00+00:00"
  }
 ]
