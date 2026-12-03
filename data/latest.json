@@ -1,5 +1,18 @@
 [
  {
+  "id": "2efe63d59013",
+  "title": "Today’s Papers – Endrick pushes for Milan move, Spalletti still trusts Kolo Muani",
+  "player": "Kolo Muani",
+  "title_ko": "오늘의 신문 – 엔드릭, 밀란 이적을 추진하다. 스팔레티 감독, 여전히 콜로 무아니를 신뢰하다.",
+  "league": "SERIEA",
+  "status": "rumor",
+  "lv": 2,
+  "src": "Football Italia",
+  "url": "https://football-italia.net/todays-papers-endrick-milan-kolo-muani-spalle/",
+  "fee": null,
+  "published": "2026-12-03T08:27:09+00:00"
+ },
+ {
   "id": "0dd64018abc1",
   "title": "Mercato: pourquoi le Barça est le \"club idéal\" pour Kroupi selon Acherchour",
   "player": "Walid Acherchour",
@@ -1285,18 +1298,5 @@
   "url": "https://www.skysports.com/football/news/12040/13615837/man-utd-transfer-news-brentford-defender-nathan-collins-emerges-as-january-target-paper-talk",
   "fee": null,
   "published": "2026-11-23T22:40:00+00:00"
- },
- {
-  "id": "a68887688142",
-  "title": "Mauricio Pochettino decides on first Man Utd transfer after Liverpool mauling",
-  "player": "Mauricio Pochettino",
-  "title_ko": "마우리시오 포체티노 감독, 리버풀에 대패한 후 첫 맨유 이적 결정",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 1,
-  "src": "Mirror Football",
-  "url": "https://www.mirror.co.uk/sport/football/transfer-news/man-utd-transfers-mauricio-pochettino-37907927",
-  "fee": null,
-  "published": "2026-11-23T20:35:22+00:00"
  }
 ]
