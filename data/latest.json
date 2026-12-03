@@ -1,5 +1,18 @@
 [
  {
+  "id": "0dd64018abc1",
+  "title": "Mercato: pourquoi le Barça est le \"club idéal\" pour Kroupi selon Acherchour",
+  "player": "Walid Acherchour",
+  "title_ko": "이적 시장: 아셰르슈르에 따르면, 바르셀로나가 크루피에게 '이상적인 클럽'인 이유는 무엇인가?",
+  "league": "LALIGA",
+  "status": "rumor",
+  "lv": 3,
+  "src": "RMC Sport (FR)",
+  "url": "https://rmcsport.bfmtv.com/football/transferts/mercato-pourquoi-le-barca-est-le-club-ideal-pour-kroupi-selon-acherchour_AV-202612030233.html",
+  "fee": null,
+  "published": "2026-12-03T07:14:46+00:00"
+ },
+ {
   "id": "0e0d9080d093",
   "title": "DIRECT. Mercato: \"Aucune chance\", le père de Neymar annonce la décision pour l'avenir de son fils",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://www.mirror.co.uk/sport/football/transfer-news/man-utd-transfers-mauricio-pochettino-37907927",
   "fee": null,
   "published": "2026-11-23T20:35:22+00:00"
- },
- {
-  "id": "e6853de02d52",
-  "title": "Carra: Chelsea must sign centre-back or achieve nothing",
-  "player": "Jamie Carragher",
-  "title_ko": "캐러거: 첼시는 센터백을 영입해야 한다. 그렇지 않으면 아무것도 이룰 수 없다.",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 3,
-  "src": "Sky Sports Football",
-  "url": "https://www.skysports.com/football/news/12040/13615767/chelsea-must-sign-centre-back-or-will-achieve-nothing-with-levi-colwill-and-wesley-fofana-says-jamie-carragher",
-  "fee": null,
-  "published": "2026-11-23T19:37:00+00:00"
  }
 ]
