@@ -1,5 +1,18 @@
 [
  {
+  "id": "4bcda0743684",
+  "title": "São Paulo eye shock January move for Napoli’s Neres",
+  "player": "São Paulo",
+  "title_ko": "상파울루, 나폴리의 네레스 영입을 위한 1월 이적에 놀라움을 금치 못함",
+  "league": "SERIEA",
+  "status": "rumor",
+  "lv": 2,
+  "src": "Football Italia",
+  "url": "https://football-italia.net/sao-paulo-eye-shock-january-move-napoli-neres/",
+  "fee": null,
+  "published": "2026-12-04T10:50:00+00:00"
+ },
+ {
   "id": "4943a56cffd2",
   "title": "Mercato OM : “Je ne suis au courant de rien du tout”, répond Gouri sur la rumeur Bayern",
   "player": "Amine Gouiri",
@@ -1285,18 +1298,5 @@
   "url": "https://rmcsport.bfmtv.com/football/ligue-2/cyril-hanouna-est-il-vraiment-pret-a-investir-dans-le-club-de-guingamp_AV-202611240749.html",
   "fee": null,
   "published": "2026-11-24T16:30:57+00:00"
- },
- {
-  "id": "ab7887d44001",
-  "title": "Report: Napoli meet with McTominay agent in Manchester to discuss contract renewal",
-  "player": "Giovanni Manna",
-  "title_ko": "보도: 나폴리, 맨체스터에서 맥토미니의 에이전트와 만나 계약 연장 논의",
-  "league": "SERIEA",
-  "status": "rumor",
-  "lv": 2,
-  "src": "Football Italia",
-  "url": "https://football-italia.net/napoli-meet-with-mctominay-agent-in-manchester/",
-  "fee": null,
-  "published": "2026-11-24T12:18:20+00:00"
  }
 ]
