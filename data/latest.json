@@ -1,5 +1,18 @@
 [
  {
+  "id": "4943a56cffd2",
+  "title": "Mercato OM : “Je ne suis au courant de rien du tout”, répond Gouri sur la rumeur Bayern",
+  "player": "Amine Gouiri",
+  "title_ko": "이적 시장 OM: \"저는 전혀 아는 바가 없습니다.\" 바이에른 이적설에 대한 구리의 답변",
+  "league": "BUND",
+  "status": "rumor",
+  "lv": 3,
+  "src": "RMC Sport (FR)",
+  "url": "https://rmcsport.bfmtv.com/football/video-mercato-om-je-ne-suis-au-courant-de-rien-du-tout-repond-gouri-sur-la-rumeur-bayern_VN-202612040375.html",
+  "fee": null,
+  "published": "2026-12-04T09:31:13+00:00"
+ },
+ {
   "id": "7b3c9e7db12f",
   "title": "The big transfer dilemmas facing 'desperate' Man Utd in January window",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://football-italia.net/napoli-meet-with-mctominay-agent-in-manchester/",
   "fee": null,
   "published": "2026-11-24T12:18:20+00:00"
- },
- {
-  "id": "5cbcdfc36816",
-  "title": "David Squires on … Pochettino flying into a storm at Manchester United. Here we go again",
-  "player": "David Squires",
-  "title_ko": "데이비드 스콰이어스가 말하는... 맨체스터 유나이티드에서 폭풍 속으로 뛰어드는 포체티노. 또 시작이군요.",
-  "league": "EPL",
-  "status": "herewego",
-  "lv": 5,
-  "src": "Guardian Football",
-  "url": "https://www.theguardian.com/football/picture/2026/nov/24/david-squires-on-mauricio-pochettino-manchester-united-here-we-go-again",
-  "fee": null,
-  "published": "2026-11-24T11:31:27+00:00"
  }
 ]
