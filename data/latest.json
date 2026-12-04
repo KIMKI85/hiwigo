@@ -1,5 +1,18 @@
 [
  {
+  "id": "108b6e2397c9",
+  "title": "Liverpool latest: Nyoni signs new long-term contract",
+  "player": null,
+  "title_ko": "리버풀 최신 소식: 니오니, 새로운 장기 계약 체결",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "Sky Sports Football",
+  "url": "https://www.skysports.com/football/live-blog/12040/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+  "fee": null,
+  "published": "2026-12-04T14:05:00+00:00"
+ },
+ {
   "id": "16f06d8c85fa",
   "title": "Napoli join Juventus in race for Aston Villa’s Abraham",
   "player": "Tammy Abraham",
@@ -1285,18 +1298,5 @@
   "url": "https://www.mirror.co.uk/sport/football/transfer-news/neville-man-utd-january-targets-37911414",
   "fee": null,
   "published": "2026-11-24T18:18:56+00:00"
- },
- {
-  "id": "73b96be4cb60",
-  "title": "Fabregas issues hands-off warning for Como talent Nico Paz: ‘They’ve already come to sign him but he’s ours’",
-  "player": "Nico Paz",
-  "title_ko": "파브레가스, 코모의 유망주 니코 파스에 대한 관심을 경고: ‘이미 그를 영입하러 왔지만, 그는 우리 선수입니다’",
-  "league": "SERIEA",
-  "status": "rumor",
-  "lv": 2,
-  "src": "Football Italia",
-  "url": "https://football-italia.net/fabregas-issues-hands-off-warning-for-nico-paz/",
-  "fee": null,
-  "published": "2026-11-24T16:37:49+00:00"
  }
 ]
