@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T07:48:24.454309+00:00",
+ "updated": "2026-12-04T08:01:44.281658+00:00",
  "competitions": {
   "EPL": {
    "name": "프리미어리그",
@@ -83,6 +83,17 @@
     },
     {
      "pos": 8,
+     "team": "Tottenham",
+     "crest": "https://crests.football-data.org/73.png",
+     "played": 13,
+     "won": 5,
+     "draw": 4,
+     "lost": 4,
+     "gd": 3,
+     "pts": 19
+    },
+    {
+     "pos": 9,
      "team": "Chelsea",
      "crest": "https://crests.football-data.org/61.png",
      "played": 13,
@@ -93,7 +104,7 @@
      "pts": 19
     },
     {
-     "pos": 9,
+     "pos": 10,
      "team": "Newcastle",
      "crest": "https://crests.football-data.org/67.png",
      "played": 13,
@@ -104,24 +115,13 @@
      "pts": 19
     },
     {
-     "pos": 10,
+     "pos": 11,
      "team": "Hull City",
      "crest": "https://crests.football-data.org/322.png",
      "played": 13,
      "won": 4,
      "draw": 6,
      "lost": 3,
-     "gd": 3,
-     "pts": 18
-    },
-    {
-     "pos": 11,
-     "team": "Tottenham",
-     "crest": "https://crests.football-data.org/73.png",
-     "played": 12,
-     "won": 5,
-     "draw": 3,
-     "lost": 4,
      "gd": 3,
      "pts": 18
     },
@@ -171,6 +171,17 @@
     },
     {
      "pos": 16,
+     "team": "Fulham",
+     "crest": "https://crests.football-data.org/63.png",
+     "played": 13,
+     "won": 2,
+     "draw": 6,
+     "lost": 5,
+     "gd": -3,
+     "pts": 12
+    },
+    {
+     "pos": 17,
      "team": "Ipswich Town",
      "crest": "https://crests.football-data.org/349.png",
      "played": 13,
@@ -179,17 +190,6 @@
      "lost": 7,
      "gd": -9,
      "pts": 12
-    },
-    {
-     "pos": 17,
-     "team": "Fulham",
-     "crest": "https://crests.football-data.org/63.png",
-     "played": 12,
-     "won": 2,
-     "draw": 5,
-     "lost": 5,
-     "gd": -3,
-     "pts": 11
     },
     {
      "pos": 18,
@@ -226,6 +226,13 @@
     }
    ],
    "results": [
+    {
+     "date": "2026-12-03",
+     "home": "Tottenham",
+     "away": "Fulham",
+     "hs": 1,
+     "as": 1
+    },
     {
      "date": "2026-12-02",
      "home": "Bournemouth",
@@ -273,13 +280,6 @@
      "home": "Hull City",
      "away": "Nottingham",
      "hs": 1,
-     "as": 1
-    },
-    {
-     "date": "2026-12-02",
-     "home": "Liverpool",
-     "away": "Sunderland",
-     "hs": 2,
      "as": 1
     }
    ],
@@ -1497,7 +1497,7 @@
     {
      "pos": 13,
      "team": "Le Mans",
-     "crest": "https://crests.football-data.org/535.png",
+     "crest": "https://upload.wikimedia.org/wikipedia/en/5/57/Le_Mans_FC_logo.svg",
      "played": 12,
      "won": 3,
      "draw": 5,
