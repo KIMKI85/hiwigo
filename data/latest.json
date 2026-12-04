@@ -1,5 +1,18 @@
 [
  {
+  "id": "4e4fec1da5c1",
+  "title": "Mercato-OM : \"Sinon on est à la rue...\" Di Meco veut garder Gouiri et Paixao",
+  "player": "Di Meco",
+  "title_ko": null,
+  "league": "LIGUE1",
+  "status": "rumor",
+  "lv": 3,
+  "src": "RMC Sport (FR)",
+  "url": "https://rmcsport.bfmtv.com/football/ligue-1/video-mercato-om-sinon-on-est-a-la-rue-di-meco-veut-garder-gouiri-et-paixao_VN-202612040679.html",
+  "fee": null,
+  "published": "2026-12-04T16:52:38+00:00"
+ },
+ {
   "id": "861aebad2ab0",
   "title": "Vers une grande lessive hivernale: Maresca s'attend à voir des joueurs quitter Manchester City pendant le mercato (mais n'a pas de problème avec Cherki)",
   "player": "Enzo Maresca",
@@ -1285,18 +1298,5 @@
   "url": "https://www.mirror.co.uk/sport/football/news/arsenal-viktor-gyokeres-borussia-dortmund-37911979",
   "fee": null,
   "published": "2026-11-24T22:49:03+00:00"
- },
- {
-  "id": "38c01f82ad28",
-  "title": "Man Utd target Collins - Wednesday's gossip",
-  "player": "Nathan Collins",
-  "title_ko": "맨유, 콜린스 영입 목표 - 수요일 가십",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 3,
-  "src": "BBC Sport Football",
-  "url": "https://www.bbc.co.uk/sport/football/articles/cm15en5je9eko?at_medium=RSS&at_campaign=rss",
-  "fee": null,
-  "published": "2026-11-24T20:51:44+00:00"
  }
 ]
