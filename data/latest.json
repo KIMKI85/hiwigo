@@ -1,5 +1,18 @@
 [
  {
+  "id": "7b3c9e7db12f",
+  "title": "The big transfer dilemmas facing 'desperate' Man Utd in January window",
+  "player": null,
+  "title_ko": null,
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "Sky Sports Football",
+  "url": "https://www.skysports.com/football/news/12040/13619591/man-utd-transfer-dilemmas-ahead-of-january-window-that-could-be-decisive-in-premier-league-relegation-battle",
+  "fee": null,
+  "published": "2026-12-04T08:00:00+00:00"
+ },
+ {
   "id": "b29af8aab661",
   "title": "Mercato: un ex-coach de l’OM pour les Fennecs? Sampaoli aurait reçu une offre de l’Algérie",
   "player": "Jorge Sampaoli",
@@ -1285,18 +1298,5 @@
   "url": "https://www.theguardian.com/football/picture/2026/nov/24/david-squires-on-mauricio-pochettino-manchester-united-here-we-go-again",
   "fee": null,
   "published": "2026-11-24T11:31:27+00:00"
- },
- {
-  "id": "09faf9cca8d9",
-  "title": "The embarrassing Man Utd transfer budget Mauricio Pochettino will have to work miracles with in January",
-  "player": "Mauricio Pochettino",
-  "title_ko": "마우리시오 포체티노 감독이 1월에 기적을 일으켜야 할 만큼 초라한 맨유의 이적 예산",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 1,
-  "src": "Mirror Football",
-  "url": "https://www.mirror.co.uk/sport/football/news/man-utd-pochettino-transfer-budget-37908575",
-  "fee": null,
-  "published": "2026-11-24T08:19:04+00:00"
  }
 ]
