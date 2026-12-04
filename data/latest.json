@@ -1,5 +1,18 @@
 [
  {
+  "id": "16f06d8c85fa",
+  "title": "Napoli join Juventus in race for Aston Villa’s Abraham",
+  "player": "Tammy Abraham",
+  "title_ko": "나폴리, 아스톤 빌라의 아브라함 영입 경쟁에 유벤투스와 함께 합류",
+  "league": "SERIEA",
+  "status": "rumor",
+  "lv": 2,
+  "src": "Football Italia",
+  "url": "https://football-italia.net/napoli-join-juventus-aston-villa-abraham/",
+  "fee": null,
+  "published": "2026-12-04T12:50:00+00:00"
+ },
+ {
   "id": "4bcda0743684",
   "title": "São Paulo eye shock January move for Napoli’s Neres",
   "player": "São Paulo",
@@ -1285,18 +1298,5 @@
   "url": "https://football-italia.net/fabregas-issues-hands-off-warning-for-nico-paz/",
   "fee": null,
   "published": "2026-11-24T16:37:49+00:00"
- },
- {
-  "id": "d4c41e412664",
-  "title": "Cyril Hanouna est-il vraiment prêt à investir dans le club de Guingamp?",
-  "player": "Cyril Hanouna",
-  "title_ko": "시릴 아누나는 정말 갱강 클럽에 투자할 준비가 되었습니까?",
-  "league": "LIGUE1",
-  "status": "rumor",
-  "lv": 3,
-  "src": "RMC Sport (FR)",
-  "url": "https://rmcsport.bfmtv.com/football/ligue-2/cyril-hanouna-est-il-vraiment-pret-a-investir-dans-le-club-de-guingamp_AV-202611240749.html",
-  "fee": null,
-  "published": "2026-11-24T16:30:57+00:00"
  }
 ]
