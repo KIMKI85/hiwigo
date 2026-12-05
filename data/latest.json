@@ -1,5 +1,18 @@
 [
  {
+  "id": "c011648203d7",
+  "title": "LIVE! Bochum erhöht ohne Gegenwehr - FCK wechselt doppelt, trifft und kassiert Ausgleich",
+  "player": "In Karlsruhe",
+  "title_ko": "라이브! 보훔이 저항 없이 득점 - FCK가 두 명을 교체하고, 득점하고, 동점골을 내줍니다",
+  "league": "BUND",
+  "status": "rumor",
+  "lv": 3,
+  "src": "kicker Fussball (DE)",
+  "url": "https://www.kicker.de/live-bochum-erhoeht-ohne-gegenwehr-fck-wechselt-doppelt-trifft-und-kassiert-ausgleich-1277176/artikel#omrss",
+  "fee": null,
+  "published": "2026-12-05T12:31:39+00:00"
+ },
+ {
   "id": "397d360f6fc0",
   "title": "LIVE! Viktoria mit der Derbysieger-Elf - Ein Wechsel bei RWE - Keller-Trio unter Druck",
   "player": "Ein Wechsel",
@@ -1285,18 +1298,5 @@
   "url": "https://rmcsport.bfmtv.com/football/clubs/olympique-marseille/je-voulais-rester-et-j-etais-pret-a-faire-des-efforts-pour-rester-la-mise-au-poing-d-hojbjerg-apres-son-ete-mouvemente-a-l-om_AV-202611250709.html",
   "fee": null,
   "published": "2026-11-25T15:19:20+00:00"
- },
- {
-  "id": "fa000042fad3",
-  "title": "Man Utd counting cost of past transfer mistake with key January target now out of reach",
-  "player": null,
-  "title_ko": "맨유, 과거 이적 실수로 인한 비용 부담... 이제 1월 이적 시장의 핵심 타깃은 손에 닿지 않는 곳에",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 1,
-  "src": "Mirror Football",
-  "url": "https://www.mirror.co.uk/sport/football/transfer-news/man-utd-transfers-nathan-collins-37913176",
-  "fee": null,
-  "published": "2026-11-25T12:11:14+00:00"
  }
 ]
