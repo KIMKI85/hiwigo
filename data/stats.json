@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T20:58:53.649228+00:00",
+ "updated": "2026-12-05T08:01:10.344987+00:00",
  "competitions": {
   "EPL": {
    "name": "프리미어리그",
@@ -572,6 +572,13 @@
    ],
    "results": [
     {
+     "date": "2026-12-04",
+     "home": "Alavés",
+     "away": "Espanyol",
+     "hs": 2,
+     "as": 2
+    },
+    {
      "date": "2026-12-02",
      "home": "Barça",
      "away": "Atleti",
@@ -619,13 +626,6 @@
      "away": "Osasuna",
      "hs": 1,
      "as": 1
-    },
-    {
-     "date": "2026-11-28",
-     "home": "Real Madrid",
-     "away": "Alavés",
-     "hs": 1,
-     "as": 2
     }
    ],
    "scorers": [
@@ -660,16 +660,16 @@
      "assists": 0
     },
     {
+     "name": "Roberto Fernández",
+     "team": "Espanyol",
+     "goals": 8,
+     "assists": 0
+    },
+    {
      "name": "Fermín López",
      "team": "Barça",
      "goals": 8,
      "assists": 5
-    },
-    {
-     "name": "Roberto Fernández",
-     "team": "Espanyol",
-     "goals": 7,
-     "assists": 0
     },
     {
      "name": "Sergio Camello",
@@ -917,6 +917,13 @@
    ],
    "results": [
     {
+     "date": "2026-12-04",
+     "home": "Bologna",
+     "away": "Roma",
+     "hs": 1,
+     "as": 0
+    },
+    {
      "date": "2026-11-30",
      "home": "Cagliari",
      "away": "Milan",
@@ -964,13 +971,6 @@
      "away": "Genoa",
      "hs": 4,
      "as": 0
-    },
-    {
-     "date": "2026-11-28",
-     "home": "Torino",
-     "away": "Lazio",
-     "hs": 1,
-     "as": 2
     }
    ],
    "scorers": [
@@ -1240,6 +1240,13 @@
    ],
    "results": [
     {
+     "date": "2026-12-04",
+     "home": "Bayern",
+     "away": "SC Paderborn",
+     "hs": 1,
+     "as": 0
+    },
+    {
      "date": "2026-11-29",
      "home": "Dortmund",
      "away": "Leverkusen",
@@ -1287,13 +1294,6 @@
      "away": "Union Berlin",
      "hs": 2,
      "as": 1
-    },
-    {
-     "date": "2026-11-28",
-     "home": "1. FC Köln",
-     "away": "Elversberg",
-     "hs": 5,
-     "as": 0
     }
    ],
    "scorers": [
@@ -1563,6 +1563,13 @@
    ],
    "results": [
     {
+     "date": "2026-12-04",
+     "home": "Toulouse",
+     "away": "PSG",
+     "hs": 0,
+     "as": 2
+    },
+    {
      "date": "2026-11-29",
      "home": "Olympique Lyon",
      "away": "Monaco",
@@ -1610,13 +1617,6 @@
      "away": "Lille",
      "hs": 2,
      "as": 1
-    },
-    {
-     "date": "2026-11-28",
-     "home": "Angers SCO",
-     "away": "RC Lens",
-     "hs": 2,
-     "as": 5
     }
    ],
    "scorers": [
