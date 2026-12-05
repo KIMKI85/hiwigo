@@ -26,6 +26,19 @@
   "published": "2026-12-05T12:31:39+00:00"
  },
  {
+  "id": "6ca88c7591ec",
+  "title": "LIVE! Otto bringt Viktoria auf Kurs - Hansa legt nach - Ein Wechsel bei RWE",
+  "player": "Ein Wechsel",
+  "title_ko": "라이브! 오토가 빅토리아를 올바른 방향으로 이끕니다 - 한자가 추가 득점을 올립니다 - RWE에서 교체가 이뤄집니다",
+  "league": "BUND",
+  "status": "rumor",
+  "lv": 3,
+  "src": "kicker Fussball (DE)",
+  "url": "https://www.kicker.de/live-otto-bringt-viktoria-auf-kurs-hansa-legt-nach-ein-wechsel-bei-rwe-1277222/artikel#omrss",
+  "fee": null,
+  "published": "2026-12-05T12:00:00+00:00"
+ },
+ {
   "id": "397d360f6fc0",
   "title": "LIVE! Viktoria mit der Derbysieger-Elf - Ein Wechsel bei RWE - Keller-Trio unter Druck",
   "player": "Ein Wechsel",
@@ -1285,18 +1298,5 @@
   "url": "https://www.kicker.de/ein-wechsel-mit-genussfaktor-wie-berger-die-bundesliga-bereichern-will-1275048/artikel#omrss",
   "fee": null,
   "published": "2026-11-25T20:05:51+00:00"
- },
- {
-  "id": "3b86d3dfc5cb",
-  "title": "Chelsea urged to sign Virgil van Dijk this summer with Liverpool future uncertain",
-  "player": "Virgil van Dijk",
-  "title_ko": "첼시, 리버풀의 미래가 불확실한 가운데 올여름 버질 판 다이크 영입을 촉구",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 1,
-  "src": "Mirror Football",
-  "url": "https://www.mirror.co.uk/sport/football/transfer-news/chelsea-liverpool-van-dijk-future-37915715",
-  "fee": null,
-  "published": "2026-11-25T17:59:15+00:00"
  }
 ]
