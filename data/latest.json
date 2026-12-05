@@ -39,6 +39,19 @@
   "published": "2026-12-05T12:31:39+00:00"
  },
  {
+  "id": "85ceb9900738",
+  "title": "Wolves HAMMER Southampton to move top LIVE!",
+  "player": null,
+  "title_ko": "울버햄프턴, 사우샘프턴을 압도하며 선두로 올라서다!",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "Sky Sports Football",
+  "url": "https://www.skysports.com/football/wolverhampton-wanderers-vs-southampton/live/560725",
+  "fee": null,
+  "published": "2026-12-05T12:00:00+00:00"
+ },
+ {
   "id": "6ca88c7591ec",
   "title": "LIVE! Otto bringt Viktoria auf Kurs - Hansa legt nach - Ein Wechsel bei RWE",
   "player": "Ein Wechsel",
@@ -1285,18 +1298,5 @@
   "url": "https://www.kicker.de/freund-bekraeftigt-bayern-planen-keine-transfers-im-winter-1275073/artikel#omrss",
   "fee": null,
   "published": "2026-11-25T20:47:08+00:00"
- },
- {
-  "id": "3e02ec903272",
-  "title": "Champions League: Gordon twice on target in Barcelona’s cruise at Sabah",
-  "player": "Lamine Yamal",
-  "title_ko": "챔피언스리그: 바르셀로나, 사바흐 원정 경기에서 고든의 멀티골로 승리",
-  "league": "LALIGA",
-  "status": "rumor",
-  "lv": 3,
-  "src": "Guardian Football",
-  "url": "https://www.theguardian.com/football/2026/nov/25/champions-league-barcelona-psg-roma-lille-bayern-munich-villarreal",
-  "fee": null,
-  "published": "2026-11-25T20:16:42+00:00"
  }
 ]
