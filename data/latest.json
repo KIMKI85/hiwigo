@@ -1,5 +1,31 @@
 [
  {
+  "id": "e0f92ee4f343",
+  "title": "Burn extends Newcastle deal until summer of 2028",
+  "player": "Dan Burn",
+  "title_ko": "번, 뉴캐슬과의 계약을 2028년 여름까지 연장",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "BBC Sport Football",
+  "url": "https://www.bbc.co.uk/sport/football/articles/cwzr50y6yj8do?at_medium=RSS&at_campaign=rss",
+  "fee": null,
+  "published": "2026-12-05T11:41:23+00:00"
+ },
+ {
+  "id": "bf50841308e1",
+  "title": "Bayern target Kaio Jorge; how much could Juventus earn from the move?",
+  "player": "Kaio Jorge",
+  "title_ko": "바이에른 뮌헨, 카이오 조르지 영입 목표; 유벤투스는 이적을 통해 얼마를 벌 수 있을까요?",
+  "league": "SERIEA",
+  "status": "rumor",
+  "lv": 2,
+  "src": "Football Italia",
+  "url": "https://football-italia.net/bayern-target-kaio-jorge-much-could-juventus/",
+  "fee": null,
+  "published": "2026-12-05T11:35:00+00:00"
+ },
+ {
   "id": "f5b66e159367",
   "title": "Modrić plans Milan farewell as contract ticks down",
   "player": null,
@@ -1272,31 +1298,5 @@
   "url": "https://www.mirror.co.uk/sport/football/news/alejandro-garnacho-aston-villa-chelsea-37913354",
   "fee": null,
   "published": "2026-11-25T12:08:04+00:00"
- },
- {
-  "id": "2f558b5da862",
-  "title": "'I was there when Jude Bellingham almost joined Man Utd - it's a sad state of affairs'",
-  "player": "Jude Bellingham",
-  "title_ko": "'저는 주드 벨링엄이 맨유에 거의 합류할 뻔했던 당시 상황을 지켜봤습니다. 정말 안타까운 일입니다.'",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 1,
-  "src": "Mirror Football",
-  "url": "https://www.mirror.co.uk/sport/football/news/jude-bellingham-man-utd-transfers-37913031",
-  "fee": null,
-  "published": "2026-11-25T10:30:32+00:00"
- },
- {
-  "id": "8d9500520c74",
-  "title": "I was invited to Man Utd dressing room after humiliating them - they wanted to sign me",
-  "player": "Mauricio Pochettino",
-  "title_ko": "맨유를 굴욕적으로 패배시킨 후, 맨유의 라커룸으로 초대받았습니다. 그들은 저를 영입하고 싶어 했습니다.",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 1,
-  "src": "Mirror Football",
-  "url": "https://www.mirror.co.uk/sport/football/news/man-utd-dressing-room-invited-37910641",
-  "fee": null,
-  "published": "2026-11-25T06:00:00+00:00"
  }
 ]
