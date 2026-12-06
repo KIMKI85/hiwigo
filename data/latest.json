@@ -1,5 +1,18 @@
 [
  {
+  "id": "d3a45ef7830a",
+  "title": "Inter shift January transfer focus as defence hits 10-year low",
+  "player": null,
+  "title_ko": "인터밀란, 수비가 10년 만에 최저치를 기록하며 1월 이적 시장에서 초점을 전환",
+  "league": "SERIEA",
+  "status": "rumor",
+  "lv": 2,
+  "src": "Football Italia",
+  "url": "https://football-italia.net/inter-shift-january-transfer-defence-10-low/",
+  "fee": null,
+  "published": "2026-12-06T11:04:11+00:00"
+ },
+ {
   "id": "859c8f232eaf",
   "title": "Mauvaise nouvelle confirmée pour un joueur prêt par le PSG: Moscardo victime d’une rupture des ligaments croisés avec l'Espanyol",
   "player": "Gabriel Moscardo",
@@ -1285,18 +1298,5 @@
   "url": "https://www.theguardian.com/football/2026/nov/25/club-brugge-liverpool-champions-league-match-report",
   "fee": null,
   "published": "2026-11-25T22:04:10+00:00"
- },
- {
-  "id": "a9c8b01a3b52",
-  "title": "Papers: Liverpool agree deal to sign Senegal teenager Ndiaye",
-  "player": null,
-  "title_ko": "기사: 리버풀, 세네갈 출신 청소년 선수 은디아예 영입에 합의",
-  "league": "EPL",
-  "status": "herewego",
-  "lv": 5,
-  "src": "Sky Sports Football",
-  "url": "https://www.skysports.com/football/news/12040/13616560/liverpool-transfer-news-sidy-barhama-ndiaye-agrees-deal-to-sign-for-reds-paper-talk",
-  "fee": null,
-  "published": "2026-11-25T21:40:00+00:00"
  }
 ]
