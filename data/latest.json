@@ -1,5 +1,18 @@
 [
  {
+  "id": "0f5a1dc912bb",
+  "title": "Mancini: ‘It is Manchester City’s problem, not mine’ over hidden £8m contract",
+  "player": "Roberto Mancini",
+  "title_ko": "만치니: \"8백만 파운드의 비밀 계약은 제 문제가 아니라 맨체스터 시티의 문제입니다\"",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 2,
+  "src": "Football Italia",
+  "url": "https://football-italia.net/mancini-manchester-city-problem-not-mine/",
+  "fee": "£8M",
+  "published": "2026-12-06T19:31:30+00:00"
+ },
+ {
   "id": "96e6ff1b9b15",
   "title": "Passage devant la DNCG, mercato et violences contre Sofia: ce qui s'est dit dans la réunion entre le président de l'OM et les supporters",
   "player": "Stéphane Richard",
@@ -1285,18 +1298,5 @@
   "url": "https://www.kicker.de/berger-erklaert-wechsel-einfach-nochmal-geniessen-1275269/video#omrss",
   "fee": null,
   "published": "2026-11-26T10:35:19+00:00"
- },
- {
-  "id": "47e30cd06922",
-  "title": "Everton latest: Renewed January bids for Richarlison & Zirkzee explored?",
-  "player": null,
-  "title_ko": "에버턴 최신 소식: 리샤를리송과 지르제에 대한 1월 이적 제안이 다시 검토되고 있나요?",
-  "league": "EPL",
-  "status": "nego",
-  "lv": 4,
-  "src": "Sky Sports Football",
-  "url": "https://www.skysports.com/football/live-blog/12040/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-  "fee": null,
-  "published": "2026-11-26T10:00:00+00:00"
  }
 ]
