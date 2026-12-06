@@ -1,5 +1,18 @@
 [
  {
+  "id": "ef616dc2efe2",
+  "title": "Mancini Agreement used as perfect example of Manchester City hiding £8m payment",
+  "player": null,
+  "title_ko": "맨체스터 시티가 8백만 파운드의 지급액을 은폐한 완벽한 사례로 사용된 만치니 계약",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 2,
+  "src": "Football Italia",
+  "url": "https://football-italia.net/mancini-agreement-manchester-city-hiding-8m/",
+  "fee": "£8M",
+  "published": "2026-12-06T14:31:29+00:00"
+ },
+ {
   "id": "d3a45ef7830a",
   "title": "Inter shift January transfer focus as defence hits 10-year low",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://rmcsport.bfmtv.com/football/clubs/paris-saint-germain/mercato-explorer-n-importe-quelle-opportunite-emmanuel-petit-milite-pour-que-le-psg-recrute-des-cet-hiver_AV-202611251052.html",
   "fee": null,
   "published": "2026-11-25T23:55:05+00:00"
- },
- {
-  "id": "442e049ca835",
-  "title": "Isak and Wirtz on target as resurgent Liverpool sweep aside Club Brugge",
-  "player": "Alexander Isak",
-  "title_ko": "리버풀, 클럽 브뤼헤를 제압하며 부활의 조짐을 보인 가운데 이삭과 비르츠가 득점포를 가동했습니다.",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 3,
-  "src": "Guardian Football",
-  "url": "https://www.theguardian.com/football/2026/nov/25/club-brugge-liverpool-champions-league-match-report",
-  "fee": null,
-  "published": "2026-11-25T22:04:10+00:00"
  }
 ]
