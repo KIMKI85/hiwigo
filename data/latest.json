@@ -26,6 +26,19 @@
   "published": "2026-12-07T20:34:28+00:00"
  },
  {
+  "id": "a69eebcd22a3",
+  "title": "Ten-man Rangers hold on for chaotic win at Hibs to move top of table LIVE!",
+  "player": "Ten-man Rangers",
+  "title_ko": "10명이서 경기를 치른 레인저스가 하이버니언을 상대로 혼돈의 승리를 거두며 리그 선두로 올라섰습니다!",
+  "league": "LIGUE1",
+  "status": "rumor",
+  "lv": 3,
+  "src": "Sky Sports Football",
+  "url": "https://www.skysports.com/football/hibernian-vs-rangers/live/558432",
+  "fee": null,
+  "published": "2026-12-07T18:00:00+00:00"
+ },
+ {
   "id": "763d6a971646",
   "title": "Rodrigo Mora: ‘Sporting is always a difficult game, Roma move best for both parties’",
   "player": "Rodrigo Mora",
@@ -1285,18 +1298,5 @@
   "url": "https://rmcsport.bfmtv.com/football/transferts/mercato-lucas-chevalier-envisage-un-depart-du-psg_AV-202611260976.html",
   "fee": null,
   "published": "2026-11-26T20:41:14+00:00"
- },
- {
-  "id": "e241a798f884",
-  "title": "Report: Mendes offers Conceição to Newcastle as Juventus weigh Woltemade swap",
-  "player": "Francisco Conceição",
-  "title_ko": "보도: 멘데스, 뉴캐슬에 콘세이상 영입 제안... 유벤투스는 볼테마데 스왑 영입 검토 중",
-  "league": "EPL",
-  "status": "nego",
-  "lv": 3,
-  "src": "Football Italia",
-  "url": "https://football-italia.net/mendes-offers-conceicao-to-newcastle-juventus/",
-  "fee": null,
-  "published": "2026-11-26T19:32:53+00:00"
  }
 ]
