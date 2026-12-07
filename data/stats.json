@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T20:42:12.755921+00:00",
+ "updated": "2026-12-07T08:34:17.186791+00:00",
  "competitions": {
   "EPL": {
    "name": "프리미어리그",
@@ -227,60 +227,60 @@
    ],
    "results": [
     {
-     "date": "2026-12-03",
+     "date": "2026-12-06",
      "home": "Tottenham",
-     "away": "Fulham",
-     "hs": 1,
-     "as": 1
-    },
-    {
-     "date": "2026-12-02",
-     "home": "Bournemouth",
-     "away": "Brighton Hove",
-     "hs": 0,
-     "as": 0
-    },
-    {
-     "date": "2026-12-02",
-     "home": "Newcastle",
-     "away": "Man United",
-     "hs": 2,
-     "as": 1
-    },
-    {
-     "date": "2026-12-02",
-     "home": "Brentford",
      "away": "Arsenal",
      "hs": 1,
      "as": 1
     },
     {
-     "date": "2026-12-02",
-     "home": "Aston Villa",
-     "away": "Everton",
+     "date": "2026-12-06",
+     "home": "Everton",
+     "away": "Fulham",
      "hs": 2,
+     "as": 2
+    },
+    {
+     "date": "2026-12-06",
+     "home": "Newcastle",
+     "away": "Sunderland",
+     "hs": 0,
      "as": 1
     },
     {
-     "date": "2026-12-02",
-     "home": "Man City",
-     "away": "Leeds United",
-     "hs": 2,
+     "date": "2026-12-05",
+     "home": "Brentford",
+     "away": "Man City",
+     "hs": 1,
+     "as": 1
+    },
+    {
+     "date": "2026-12-05",
+     "home": "Nottingham",
+     "away": "Brighton Hove",
+     "hs": 0,
      "as": 0
     },
     {
-     "date": "2026-12-02",
-     "home": "Chelsea",
-     "away": "Crystal Palace",
-     "hs": 2,
+     "date": "2026-12-05",
+     "home": "Man United",
+     "away": "Coventry City",
+     "hs": 3,
      "as": 1
     },
     {
-     "date": "2026-12-02",
-     "home": "Hull City",
-     "away": "Nottingham",
-     "hs": 1,
-     "as": 1
+     "date": "2026-12-05",
+     "home": "Aston Villa",
+     "away": "Crystal Palace",
+     "hs": 3,
+     "as": 3
+    },
+    {
+     "date": "2026-12-05",
+     "home": "Bournemouth",
+     "away": "Hull City",
+     "hs": 0,
+     "as": 2
     }
    ],
    "scorers": [
@@ -376,22 +376,22 @@
      "team": "Atleti",
      "crest": "https://crests.football-data.org/78.png",
      "played": 16,
-     "won": 12,
+     "won": 11,
      "draw": 1,
-     "lost": 3,
-     "gd": 18,
-     "pts": 37
+     "lost": 4,
+     "gd": 15,
+     "pts": 34
     },
     {
      "pos": 4,
      "team": "Real Betis",
      "crest": "https://crests.football-data.org/90.png",
      "played": 15,
-     "won": 8,
+     "won": 9,
      "draw": 3,
-     "lost": 4,
-     "gd": 2,
-     "pts": 27
+     "lost": 3,
+     "gd": 5,
+     "pts": 30
     },
     {
      "pos": 5,
@@ -573,6 +573,13 @@
    "results": [
     {
      "date": "2026-12-06",
+     "home": "Atleti",
+     "away": "Real Betis",
+     "hs": 5,
+     "as": 6
+    },
+    {
+     "date": "2026-12-06",
      "home": "Getafe",
      "away": "Valencia",
      "hs": 0,
@@ -618,13 +625,6 @@
      "home": "Santander",
      "away": "Deportivo",
      "hs": 1,
-     "as": 2
-    },
-    {
-     "date": "2026-12-04",
-     "home": "Alavés",
-     "away": "Espanyol",
-     "hs": 2,
      "as": 2
     }
    ],
@@ -678,16 +678,16 @@
      "assists": 2
     },
     {
+     "name": "Álex Baena",
+     "team": "Atleti",
+     "goals": 7,
+     "assists": 4
+    },
+    {
      "name": "Sergio Camello",
      "team": "Rayo Vallecano",
      "goals": 7,
      "assists": 2
-    },
-    {
-     "name": "Lucas Boyé",
-     "team": "Alavés",
-     "goals": 7,
-     "assists": 1
     }
    ]
   },
@@ -732,11 +732,11 @@
      "team": "Milan",
      "crest": "https://crests.football-data.org/98.png",
      "played": 14,
-     "won": 9,
-     "draw": 4,
+     "won": 10,
+     "draw": 3,
      "lost": 1,
-     "gd": 15,
-     "pts": 31
+     "gd": 16,
+     "pts": 33
     },
     {
      "pos": 5,
@@ -883,17 +883,6 @@
     },
     {
      "pos": 18,
-     "team": "Parma",
-     "crest": "https://crests.football-data.org/112.png",
-     "played": 14,
-     "won": 2,
-     "draw": 3,
-     "lost": 9,
-     "gd": -15,
-     "pts": 9
-    },
-    {
-     "pos": 19,
      "team": "Udinese",
      "crest": "https://crests.football-data.org/115.png",
      "played": 14,
@@ -902,6 +891,17 @@
      "lost": 9,
      "gd": -16,
      "pts": 9
+    },
+    {
+     "pos": 19,
+     "team": "Parma",
+     "crest": "https://crests.football-data.org/112.png",
+     "played": 14,
+     "won": 2,
+     "draw": 2,
+     "lost": 10,
+     "gd": -16,
+     "pts": 8
     },
     {
      "pos": 20,
@@ -917,59 +917,59 @@
    ],
    "results": [
     {
-     "date": "2026-12-04",
-     "home": "Bologna",
-     "away": "Roma",
+     "date": "2026-12-06",
+     "home": "Milan",
+     "away": "Parma",
      "hs": 1,
      "as": 0
     },
     {
-     "date": "2026-11-30",
-     "home": "Cagliari",
-     "away": "Milan",
+     "date": "2026-12-06",
+     "home": "Juventus",
+     "away": "Udinese",
+     "hs": 4,
+     "as": 0
+    },
+    {
+     "date": "2026-12-06",
+     "home": "Lazio",
+     "away": "Atalanta",
+     "hs": 2,
+     "as": 2
+    },
+    {
+     "date": "2026-12-06",
+     "home": "Genoa",
+     "away": "Torino",
+     "hs": 2,
+     "as": 2
+    },
+    {
+     "date": "2026-12-05",
+     "home": "Napoli",
+     "away": "Lecce",
      "hs": 0,
      "as": 1
     },
     {
-     "date": "2026-11-30",
-     "home": "Lecce",
-     "away": "Atalanta",
-     "hs": 1,
-     "as": 2
-    },
-    {
-     "date": "2026-11-29",
-     "home": "Como 1907",
-     "away": "Juventus",
-     "hs": 3,
-     "as": 0
-    },
-    {
-     "date": "2026-11-29",
-     "home": "Roma",
-     "away": "Monza",
+     "date": "2026-12-05",
+     "home": "Frosinone",
+     "away": "Inter",
      "hs": 4,
+     "as": 4
+    },
+    {
+     "date": "2026-12-05",
+     "home": "Monza",
+     "away": "Como 1907",
+     "hs": 2,
      "as": 0
     },
     {
-     "date": "2026-11-29",
-     "home": "Sassuolo",
-     "away": "Napoli",
-     "hs": 0,
-     "as": 0
-    },
-    {
-     "date": "2026-11-29",
-     "home": "Udinese",
-     "away": "Fiorentina",
+     "date": "2026-12-04",
+     "home": "Bologna",
+     "away": "Roma",
      "hs": 1,
-     "as": 0
-    },
-    {
-     "date": "2026-11-28",
-     "home": "Inter",
-     "away": "Genoa",
-     "hs": 4,
      "as": 0
     }
    ],
@@ -1240,60 +1240,60 @@
    ],
    "results": [
     {
-     "date": "2026-12-04",
-     "home": "Bayern",
-     "away": "SC Paderborn",
-     "hs": 1,
-     "as": 0
-    },
-    {
-     "date": "2026-11-29",
-     "home": "Dortmund",
-     "away": "Leverkusen",
-     "hs": 1,
+     "date": "2026-12-06",
+     "home": "Elversberg",
+     "away": "Stuttgart",
+     "hs": 5,
      "as": 2
     },
     {
-     "date": "2026-11-29",
-     "home": "Hoffenheim",
-     "away": "Augsburg",
+     "date": "2026-12-06",
+     "home": "Schalke",
+     "away": "Dortmund",
      "hs": 0,
-     "as": 4
+     "as": 1
     },
     {
-     "date": "2026-11-29",
+     "date": "2026-12-05",
+     "home": "Frankfurt",
+     "away": "Bremen",
+     "hs": 2,
+     "as": 1
+    },
+    {
+     "date": "2026-12-05",
+     "home": "Augsburg",
+     "away": "1. FC Köln",
+     "hs": 2,
+     "as": 0
+    },
+    {
+     "date": "2026-12-05",
      "home": "Freiburg",
-     "away": "RB Leipzig",
-     "hs": 2,
-     "as": 2
-    },
-    {
-     "date": "2026-11-28",
-     "home": "Stuttgart",
-     "away": "Frankfurt",
-     "hs": 2,
-     "as": 2
-    },
-    {
-     "date": "2026-11-28",
-     "home": "HSV",
-     "away": "Bayern",
-     "hs": 0,
-     "as": 0
-    },
-    {
-     "date": "2026-11-28",
-     "home": "SC Paderborn",
-     "away": "Schalke",
-     "hs": 8,
+     "away": "Hoffenheim",
+     "hs": 1,
      "as": 1
     },
     {
-     "date": "2026-11-28",
-     "home": "Mainz",
-     "away": "Union Berlin",
-     "hs": 2,
+     "date": "2026-12-05",
+     "home": "RB Leipzig",
+     "away": "Mainz",
+     "hs": 1,
+     "as": 3
+    },
+    {
+     "date": "2026-12-05",
+     "home": "Leverkusen",
+     "away": "M'gladbach",
+     "hs": 3,
      "as": 1
+    },
+    {
+     "date": "2026-12-05",
+     "home": "Union Berlin",
+     "away": "HSV",
+     "hs": 1,
+     "as": 2
     }
    ],
    "scorers": [
@@ -1375,6 +1375,17 @@
     },
     {
      "pos": 2,
+     "team": "Marseille",
+     "crest": "https://crests.football-data.org/516.png",
+     "played": 13,
+     "won": 8,
+     "draw": 0,
+     "lost": 5,
+     "gd": 10,
+     "pts": 24
+    },
+    {
+     "pos": 3,
      "team": "Paris FC",
      "crest": "https://crests.football-data.org/1045.png",
      "played": 13,
@@ -1385,7 +1396,7 @@
      "pts": 24
     },
     {
-     "pos": 3,
+     "pos": 4,
      "team": "Olympique Lyon",
      "crest": "https://crests.football-data.org/523.png",
      "played": 13,
@@ -1396,7 +1407,7 @@
      "pts": 23
     },
     {
-     "pos": 4,
+     "pos": 5,
      "team": "Monaco",
      "crest": "https://crests.football-data.org/548.png",
      "played": 13,
@@ -1405,17 +1416,6 @@
      "lost": 2,
      "gd": 5,
      "pts": 23
-    },
-    {
-     "pos": 5,
-     "team": "Marseille",
-     "crest": "https://crests.football-data.org/516.png",
-     "played": 13,
-     "won": 7,
-     "draw": 1,
-     "lost": 5,
-     "gd": 9,
-     "pts": 22
     },
     {
      "pos": 6,
@@ -1445,10 +1445,10 @@
      "crest": "https://crests.football-data.org/522.png",
      "played": 13,
      "won": 6,
-     "draw": 3,
-     "lost": 4,
-     "gd": 5,
-     "pts": 21
+     "draw": 2,
+     "lost": 5,
+     "gd": 4,
+     "pts": 20
     },
     {
      "pos": 9,
@@ -1564,6 +1564,13 @@
    "results": [
     {
      "date": "2026-12-06",
+     "home": "Marseille",
+     "away": "Nice",
+     "hs": 1,
+     "as": 0
+    },
+    {
+     "date": "2026-12-06",
      "home": "Stade Rennais",
      "away": "Brest",
      "hs": 4,
@@ -1610,13 +1617,6 @@
      "away": "Auxerre",
      "hs": 1,
      "as": 1
-    },
-    {
-     "date": "2026-12-04",
-     "home": "Toulouse",
-     "away": "PSG",
-     "hs": 0,
-     "as": 2
     }
    ],
    "scorers": [
