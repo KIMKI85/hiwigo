@@ -1,5 +1,18 @@
 [
  {
+  "id": "0857835098c6",
+  "title": "Haaland wants to join Barcelona - Tuesday's gossip",
+  "player": "Erling Haaland",
+  "title_ko": "홀란드가 바르셀로나 이적을 원한다 - 화요일의 가십",
+  "league": "LALIGA",
+  "status": "rumor",
+  "lv": 3,
+  "src": "BBC Sport Football",
+  "url": "https://www.bbc.co.uk/sport/football/articles/cm8945q31ed1o?at_medium=RSS&at_campaign=rss",
+  "fee": null,
+  "published": "2026-12-07T21:16:15+00:00"
+ },
+ {
   "id": "38f44df8a477",
   "title": "Former Milan chief Galliani questions timing of transfer probe ahead of FIGC elections",
   "player": "Adriano Galliani",
@@ -1285,18 +1298,5 @@
   "url": "https://football-italia.net/mendes-offers-conceicao-to-newcastle-juventus/",
   "fee": null,
   "published": "2026-11-26T19:32:53+00:00"
- },
- {
-  "id": "d41ebe895291",
-  "title": "Calvert-Lewin signs new Leeds deal until 2029",
-  "player": "Dominic Calvert-Lewin",
-  "title_ko": "칼버트-르윈, 2029년까지 리즈와 새 계약 체결",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 3,
-  "src": "BBC Sport Football",
-  "url": "https://www.bbc.co.uk/sport/football/articles/cx62pnz1evv4o?at_medium=RSS&at_campaign=rss",
-  "fee": null,
-  "published": "2026-11-26T18:00:31+00:00"
  }
 ]
