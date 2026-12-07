@@ -1,5 +1,18 @@
 [
  {
+  "id": "b2afe59c0e5a",
+  "title": "Today’s Papers – Milan join title race, De Laurentiis pushes Allegri out of Napoli",
+  "player": "De Laurentiis",
+  "title_ko": "오늘의 신문 – AC 밀란, 우승 경쟁에 합류. 데 라우렌티스, 알레그리를 나폴리에서 내쫓다",
+  "league": "SERIEA",
+  "status": "rumor",
+  "lv": 2,
+  "src": "Football Italia",
+  "url": "https://football-italia.net/todays-papers-milan-title-race-allegri-napoli/",
+  "fee": null,
+  "published": "2026-12-07T08:24:04+00:00"
+ },
+ {
   "id": "694d153da0fe",
   "title": "DIRECT. Mercato: toutes les infos et rumeurs du 7 décembre 2026 sur le marché des transferts en live",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://football-italia.net/report-robinio-vaz-roma-6-months-hull-city/",
   "fee": null,
   "published": "2026-11-26T15:32:51+00:00"
- },
- {
-  "id": "1e37e966d002",
-  "title": "Report: Inter interested in Arsenal’s Mosquera but January deal looking difficult",
-  "player": "Cristhian Mosquera",
-  "title_ko": "보도: 인터밀란, 아스널의 모스케라 영입에 관심 있지만 1월 이적은 어려울 것으로 전망",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 2,
-  "src": "Football Italia",
-  "url": "https://football-italia.net/report-inter-interested-in-arsenals-mosquera/",
-  "fee": null,
-  "published": "2026-11-26T11:39:18+00:00"
  }
 ]
