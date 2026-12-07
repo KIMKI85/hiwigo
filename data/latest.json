@@ -1,5 +1,18 @@
 [
  {
+  "id": "18f6626f9978",
+  "title": "Liverpool's Bezos deal: All the key questions answered",
+  "player": "Liverpool's Bezos",
+  "title_ko": null,
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "Sky Sports Football",
+  "url": "https://www.skysports.com/football/news/12040/13621190/liverpool-key-questions-answered-as-jeff-bezos-consortium-wins-ifr-approval-to-buy-reds-stake",
+  "fee": null,
+  "published": "2026-12-07T12:51:00+00:00"
+ },
+ {
   "id": "fccecd4344f2",
   "title": "Ex-Serie A star feels January transfer window could give Milan edge in title race",
   "player": "Luca Marchegiani",
@@ -1285,18 +1298,5 @@
   "url": "https://rmcsport.bfmtv.com/football/clubs/paris-saint-germain/psg-ll-va-falloir-trouver-la-petite-pepite-rothen-milite-pour-un-mercato-actif-apres-les-blessures-de-doue-et-kvaratskhelia_AV-202611260868.html",
   "fee": null,
   "published": "2026-11-26T17:55:06+00:00"
- },
- {
-  "id": "dcec9def8740",
-  "title": "Carlos Augusto arrives to sign new improved Inter contract to June 2031",
-  "player": "Carlos Augusto",
-  "title_ko": "카를로스 아우구스토가 2031년 6월까지 연장된 새로운 인터밀란 계약에 서명하기 위해 도착했습니다.",
-  "league": "SERIEA",
-  "status": "rumor",
-  "lv": 2,
-  "src": "Football Italia",
-  "url": "https://football-italia.net/carlos-augusto-new-improved-inter-contract/",
-  "fee": null,
-  "published": "2026-11-26T15:54:55+00:00"
  }
 ]
