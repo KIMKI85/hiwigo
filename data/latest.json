@@ -1,5 +1,18 @@
 [
  {
+  "id": "38f44df8a477",
+  "title": "Former Milan chief Galliani questions timing of transfer probe ahead of FIGC elections",
+  "player": "Adriano Galliani",
+  "title_ko": "전 AC밀란 구단주 갈리아니, FIGC 선거를 앞두고 이적 조사 시점에 의문을 제기",
+  "league": "SERIEA",
+  "status": "rumor",
+  "lv": 2,
+  "src": "Football Italia",
+  "url": "https://football-italia.net/galliani-questions-timing-probe-figc/",
+  "fee": null,
+  "published": "2026-12-07T20:34:28+00:00"
+ },
+ {
   "id": "763d6a971646",
   "title": "Rodrigo Mora: ‘Sporting is always a difficult game, Roma move best for both parties’",
   "player": "Rodrigo Mora",
@@ -1285,18 +1298,5 @@
   "url": "https://www.bbc.co.uk/sport/football/articles/cx62pnz1evv4o?at_medium=RSS&at_campaign=rss",
   "fee": null,
   "published": "2026-11-26T18:00:31+00:00"
- },
- {
-  "id": "8f5dfd8c9a38",
-  "title": "Calvert-Lewin signs new Leeds deal",
-  "player": "Dominic Calvert-Lewin",
-  "title_ko": "칼버트-르윈, 리즈와 새 계약 체결",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 3,
-  "src": "Sky Sports Football",
-  "url": "https://www.skysports.com/football/news/12040/13616913/dominic-calvert-lewis-leeds-striker-signs-new-deal-until-2029-with-premier-league-club",
-  "fee": null,
-  "published": "2026-11-26T18:00:00+00:00"
  }
 ]
