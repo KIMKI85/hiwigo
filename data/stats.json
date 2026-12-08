@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T02:17:19.576649+00:00",
+ "updated": "2026-12-08T18:46:25.077353+00:00",
  "competitions": {
   "EPL": {
    "name": "프리미어리그",
@@ -1841,6 +1841,17 @@
     },
     {
      "pos": 15,
+     "team": "Villarreal",
+     "crest": "https://crests.football-data.org/94.png",
+     "played": 6,
+     "won": 3,
+     "draw": 0,
+     "lost": 3,
+     "gd": -4,
+     "pts": 9
+    },
+    {
+     "pos": 16,
      "team": "Bayern",
      "crest": "https://crests.football-data.org/5.png",
      "played": 5,
@@ -1851,7 +1862,7 @@
      "pts": 8
     },
     {
-     "pos": 16,
+     "pos": 17,
      "team": "Fenerbahçe",
      "crest": "https://crests.football-data.org/613.png",
      "played": 5,
@@ -1862,7 +1873,7 @@
      "pts": 8
     },
     {
-     "pos": 17,
+     "pos": 18,
      "team": "Stuttgart",
      "crest": "https://crests.football-data.org/10.png",
      "played": 5,
@@ -1873,7 +1884,7 @@
      "pts": 7
     },
     {
-     "pos": 18,
+     "pos": 19,
      "team": "Atleti",
      "crest": "https://crests.football-data.org/78.png",
      "played": 5,
@@ -1884,7 +1895,7 @@
      "pts": 7
     },
     {
-     "pos": 19,
+     "pos": 20,
      "team": "Man United",
      "crest": "https://crests.football-data.org/66.png",
      "played": 5,
@@ -1895,7 +1906,18 @@
      "pts": 7
     },
     {
-     "pos": 20,
+     "pos": 21,
+     "team": "Viking",
+     "crest": "https://crests.football-data.org/5720.png",
+     "played": 6,
+     "won": 2,
+     "draw": 1,
+     "lost": 3,
+     "gd": -2,
+     "pts": 7
+    },
+    {
+     "pos": 22,
      "team": "Bodø/Glimt",
      "crest": "https://crests.football-data.org/5721.png",
      "played": 5,
@@ -1906,7 +1928,7 @@
      "pts": 7
     },
     {
-     "pos": 21,
+     "pos": 23,
      "team": "LASK",
      "crest": "https://crests.football-data.org/2016.png",
      "played": 5,
@@ -1917,7 +1939,7 @@
      "pts": 6
     },
     {
-     "pos": 22,
+     "pos": 24,
      "team": "Porto",
      "crest": "https://crests.football-data.org/503.png",
      "played": 5,
@@ -1928,7 +1950,7 @@
      "pts": 6
     },
     {
-     "pos": 23,
+     "pos": 25,
      "team": "RB Leipzig",
      "crest": "https://crests.football-data.org/721.png",
      "played": 5,
@@ -1939,18 +1961,7 @@
      "pts": 6
     },
     {
-     "pos": 24,
-     "team": "Villarreal",
-     "crest": "https://crests.football-data.org/94.png",
-     "played": 5,
-     "won": 2,
-     "draw": 0,
-     "lost": 3,
-     "gd": -5,
-     "pts": 6
-    },
-    {
-     "pos": 25,
+     "pos": 26,
      "team": "Roma",
      "crest": "https://crests.football-data.org/100.png",
      "played": 5,
@@ -1961,7 +1972,7 @@
      "pts": 5
     },
     {
-     "pos": 26,
+     "pos": 27,
      "team": "Shaktar",
      "crest": "https://crests.football-data.org/1887.png",
      "played": 5,
@@ -1969,17 +1980,6 @@
      "draw": 1,
      "lost": 3,
      "gd": -1,
-     "pts": 4
-    },
-    {
-     "pos": 27,
-     "team": "Viking",
-     "crest": "https://crests.football-data.org/5720.png",
-     "played": 5,
-     "won": 1,
-     "draw": 1,
-     "lost": 3,
-     "gd": -3,
      "pts": 4
     },
     {
@@ -2030,22 +2030,22 @@
      "pos": 32,
      "team": "Feyenoord",
      "crest": "https://crests.football-data.org/675.png",
-     "played": 5,
+     "played": 6,
      "won": 1,
      "draw": 0,
-     "lost": 4,
-     "gd": -8,
+     "lost": 5,
+     "gd": -9,
      "pts": 3
     },
     {
      "pos": 33,
      "team": "Sabah FK",
      "crest": "https://crests.football-data.org/10233.png",
-     "played": 5,
+     "played": 6,
      "won": 1,
      "draw": 0,
-     "lost": 4,
-     "gd": -9,
+     "lost": 5,
+     "gd": -10,
      "pts": 3
     },
     {
