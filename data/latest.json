@@ -1,5 +1,18 @@
 [
  {
+  "id": "0afba1b83f8d",
+  "title": "Mercato: le Barça et rien d'autre... Les consignes précises d'Erling Haaland à son clan pour l'après-Manchester City",
+  "player": "Erling Haaland",
+  "title_ko": "이적 시장: 바르셀로나 외에는 없다... 맨체스터 시티 이후를 위한 엘링 홀란드의 측근들에게 전한 구체적인 지침",
+  "league": "LALIGA",
+  "status": "rumor",
+  "lv": 3,
+  "src": "RMC Sport (FR)",
+  "url": "https://rmcsport.bfmtv.com/football/transferts/mercato-le-barca-et-rien-d-autre-les-consignes-precises-d-erling-haaland-a-son-clan-pour-l-apres-manchester-city_AV-202612080441.html",
+  "fee": null,
+  "published": "2026-12-08T11:58:05+00:00"
+ },
+ {
   "id": "1863ae7da844",
   "title": "Declan Rice commits long-term future to Arsenal by signing contract to 2031",
   "player": "Declan Rice",
@@ -1285,18 +1298,5 @@
   "url": "https://rmcsport.bfmtv.com/football/clubs/paris-saint-germain/direct-psg-suivez-la-conference-de-luis-enrique-avant-la-reception-de-lorient-en-live_LN-202611270457.html",
   "fee": null,
   "published": "2026-11-27T12:38:01+00:00"
- },
- {
-  "id": "b8d7628c8ce5",
-  "title": "Nico Paz’s stance on potential Man Utd move and Real Madrid return revealed",
-  "player": "Nico Paz",
-  "title_ko": "니코 파스의 맨유 이적 가능성과 레알 마드리드 복귀에 대한 입장 공개",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 2,
-  "src": "Football Italia",
-  "url": "https://football-italia.net/nico-paz-stance-real-madrid-return-man-utd/",
-  "fee": null,
-  "published": "2026-11-27T12:12:25+00:00"
  }
 ]
