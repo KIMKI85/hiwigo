@@ -1,5 +1,31 @@
 [
  {
+  "id": "7085fd8e18a0",
+  "title": "Milan make Cisse transfer decision amid Brighton and Arsenal speculation",
+  "player": "Alphadjo Cisse",
+  "title_ko": "밀란, 브라이턴과 아스널의 관심을 받는 시세의 이적에 대한 결정을 내리다",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 2,
+  "src": "Football Italia",
+  "url": "https://football-italia.net/milan-cisse-transfer-brighton-arsenal-transfer/",
+  "fee": null,
+  "published": "2026-12-08T10:08:21+00:00"
+ },
+ {
+  "id": "b0572e140f83",
+  "title": "Rice signs new Arsenal contract until 2031",
+  "player": "Declan Rice",
+  "title_ko": "라이스, 2031년까지 아스널과 새 계약 체결",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "Sky Sports Football",
+  "url": "https://www.skysports.com/football/news/12040/13519251/declan-rice-contract-arsenal-midfielder-extends-deal-at-premier-league-champions-until-2031-with-option-of-further-year",
+  "fee": null,
+  "published": "2026-12-08T10:00:00+00:00"
+ },
+ {
   "id": "f87804cf0d9c",
   "title": "Mercato: \"Je plaisante avec mes proches\", la réponse cash de Rodrigo Mora aux rumeurs l'envoyant au PSG",
   "player": "Rodrigo Mora",
