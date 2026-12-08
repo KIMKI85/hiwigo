@@ -1,5 +1,18 @@
 [
  {
+  "id": "6e5ff5510963",
+  "title": "OM: le discours très rassurant du président Stéphane Richard avant le mercato d'hiver",
+  "player": "Stéphane Richard",
+  "title_ko": "OM: 겨울 이적 시장을 앞두고 스테판 리샤르 회장의 매우 안심이 되는 발언",
+  "league": "LIGUE1",
+  "status": "rumor",
+  "lv": 3,
+  "src": "RMC Sport (FR)",
+  "url": "https://rmcsport.bfmtv.com/football/clubs/olympique-marseille/om-le-discours-tres-rassurant-du-president-stephane-richard-avant-le-mercato-d-hiver_AV-202612080832.html",
+  "fee": null,
+  "published": "2026-12-08T19:41:46+00:00"
+ },
+ {
   "id": "cbc3f4975374",
   "title": "Report: Three Serie A clubs interested in Sebastiano Esposito, who wants January transfer",
   "player": "Sebastiano Esposito",
@@ -1285,18 +1298,5 @@
   "url": "https://www.skysports.com/football/news/12040/13617211/ryan-naderi-rangers-manager-derek-mcinnes-hopes-to-tie-down-striker-as-jamestown-analytics-search-revealed",
   "fee": null,
   "published": "2026-11-27T13:55:00+00:00"
- },
- {
-  "id": "75c3d784718e",
-  "title": "Chelsea chase Jacobo Ramon and make Badiashile transfer decision",
-  "player": "Jacobo Ramon",
-  "title_ko": "첼시, 하코보 라몬 영입 추진 및 바디아실 이적 결정",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 2,
-  "src": "Football Italia",
-  "url": "https://football-italia.net/chelsea-chase-ramon-badiashile-transfer-2027/",
-  "fee": null,
-  "published": "2026-11-27T13:45:29+00:00"
  }
 ]
