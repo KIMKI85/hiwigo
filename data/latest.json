@@ -1,5 +1,18 @@
 [
  {
+  "id": "f87804cf0d9c",
+  "title": "Mercato: \"Je plaisante avec mes proches\", la réponse cash de Rodrigo Mora aux rumeurs l'envoyant au PSG",
+  "player": "Rodrigo Mora",
+  "title_ko": "이적 시장: \"저는 가족들과 농담을 하는 겁니다.\" 파리 생제르맹(PSG) 이적설에 대한 로드리고 모라(Rodrigo Mora)의 솔직한 답변",
+  "league": "LIGUE1",
+  "status": "rumor",
+  "lv": 3,
+  "src": "RMC Sport (FR)",
+  "url": "https://rmcsport.bfmtv.com/football/transferts/mercato-je-plaisante-avec-mes-proches-la-reponse-cash-de-rodrigo-mora-aux-rumeurs-l-envoyant-au-psg_AV-202612080348.html",
+  "fee": null,
+  "published": "2026-12-08T09:52:40+00:00"
+ },
+ {
   "id": "58b94769a494",
   "title": "Arsenal midfielder Rice commits to new long-term contract",
   "player": "Declan Rice",
@@ -1285,18 +1298,5 @@
   "url": "https://www.mirror.co.uk/sport/football/transfer-news/pochettino-manchester-united-calvert-lewin-37920551",
   "fee": null,
   "published": "2026-11-27T06:00:00+00:00"
- },
- {
-  "id": "2701b2e56cac",
-  "title": "Ilzer wechselt gegen seinen Ex-Klub den Sieg ein",
-  "player": "Ex-Klub den Sieg",
-  "title_ko": "일처, 자신의 전 소속팀을 상대로 승리를 거두다",
-  "league": "BUND",
-  "status": "rumor",
-  "lv": 3,
-  "src": "kicker Fussball (DE)",
-  "url": "https://www.kicker.de/ilzer-wechselt-gegen-seinen-ex-klub-den-sieg-ein-1275415/artikel#omrss",
-  "fee": null,
-  "published": "2026-11-26T22:21:07+00:00"
  }
 ]
