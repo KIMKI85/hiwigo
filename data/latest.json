@@ -1,5 +1,18 @@
 [
  {
+  "id": "d77685c41dcf",
+  "title": "Ligue 1: une bonne nouvelle venue de la DNCG pour Monaco avant le mercato",
+  "player": null,
+  "title_ko": "리그 1: 이적 시장을 앞두고 DNCG에서 AS 모나코에 전한 좋은 소식",
+  "league": "LIGUE1",
+  "status": "rumor",
+  "lv": 3,
+  "src": "RMC Sport (FR)",
+  "url": "https://rmcsport.bfmtv.com/football/ligue-1/ligue-1-une-bonne-nouvelle-venue-de-la-dncg-pour-monaco-avant-le-mercato_AV-202612080882.html",
+  "fee": null,
+  "published": "2026-12-08T20:59:19+00:00"
+ },
+ {
   "id": "6e5ff5510963",
   "title": "OM: le discours très rassurant du président Stéphane Richard avant le mercato d'hiver",
   "player": "Stéphane Richard",
@@ -1285,18 +1298,5 @@
   "url": "https://www.skysports.com/football/news/12040/13617215/bruno-fernandes-man-utd-activate-captains-12-month-option-to-extend-contract-which-now-ends-in-2028",
   "fee": null,
   "published": "2026-11-27T14:10:00+00:00"
- },
- {
-  "id": "3f68d31a880c",
-  "title": "McInnes reveals Hearts Naderi interest before Rangers move as new deal discussed",
-  "player": "Hearts Naderi",
-  "title_ko": "맥이너스가 레인저스 이적 전에 하츠가 나데리 영입에 관심을 보였다고 밝히며 새로운 계약에 대해 논의",
-  "league": "SERIEA",
-  "status": "rumor",
-  "lv": 3,
-  "src": "Sky Sports Football",
-  "url": "https://www.skysports.com/football/news/12040/13617211/ryan-naderi-rangers-manager-derek-mcinnes-hopes-to-tie-down-striker-as-jamestown-analytics-search-revealed",
-  "fee": null,
-  "published": "2026-11-27T13:55:00+00:00"
  }
 ]
