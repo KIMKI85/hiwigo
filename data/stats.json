@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T08:34:17.186791+00:00",
+ "updated": "2026-12-08T02:17:19.576649+00:00",
  "competitions": {
   "EPL": {
    "name": "프리미어리그",
@@ -397,12 +397,12 @@
      "pos": 5,
      "team": "Sevilla FC",
      "crest": "https://crests.football-data.org/559.png",
-     "played": 14,
-     "won": 6,
+     "played": 15,
+     "won": 7,
      "draw": 4,
      "lost": 4,
-     "gd": 0,
-     "pts": 22
+     "gd": 5,
+     "pts": 25
     },
     {
      "pos": 6,
@@ -562,15 +562,22 @@
      "pos": 20,
      "team": "Málaga",
      "crest": "https://crests.football-data.org/84.png",
-     "played": 14,
+     "played": 15,
      "won": 0,
      "draw": 5,
-     "lost": 9,
-     "gd": -16,
+     "lost": 10,
+     "gd": -21,
      "pts": 5
     }
    ],
    "results": [
+    {
+     "date": "2026-12-07",
+     "home": "Sevilla FC",
+     "away": "Málaga",
+     "hs": 6,
+     "as": 1
+    },
     {
      "date": "2026-12-06",
      "home": "Atleti",
@@ -619,13 +626,6 @@
      "away": "Levante",
      "hs": 2,
      "as": 1
-    },
-    {
-     "date": "2026-12-05",
-     "home": "Santander",
-     "away": "Deportivo",
-     "hs": 1,
-     "as": 2
     }
    ],
    "scorers": [
@@ -819,11 +819,11 @@
      "pos": 12,
      "team": "Cagliari",
      "crest": "https://crests.football-data.org/104.png",
-     "played": 13,
+     "played": 14,
      "won": 5,
      "draw": 1,
-     "lost": 7,
-     "gd": -8,
+     "lost": 8,
+     "gd": -10,
      "pts": 16
     },
     {
@@ -863,26 +863,37 @@
      "pos": 16,
      "team": "Fiorentina",
      "crest": "https://crests.football-data.org/99.png",
-     "played": 13,
-     "won": 2,
+     "played": 14,
+     "won": 3,
      "draw": 3,
      "lost": 8,
-     "gd": -12,
-     "pts": 9
+     "gd": -10,
+     "pts": 12
     },
     {
      "pos": 17,
-     "team": "Sassuolo",
-     "crest": "https://crests.football-data.org/471.png",
-     "played": 13,
-     "won": 2,
-     "draw": 3,
-     "lost": 8,
-     "gd": -15,
-     "pts": 9
+     "team": "Venezia FC",
+     "crest": "https://crests.football-data.org/454.png",
+     "played": 14,
+     "won": 3,
+     "draw": 1,
+     "lost": 10,
+     "gd": -16,
+     "pts": 10
     },
     {
      "pos": 18,
+     "team": "Sassuolo",
+     "crest": "https://crests.football-data.org/471.png",
+     "played": 14,
+     "won": 2,
+     "draw": 3,
+     "lost": 9,
+     "gd": -16,
+     "pts": 9
+    },
+    {
+     "pos": 19,
      "team": "Udinese",
      "crest": "https://crests.football-data.org/115.png",
      "played": 14,
@@ -893,7 +904,7 @@
      "pts": 9
     },
     {
-     "pos": 19,
+     "pos": 20,
      "team": "Parma",
      "crest": "https://crests.football-data.org/112.png",
      "played": 14,
@@ -902,20 +913,23 @@
      "lost": 10,
      "gd": -16,
      "pts": 8
-    },
-    {
-     "pos": 20,
-     "team": "Venezia FC",
-     "crest": "https://crests.football-data.org/454.png",
-     "played": 13,
-     "won": 2,
-     "draw": 1,
-     "lost": 10,
-     "gd": -17,
-     "pts": 7
     }
    ],
    "results": [
+    {
+     "date": "2026-12-07",
+     "home": "Fiorentina",
+     "away": "Cagliari",
+     "hs": 3,
+     "as": 1
+    },
+    {
+     "date": "2026-12-07",
+     "home": "Venezia FC",
+     "away": "Sassuolo",
+     "hs": 2,
+     "as": 1
+    },
     {
      "date": "2026-12-06",
      "home": "Milan",
@@ -957,20 +971,6 @@
      "away": "Inter",
      "hs": 4,
      "as": 4
-    },
-    {
-     "date": "2026-12-05",
-     "home": "Monza",
-     "away": "Como 1907",
-     "hs": 2,
-     "as": 0
-    },
-    {
-     "date": "2026-12-04",
-     "home": "Bologna",
-     "away": "Roma",
-     "hs": 1,
-     "as": 0
     }
    ],
    "scorers": [
