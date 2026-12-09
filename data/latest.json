@@ -1,5 +1,18 @@
 [
  {
+  "id": "49824942e7e3",
+  "title": "DIRECT. Arsenal-Real Madrid: le Real Madrid remporte un choc de haute-volée et signe un 6e succès en autant de journée, Mbappé double buteur",
+  "player": "José Mourinho",
+  "title_ko": "생중계. 아스널-레알 마드리드: 레알 마드리드가 치열한 접전을 펼친 끝에 승리하며 6경기 연속 승리를 거뒀고, 음바페는 멀티골을 기록했습니다.",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "RMC Sport (FR)",
+  "url": "https://rmcsport.bfmtv.com/football/ligue-des-champions/direct-arsenal-real-madrid-suivez-le-match-de-la-6e-journee-de-ligue-des-champions-en-live_LS-202612090446.html",
+  "fee": null,
+  "published": "2026-12-09T21:57:21+00:00"
+ },
+ {
   "id": "b2ed812c08bc",
   "title": "LIVE! Früher Wechsel bei Inter Mailand - BVB um Kontrolle bemüht",
   "player": "Früher Wechsel",
@@ -1285,18 +1298,5 @@
   "url": "https://www.theguardian.com/football/2026/nov/27/arteta-sets-arsenal-100-point-premier-league-target-to-emulate-manchester-city",
   "fee": null,
   "published": "2026-11-27T22:30:22+00:00"
- },
- {
-  "id": "5a8eb6873f49",
-  "title": "Mercato: Franck Haise à Rennes, c’est fini",
-  "player": "Franck Haise",
-  "title_ko": "이적 시장: 프랑크 아이제, 렌행 이적 확정",
-  "league": "LIGUE1",
-  "status": "rumor",
-  "lv": 3,
-  "src": "RMC Sport (FR)",
-  "url": "https://rmcsport.bfmtv.com/football/ligue-1/mercato-franck-haise-a-rennes-c-est-fini_AV-202611270813.html",
-  "fee": null,
-  "published": "2026-11-27T17:58:06+00:00"
  }
 ]
