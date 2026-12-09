@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T18:46:25.077353+00:00",
+ "updated": "2026-12-09T11:40:52.685142+00:00",
  "competitions": {
   "EPL": {
    "name": "프리미어리그",
@@ -1687,6 +1687,17 @@
    "standings": [
     {
      "pos": 1,
+     "team": "Barça",
+     "crest": "https://crests.football-data.org/81.png",
+     "played": 6,
+     "won": 5,
+     "draw": 0,
+     "lost": 1,
+     "gd": 12,
+     "pts": 15
+    },
+    {
+     "pos": 2,
      "team": "Real Madrid",
      "crest": "https://crests.football-data.org/86.png",
      "played": 5,
@@ -1697,18 +1708,18 @@
      "pts": 15
     },
     {
-     "pos": 2,
+     "pos": 3,
      "team": "PSG",
      "crest": "https://crests.football-data.org/524.png",
-     "played": 5,
+     "played": 6,
      "won": 4,
-     "draw": 1,
+     "draw": 2,
      "lost": 0,
      "gd": 15,
-     "pts": 13
+     "pts": 14
     },
     {
-     "pos": 3,
+     "pos": 4,
      "team": "Como 1907",
      "crest": "https://crests.football-data.org/7397.png",
      "played": 5,
@@ -1716,17 +1727,6 @@
      "draw": 0,
      "lost": 1,
      "gd": 14,
-     "pts": 12
-    },
-    {
-     "pos": 4,
-     "team": "Barça",
-     "crest": "https://crests.football-data.org/81.png",
-     "played": 5,
-     "won": 4,
-     "draw": 0,
-     "lost": 1,
-     "gd": 11,
      "pts": 12
     },
     {
@@ -1764,28 +1764,39 @@
     },
     {
      "pos": 8,
-     "team": "Man City",
-     "crest": "https://crests.football-data.org/65.png",
-     "played": 5,
+     "team": "Sporting CP",
+     "crest": "https://crests.football-data.org/498.png",
+     "played": 6,
+     "won": 3,
+     "draw": 2,
+     "lost": 1,
+     "gd": 4,
+     "pts": 11
+    },
+    {
+     "pos": 9,
+     "team": "Aston Villa",
+     "crest": "https://crests.football-data.org/58.png",
+     "played": 6,
      "won": 3,
      "draw": 1,
-     "lost": 1,
+     "lost": 2,
      "gd": 5,
      "pts": 10
     },
     {
-     "pos": 9,
-     "team": "Sporting CP",
-     "crest": "https://crests.football-data.org/498.png",
-     "played": 5,
+     "pos": 10,
+     "team": "Man City",
+     "crest": "https://crests.football-data.org/65.png",
+     "played": 6,
      "won": 3,
      "draw": 1,
-     "lost": 1,
+     "lost": 2,
      "gd": 4,
      "pts": 10
     },
     {
-     "pos": 10,
+     "pos": 11,
      "team": "Dortmund",
      "crest": "https://crests.football-data.org/4.png",
      "played": 5,
@@ -1796,18 +1807,18 @@
      "pts": 10
     },
     {
-     "pos": 11,
-     "team": "Aston Villa",
-     "crest": "https://crests.football-data.org/58.png",
-     "played": 5,
+     "pos": 12,
+     "team": "Galatasaray",
+     "crest": "https://crests.football-data.org/610.png",
+     "played": 6,
      "won": 3,
-     "draw": 0,
+     "draw": 1,
      "lost": 2,
-     "gd": 5,
-     "pts": 9
+     "gd": 0,
+     "pts": 10
     },
     {
-     "pos": 12,
+     "pos": 13,
      "team": "Inter",
      "crest": "https://crests.football-data.org/108.png",
      "played": 5,
@@ -1818,24 +1829,13 @@
      "pts": 9
     },
     {
-     "pos": 13,
+     "pos": 14,
      "team": "Club Brugge",
      "crest": "https://crests.football-data.org/851.png",
-     "played": 5,
+     "played": 6,
      "won": 3,
      "draw": 0,
-     "lost": 2,
-     "gd": 1,
-     "pts": 9
-    },
-    {
-     "pos": 14,
-     "team": "Galatasaray",
-     "crest": "https://crests.football-data.org/610.png",
-     "played": 5,
-     "won": 3,
-     "draw": 0,
-     "lost": 2,
+     "lost": 3,
      "gd": 0,
      "pts": 9
     },
@@ -1847,22 +1847,33 @@
      "won": 3,
      "draw": 0,
      "lost": 3,
-     "gd": -4,
+     "gd": -3,
      "pts": 9
     },
     {
      "pos": 16,
      "team": "Bayern",
      "crest": "https://crests.football-data.org/5.png",
-     "played": 5,
+     "played": 6,
      "won": 2,
      "draw": 2,
-     "lost": 1,
-     "gd": 6,
+     "lost": 2,
+     "gd": 4,
      "pts": 8
     },
     {
      "pos": 17,
+     "team": "Man United",
+     "crest": "https://crests.football-data.org/66.png",
+     "played": 6,
+     "won": 2,
+     "draw": 2,
+     "lost": 2,
+     "gd": 0,
+     "pts": 8
+    },
+    {
+     "pos": 18,
      "team": "Fenerbahçe",
      "crest": "https://crests.football-data.org/613.png",
      "played": 5,
@@ -1873,7 +1884,7 @@
      "pts": 8
     },
     {
-     "pos": 18,
+     "pos": 19,
      "team": "Stuttgart",
      "crest": "https://crests.football-data.org/10.png",
      "played": 5,
@@ -1884,7 +1895,7 @@
      "pts": 7
     },
     {
-     "pos": 19,
+     "pos": 20,
      "team": "Atleti",
      "crest": "https://crests.football-data.org/78.png",
      "played": 5,
@@ -1892,17 +1903,6 @@
      "draw": 1,
      "lost": 2,
      "gd": 1,
-     "pts": 7
-    },
-    {
-     "pos": 20,
-     "team": "Man United",
-     "crest": "https://crests.football-data.org/66.png",
-     "played": 5,
-     "won": 2,
-     "draw": 1,
-     "lost": 2,
-     "gd": 0,
      "pts": 7
     },
     {
@@ -1918,6 +1918,28 @@
     },
     {
      "pos": 22,
+     "team": "Napoli",
+     "crest": "https://crests.football-data.org/113.png",
+     "played": 6,
+     "won": 2,
+     "draw": 1,
+     "lost": 3,
+     "gd": -4,
+     "pts": 7
+    },
+    {
+     "pos": 23,
+     "team": "RB Leipzig",
+     "crest": "https://crests.football-data.org/721.png",
+     "played": 6,
+     "won": 2,
+     "draw": 1,
+     "lost": 3,
+     "gd": -4,
+     "pts": 7
+    },
+    {
+     "pos": 24,
      "team": "Bodø/Glimt",
      "crest": "https://crests.football-data.org/5721.png",
      "played": 5,
@@ -1928,7 +1950,18 @@
      "pts": 7
     },
     {
-     "pos": 23,
+     "pos": 25,
+     "team": "Roma",
+     "crest": "https://crests.football-data.org/100.png",
+     "played": 6,
+     "won": 1,
+     "draw": 3,
+     "lost": 2,
+     "gd": 2,
+     "pts": 6
+    },
+    {
+     "pos": 26,
      "team": "LASK",
      "crest": "https://crests.football-data.org/2016.png",
      "played": 5,
@@ -1939,7 +1972,7 @@
      "pts": 6
     },
     {
-     "pos": 24,
+     "pos": 27,
      "team": "Porto",
      "crest": "https://crests.football-data.org/503.png",
      "played": 5,
@@ -1950,29 +1983,7 @@
      "pts": 6
     },
     {
-     "pos": 25,
-     "team": "RB Leipzig",
-     "crest": "https://crests.football-data.org/721.png",
-     "played": 5,
-     "won": 2,
-     "draw": 0,
-     "lost": 3,
-     "gd": -4,
-     "pts": 6
-    },
-    {
-     "pos": 26,
-     "team": "Roma",
-     "crest": "https://crests.football-data.org/100.png",
-     "played": 5,
-     "won": 1,
-     "draw": 2,
-     "lost": 2,
-     "gd": 2,
-     "pts": 5
-    },
-    {
-     "pos": 27,
+     "pos": 28,
      "team": "Shaktar",
      "crest": "https://crests.football-data.org/1887.png",
      "played": 5,
@@ -1983,18 +1994,18 @@
      "pts": 4
     },
     {
-     "pos": 28,
-     "team": "Napoli",
-     "crest": "https://crests.football-data.org/113.png",
-     "played": 5,
+     "pos": 29,
+     "team": "Slavia Praha",
+     "crest": "https://crests.football-data.org/930.png",
+     "played": 6,
      "won": 1,
      "draw": 1,
-     "lost": 3,
-     "gd": -5,
+     "lost": 4,
+     "gd": -3,
      "pts": 4
     },
     {
-     "pos": 29,
+     "pos": 30,
      "team": "Lille",
      "crest": "https://crests.football-data.org/521.png",
      "played": 5,
@@ -2005,7 +2016,7 @@
      "pts": 4
     },
     {
-     "pos": 30,
+     "pos": 31,
      "team": "PSV",
      "crest": "https://crests.football-data.org/674.png",
      "played": 5,
@@ -2016,18 +2027,18 @@
      "pts": 4
     },
     {
-     "pos": 31,
+     "pos": 32,
      "team": "PAE AEK",
      "crest": "https://crests.football-data.org/1899.png",
-     "played": 5,
+     "played": 6,
      "won": 1,
-     "draw": 0,
+     "draw": 1,
      "lost": 4,
      "gd": -7,
-     "pts": 3
+     "pts": 4
     },
     {
-     "pos": 32,
+     "pos": 33,
      "team": "Feyenoord",
      "crest": "https://crests.football-data.org/675.png",
      "played": 6,
@@ -2038,18 +2049,18 @@
      "pts": 3
     },
     {
-     "pos": 33,
+     "pos": 34,
      "team": "Sabah FK",
      "crest": "https://crests.football-data.org/10233.png",
      "played": 6,
      "won": 1,
      "draw": 0,
      "lost": 5,
-     "gd": -10,
+     "gd": -11,
      "pts": 3
     },
     {
-     "pos": 34,
+     "pos": 35,
      "team": "RC Lens",
      "crest": "https://crests.football-data.org/546.png",
      "played": 5,
@@ -2058,17 +2069,6 @@
      "lost": 4,
      "gd": -14,
      "pts": 3
-    },
-    {
-     "pos": 35,
-     "team": "Slavia Praha",
-     "crest": "https://crests.football-data.org/930.png",
-     "played": 5,
-     "won": 0,
-     "draw": 1,
-     "lost": 4,
-     "gd": -5,
-     "pts": 1
     },
     {
      "pos": 36,
@@ -2084,68 +2084,80 @@
    ],
    "results": [
     {
-     "date": "2026-11-25",
-     "home": "Shaktar",
-     "away": "Fenerbahçe",
-     "hs": 0,
-     "as": 1
-    },
-    {
-     "date": "2026-11-25",
-     "home": "Sporting CP",
-     "away": "Man United",
-     "hs": 2,
-     "as": 2
-    },
-    {
-     "date": "2026-11-25",
-     "home": "Lille",
-     "away": "Bayern",
-     "hs": 2,
-     "as": 1
-    },
-    {
-     "date": "2026-11-25",
-     "home": "Club Brugge",
-     "away": "Liverpool",
-     "hs": 0,
+     "date": "2026-12-08",
+     "home": "PAE AEK",
+     "away": "Galatasaray",
+     "hs": 3,
      "as": 3
     },
     {
-     "date": "2026-11-25",
-     "home": "PSG",
-     "away": "Roma",
-     "hs": 2,
-     "as": 2
-    },
-    {
-     "date": "2026-11-25",
-     "home": "Atleti",
-     "away": "Viking",
-     "hs": 2,
-     "as": 0
-    },
-    {
-     "date": "2026-11-25",
-     "home": "Inter",
-     "away": "Stuttgart",
-     "hs": 2,
-     "as": 0
-    },
-    {
-     "date": "2026-11-25",
-     "home": "Slavia Praha",
-     "away": "Villarreal",
-     "hs": 0,
+     "date": "2026-12-08",
+     "home": "Man United",
+     "away": "RB Leipzig",
+     "hs": 1,
      "as": 1
+    },
+    {
+     "date": "2026-12-08",
+     "home": "Roma",
+     "away": "Sporting CP",
+     "hs": 0,
+     "as": 0
+    },
+    {
+     "date": "2026-12-08",
+     "home": "Napoli",
+     "away": "Club Brugge",
+     "hs": 2,
+     "as": 1
+    },
+    {
+     "date": "2026-12-08",
+     "home": "Bayern",
+     "away": "Slavia Praha",
+     "hs": 3,
+     "as": 5
+    },
+    {
+     "date": "2026-12-08",
+     "home": "Aston Villa",
+     "away": "PSG",
+     "hs": 1,
+     "as": 1
+    },
+    {
+     "date": "2026-12-08",
+     "home": "Barça",
+     "away": "Man City",
+     "hs": 2,
+     "as": 1
+    },
+    {
+     "date": "2026-12-08",
+     "home": "Viking",
+     "away": "Feyenoord",
+     "hs": 3,
+     "as": 2
     }
    ],
    "scorers": [
+    {
+     "name": "Nicolo Tresoldi",
+     "team": "Club Brugge",
+     "goals": 6,
+     "assists": 0
+    },
     {
      "name": "Kylian Mbappé",
      "team": "Real Madrid",
      "goals": 6,
      "assists": 2
+    },
+    {
+     "name": "Erling Haaland",
+     "team": "Man City",
+     "goals": 6,
+     "assists": 0
     },
     {
      "name": "Luis Suárez",
@@ -2160,14 +2172,8 @@
      "assists": 1
     },
     {
-     "name": "Nicolo Tresoldi",
-     "team": "Club Brugge",
-     "goals": 5,
-     "assists": 0
-    },
-    {
-     "name": "Erling Haaland",
-     "team": "Man City",
+     "name": "Raphinha",
+     "team": "Barça",
      "goals": 5,
      "assists": 0
     },
@@ -2180,12 +2186,6 @@
     {
      "name": "Sehrou Guirassy",
      "team": "Dortmund",
-     "goals": 4,
-     "assists": 0
-    },
-    {
-     "name": "Raphinha",
-     "team": "Barça",
      "goals": 4,
      "assists": 0
     },
