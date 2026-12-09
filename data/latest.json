@@ -1,5 +1,18 @@
 [
  {
+  "id": "b2ed812c08bc",
+  "title": "LIVE! Früher Wechsel bei Inter Mailand - BVB um Kontrolle bemüht",
+  "player": "Früher Wechsel",
+  "title_ko": "라이브! 인터밀란의 이른 교체 - 도르트문트, 주도권 잡기 위해 노력 중",
+  "league": "SERIEA",
+  "status": "rumor",
+  "lv": 3,
+  "src": "kicker Fussball (DE)",
+  "url": "https://www.kicker.de/live-frueher-wechsel-bei-inter-mailand-bvb-um-kontrolle-bemueht-1278901/artikel#omrss",
+  "fee": null,
+  "published": "2026-12-09T20:30:24+00:00"
+ },
+ {
   "id": "de30979f4b5f",
   "title": "Ribery-Anekdote von Rummenigge: \"Wäre ein neuer Transfer-Weltrekord gewesen\"",
   "player": "Ribery-Anekdote von Rummenigge",
@@ -1285,18 +1298,5 @@
   "url": "https://rmcsport.bfmtv.com/football/ligue-1/mercato-franck-haise-a-rennes-c-est-fini_AV-202611270813.html",
   "fee": null,
   "published": "2026-11-27T17:58:06+00:00"
- },
- {
-  "id": "9ef9584aa4db",
-  "title": "Manchester United extend Fernandes contract until 2028 to stop free transfer",
-  "player": "Bruno Fernandes",
-  "title_ko": "맨체스터 유나이티드, 페르난데스의 자유 이적을 막기 위해 2028년까지 계약 연장",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 3,
-  "src": "Guardian Football",
-  "url": "https://www.theguardian.com/football/2026/nov/27/manchester-united-bruno-fernandes-contract-2028-activate-option-mauricio-pochettino",
-  "fee": null,
-  "published": "2026-11-27T15:29:41+00:00"
  }
 ]
