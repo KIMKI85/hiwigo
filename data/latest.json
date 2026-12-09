@@ -1,5 +1,18 @@
 [
  {
+  "id": "91e15760187a",
+  "title": "Nur knapp ein Viertel der Bundesliga: Ligue 1 gibt neuen TV-Deal bekannt",
+  "player": "Viertel der",
+  "title_ko": null,
+  "league": "BUND",
+  "status": "rumor",
+  "lv": 3,
+  "src": "kicker Fussball (DE)",
+  "url": "https://www.kicker.de/nur-knapp-ein-viertel-der-bundesliga-ligue-1-gibt-neuen-tv-deal-bekannt-1279368/artikel#omrss",
+  "fee": null,
+  "published": "2026-12-08T23:38:45+00:00"
+ },
+ {
   "id": "3a10dd3d1d47",
   "title": "Papers: Liverpool 'increasingly likely' to re-sign defender",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://www.bbc.co.uk/sport/football/articles/c6d91j5geepqo?at_medium=RSS&at_campaign=rss",
   "fee": null,
   "published": "2026-11-27T14:22:46+00:00"
- },
- {
-  "id": "cbbffe0fa688",
-  "title": "Manchester United extend Fernandes’s contract to 2028; Raya back in Arsenal training – football live",
-  "player": "Mail Niall",
-  "title_ko": "맨체스터 유나이티드, 페르난데스의 계약을 2028년까지 연장. 라야, 아스널 훈련에 복귀 - 축구 라이브",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 3,
-  "src": "Guardian Football",
-  "url": "https://www.theguardian.com/football/live/2026/nov/27/premier-league-news-levski-fans-marseille-violence-football",
-  "fee": null,
-  "published": "2026-11-27T14:22:11+00:00"
  }
 ]
