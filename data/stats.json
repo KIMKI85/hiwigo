@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T03:20:00.357257+00:00",
+ "updated": "2026-12-10T23:05:58.158621+00:00",
  "competitions": {
   "EPL": {
    "name": "프리미어리그",
@@ -2084,60 +2084,60 @@
    ],
    "results": [
     {
-     "date": "2026-12-08",
-     "home": "PAE AEK",
-     "away": "Galatasaray",
-     "hs": 3,
-     "as": 3
-    },
-    {
-     "date": "2026-12-08",
-     "home": "Man United",
-     "away": "RB Leipzig",
-     "hs": 1,
+     "date": "2026-12-09",
+     "home": "Stuttgart",
+     "away": "Lille",
+     "hs": 0,
      "as": 1
     },
     {
-     "date": "2026-12-08",
-     "home": "Roma",
-     "away": "Sporting CP",
-     "hs": 0,
+     "date": "2026-12-09",
+     "home": "LASK",
+     "away": "Fenerbahçe",
+     "hs": 2,
+     "as": 2
+    },
+    {
+     "date": "2026-12-09",
+     "home": "RC Lens",
+     "away": "Bodø/Glimt",
+     "hs": 4,
      "as": 0
     },
     {
-     "date": "2026-12-08",
-     "home": "Napoli",
-     "away": "Club Brugge",
-     "hs": 2,
-     "as": 1
+     "date": "2026-12-09",
+     "home": "Liverpool",
+     "away": "Porto",
+     "hs": 1,
+     "as": 2
     },
     {
-     "date": "2026-12-08",
-     "home": "Bayern",
-     "away": "Slavia Praha",
-     "hs": 3,
-     "as": 5
-    },
-    {
-     "date": "2026-12-08",
-     "home": "Aston Villa",
-     "away": "PSG",
+     "date": "2026-12-09",
+     "home": "PSV",
+     "away": "Atleti",
      "hs": 1,
      "as": 1
     },
     {
-     "date": "2026-12-08",
-     "home": "Barça",
-     "away": "Man City",
+     "date": "2026-12-09",
+     "home": "Dortmund",
+     "away": "Inter",
      "hs": 2,
      "as": 1
     },
     {
-     "date": "2026-12-08",
-     "home": "Viking",
-     "away": "Feyenoord",
-     "hs": 3,
-     "as": 2
+     "date": "2026-12-09",
+     "home": "Arsenal",
+     "away": "Real Madrid",
+     "hs": 2,
+     "as": 4
+    },
+    {
+     "date": "2026-12-09",
+     "home": "Sl. Bratislava",
+     "away": "Shaktar",
+     "hs": 0,
+     "as": 3
     }
    ],
    "scorers": [
