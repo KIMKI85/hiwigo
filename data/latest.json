@@ -1,5 +1,18 @@
 [
  {
+  "id": "69ef18e594fb",
+  "title": "Five forgotten Premier League players who should make a move in January",
+  "player": "Emile Smith Rowe",
+  "title_ko": "1월 이적 시장에서 이적해야 할 잊힌 프리미어리그 선수 5명",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "Guardian Football",
+  "url": "https://www.theguardian.com/football/who-scored-blog/2026/dec/10/forgotten-premier-league-players-move-january-transfer-window",
+  "fee": null,
+  "published": "2026-12-10T12:00:27+00:00"
+ },
+ {
   "id": "cfb86e054c8f",
   "title": "Emery signs new long-term Aston Villa deal",
   "player": "Unai Emery",
@@ -1285,18 +1298,5 @@
   "url": "https://football-italia.net/fresh-italian-report-chelsea-palestra-transfer/",
   "fee": null,
   "published": "2026-11-28T11:55:02+00:00"
- },
- {
-  "id": "72f3335b4192",
-  "title": "LIVE! Früher Wechsel bei Hertha - St. Paulis Keeper Voll muss sich strecken",
-  "player": "Früher Wechsel",
-  "title_ko": "라이브! 헤르타 경기 초반 교체 - 장크트파울리 골키퍼 폴이 몸을 날려야 했습니다.",
-  "league": "BUND",
-  "status": "rumor",
-  "lv": 3,
-  "src": "kicker Fussball (DE)",
-  "url": "https://www.kicker.de/live-frueher-wechsel-bei-hertha-st-paulis-keeper-voll-muss-sich-strecken-1275252/artikel#omrss",
-  "fee": null,
-  "published": "2026-11-28T11:12:03+00:00"
  }
 ]
