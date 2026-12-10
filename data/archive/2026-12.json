@@ -1,5 +1,31 @@
 [
  {
+  "id": "cfb86e054c8f",
+  "title": "Emery signs new long-term Aston Villa deal",
+  "player": "Unai Emery",
+  "title_ko": "에메리 감독, 아스톤 빌라와 장기 계약 체결",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "Sky Sports Football",
+  "url": "https://www.skysports.com/football/news/12040/13608449/aston-villa-manager-unai-emery-commits-long-term-future-to-club-by-signing-new-contract-until-2031",
+  "fee": null,
+  "published": "2026-12-10T10:41:00+00:00"
+ },
+ {
+  "id": "c1b401b0c905",
+  "title": "Unai Emery hands Aston Villa major boost by signing new contract to 2031",
+  "player": "Unai Emery",
+  "title_ko": "우나이 에메리 감독, 2031년까지 새 계약 체결로 아스톤 빌라에 큰 힘 실어줘",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "Guardian Football",
+  "url": "https://www.theguardian.com/football/2026/dec/10/unai-emery-hands-aston-villa-major-boost-by-signing-new-contract-to-2031",
+  "fee": null,
+  "published": "2026-12-10T10:32:00+00:00"
+ },
+ {
   "id": "276522f0601f",
   "title": "DIRECT. Mercato: Arnaud Pouille aurait été averti de son éviction du Stade Rennais",
   "player": "Arnaud Pouille",

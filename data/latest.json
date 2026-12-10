@@ -1,5 +1,31 @@
 [
  {
+  "id": "cfb86e054c8f",
+  "title": "Emery signs new long-term Aston Villa deal",
+  "player": "Unai Emery",
+  "title_ko": "에메리 감독, 아스톤 빌라와 장기 계약 체결",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "Sky Sports Football",
+  "url": "https://www.skysports.com/football/news/12040/13608449/aston-villa-manager-unai-emery-commits-long-term-future-to-club-by-signing-new-contract-until-2031",
+  "fee": null,
+  "published": "2026-12-10T10:41:00+00:00"
+ },
+ {
+  "id": "c1b401b0c905",
+  "title": "Unai Emery hands Aston Villa major boost by signing new contract to 2031",
+  "player": "Unai Emery",
+  "title_ko": "우나이 에메리 감독, 2031년까지 새 계약 체결로 아스톤 빌라에 큰 힘 실어줘",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "Guardian Football",
+  "url": "https://www.theguardian.com/football/2026/dec/10/unai-emery-hands-aston-villa-major-boost-by-signing-new-contract-to-2031",
+  "fee": null,
+  "published": "2026-12-10T10:32:00+00:00"
+ },
+ {
   "id": "276522f0601f",
   "title": "DIRECT. Mercato: Arnaud Pouille aurait été averti de son éviction du Stade Rennais",
   "player": "Arnaud Pouille",
@@ -1272,31 +1298,5 @@
   "url": "https://www.kicker.de/live-frueher-wechsel-bei-hertha-st-paulis-keeper-voll-muss-sich-strecken-1275252/artikel#omrss",
   "fee": null,
   "published": "2026-11-28T11:12:03+00:00"
- },
- {
-  "id": "d6b986bc7c1c",
-  "title": "'Jason Wilcox phoned me to initiate Man Utd transfer talks - I couldn't believe his demands'",
-  "player": "Jason Wilcox",
-  "title_ko": "'제이슨 윌콕스가 맨유 이적 협상을 시작하기 위해 저에게 전화를 걸었습니다. 저는 그의 요구 사항을 믿을 수 없었습니다.'",
-  "league": "EPL",
-  "status": "nego",
-  "lv": 2,
-  "src": "Mirror Football",
-  "url": "https://www.mirror.co.uk/sport/football/news/man-utd-transfer-news-wilcox-37924751",
-  "fee": null,
-  "published": "2026-11-28T10:44:10+00:00"
- },
- {
-  "id": "b951bd20d500",
-  "title": "Report: Arsenal in contact with Nico Paz sparking transfer battle with Man United",
-  "player": "Nico Paz",
-  "title_ko": "보도: 아스널, 니코 파스와 접촉하며 맨유와 이적 경쟁 시작",
-  "league": "EPL",
-  "status": "nego",
-  "lv": 3,
-  "src": "Football Italia",
-  "url": "https://football-italia.net/arsenal-contact-nico-paz-battle-man-united/",
-  "fee": null,
-  "published": "2026-11-28T10:37:54+00:00"
  }
 ]
