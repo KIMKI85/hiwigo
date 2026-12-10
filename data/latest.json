@@ -91,6 +91,19 @@
   "published": "2026-12-10T08:49:39+00:00"
  },
  {
+  "id": "9eec13ef118f",
+  "title": "Papers: Arsenal drop Vini Jr move",
+  "player": "Vini Jr",
+  "title_ko": "기사: 아스널, 비니시우스 주니어 영입 포기",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "Sky Sports Football",
+  "url": "https://www.skysports.com/football/news/12040/13622558/arsenal-end-pursuit-of-vinicius-jr-and-will-look-elsewhere-for-left-winger-in-january-paper-talk",
+  "fee": null,
+  "published": "2026-12-09T23:22:00+00:00"
+ },
+ {
   "id": "49824942e7e3",
   "title": "DIRECT. Arsenal-Real Madrid: le Real Madrid remporte un choc de haute-volée et signe un 6e succès en autant de journée, Mbappé double buteur",
   "player": "José Mourinho",
@@ -1285,18 +1298,5 @@
   "url": "https://rmcsport.bfmtv.com/football/coupe-de-france/coupe-de-france-lannion-fait-tomber-laval-grenoble-et-pau-elimines-saint-etienne-signe-un-carton-les-resultats-du-8e-tour_AV-202611280447.html",
   "fee": null,
   "published": "2026-11-28T21:52:09+00:00"
- },
- {
-  "id": "c09dfa24275c",
-  "title": "Chelsea eye Estevao swap with Barca - Sunday's gossip",
-  "player": "Estevao Willian",
-  "title_ko": "첼시, 바르셀로나와의 에스테바오 맞교환 검토 - 일요일 가십",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 3,
-  "src": "BBC Sport Football",
-  "url": "https://www.bbc.co.uk/sport/football/articles/c6jre5ypznleo?at_medium=RSS&at_campaign=rss",
-  "fee": null,
-  "published": "2026-11-28T21:26:08+00:00"
  }
 ]
