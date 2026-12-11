@@ -1,5 +1,18 @@
 [
  {
+  "id": "0ae6a5f243f1",
+  "title": "Pochettino embracing Man Utd chaos as signs of progress emerge",
+  "player": "Mauricio Pochettino",
+  "title_ko": "포체티노, 맨유의 혼란을 받아들이며 진전의 조짐이 나타나다",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "Sky Sports Football",
+  "url": "https://www.skysports.com/football/news/12040/13622310/mauricio-pochettino-how-man-utd-boss-is-embracing-chaos-and-showing-signs-of-progress-amid-fan-unrest",
+  "fee": null,
+  "published": "2026-12-11T12:00:00+00:00"
+ },
+ {
   "id": "2448e2372d08",
   "title": "\"Très, très bizarre\": Andy Delort raconte son transfert avorté à l'OM à cause des \"magouilles\" de Longoria",
   "player": "Andy Delort",
@@ -1285,18 +1298,5 @@
   "url": "https://www.kicker.de/wagner-wechselt-den-sieg-ein-und-will-sich-an-nichts-erinnern-1276051/artikel#omrss",
   "fee": null,
   "published": "2026-11-28T23:07:32+00:00"
- },
- {
-  "id": "4bb9e3d1e29c",
-  "title": "Coupe de France: Lannion fait tomber Laval, Grenoble et Pau éliminés, Saint-Étienne signe un carton... les résultats du 8e tour",
-  "player": "Coupe de France",
-  "title_ko": "쿠프 드 프랑스: 라니옹이 라발을 꺾고, 그르노블과 포가 탈락했으며, 생테티엔이 경고 카드를 받았습니다... 8라운드 결과",
-  "league": "LIGUE1",
-  "status": "rumor",
-  "lv": 3,
-  "src": "RMC Sport (FR)",
-  "url": "https://rmcsport.bfmtv.com/football/coupe-de-france/coupe-de-france-lannion-fait-tomber-laval-grenoble-et-pau-elimines-saint-etienne-signe-un-carton-les-resultats-du-8e-tour_AV-202611280447.html",
-  "fee": null,
-  "published": "2026-11-28T21:52:09+00:00"
  }
 ]
