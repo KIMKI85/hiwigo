@@ -1,5 +1,18 @@
 [
  {
+  "id": "5e9e5522535e",
+  "title": "Estupinan attracts fresh Premier League interest after blocked Aston Villa move",
+  "player": null,
+  "title_ko": "에스투피냔, 아스톤 빌라 이적 무산 후 프리미어리그 구단들의 관심을 다시 받다",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 2,
+  "src": "Football Italia",
+  "url": "https://football-italia.net/estupinan-premier-league-blocked-villa-move/",
+  "fee": null,
+  "published": "2026-12-11T15:08:36+00:00"
+ },
+ {
   "id": "a66556d4c8d2",
   "title": "Agent reveals Gabriel Jesus’ final club after Barcelona, rules out Serie A move",
   "player": "Gabriel Jesus",
@@ -1285,18 +1298,5 @@
   "url": "https://www.bbc.co.uk/sport/football/articles/cwdd1mvgv188o?at_medium=RSS&at_campaign=rss",
   "fee": null,
   "published": "2026-11-29T11:54:40+00:00"
- },
- {
-  "id": "15bdd2cfd4ac",
-  "title": "PSG: \"Nous savons ce que nous voulons\", la réaction de Luis Campos sur le mercato",
-  "player": "Luis Campos",
-  "title_ko": "PSG: \"우리가 원하는 것을 알고 있습니다.\" 루이스 캄포스의 이적 시장에 대한 반응",
-  "league": "LIGUE1",
-  "status": "rumor",
-  "lv": 3,
-  "src": "RMC Sport (FR)",
-  "url": "https://rmcsport.bfmtv.com/football/clubs/paris-saint-germain/psg-nous-savons-ce-que-nous-voulons-la-reaction-de-luis-campos-sur-le-mercato_AV-202611290219.html",
-  "fee": null,
-  "published": "2026-11-29T11:07:30+00:00"
  }
 ]
