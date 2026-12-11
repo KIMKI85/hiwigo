@@ -1,5 +1,18 @@
 [
  {
+  "id": "733259346c3c",
+  "title": "Report: Besiktas join Gatti race as Juventus open to January sale",
+  "player": "Federico Gatti",
+  "title_ko": "보도: 유벤투스가 1월 이적에 응하면서 베식타시가 가티 영입 경쟁에 합류",
+  "league": "SERIEA",
+  "status": "rumor",
+  "lv": 2,
+  "src": "Football Italia",
+  "url": "https://football-italia.net/besiktas-join-gatti-race-as-juventus-open-sale/",
+  "fee": null,
+  "published": "2026-12-11T17:16:09+00:00"
+ },
+ {
   "id": "e7ac28a961a9",
   "title": "Napoli, Milan and Nottingham Forest target André Luiz caught in Corinthians dispute",
   "player": "André Luiz",
@@ -1285,18 +1298,5 @@
   "url": "https://football-italia.net/raspadori-joins-atalanta-injury-list-lecce/",
   "fee": null,
   "published": "2026-11-29T17:18:09+00:00"
- },
- {
-  "id": "1708fa13f419",
-  "title": "Oli McBurnie on target again as Hull hold off late Crystal Palace rally",
-  "player": "Thomas Frank",
-  "title_ko": "올리 맥버니가 다시 골을 넣으며 헐시티가 크리스털 팰리스의 막판 반격을 막아냈습니다.",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 3,
-  "src": "Guardian Football",
-  "url": "https://www.theguardian.com/football/2026/nov/29/crystal-palace-hull-premier-league-match-report",
-  "fee": null,
-  "published": "2026-11-29T16:17:49+00:00"
  }
 ]
