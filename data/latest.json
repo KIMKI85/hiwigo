@@ -1,5 +1,18 @@
 [
  {
+  "id": "913033e21683",
+  "title": "Cardinale: I work ‘every day’ on Milan transfer market, ‘fantastic’ to see Camarda score",
+  "player": "Jerry Cardinale",
+  "title_ko": null,
+  "league": "SERIEA",
+  "status": "rumor",
+  "lv": 2,
+  "src": "Football Italia",
+  "url": "https://football-italia.net/cardinale-work-day-transfer-camarda-milan/",
+  "fee": null,
+  "published": "2026-12-11T13:20:32+00:00"
+ },
+ {
   "id": "0ae6a5f243f1",
   "title": "Pochettino embracing Man Utd chaos as signs of progress emerge",
   "player": "Mauricio Pochettino",
@@ -1285,18 +1298,5 @@
   "url": "https://www.mirror.co.uk/sport/football/transfer-news/liverpool-news-transfer-lewis-hall-37925434",
   "fee": null,
   "published": "2026-11-29T05:00:00+00:00"
- },
- {
-  "id": "f46b449e8eb4",
-  "title": "Wagner wechselt den Sieg ein - und will sich an nichts erinnern",
-  "player": "Drei Siege",
-  "title_ko": "바그너, 승리를 교환하다 - 그리고 아무것도 기억하고 싶지 않다",
-  "league": "BUND",
-  "status": "rumor",
-  "lv": 3,
-  "src": "kicker Fussball (DE)",
-  "url": "https://www.kicker.de/wagner-wechselt-den-sieg-ein-und-will-sich-an-nichts-erinnern-1276051/artikel#omrss",
-  "fee": null,
-  "published": "2026-11-28T23:07:32+00:00"
  }
 ]
