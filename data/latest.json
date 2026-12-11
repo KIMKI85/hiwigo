@@ -1,5 +1,18 @@
 [
  {
+  "id": "e8a445ba5c61",
+  "title": "Man Utd and Aston Villa alerted as McTominay contract talks stall at Napoli",
+  "player": null,
+  "title_ko": "나폴리와의 맥토미니 계약 협상이 중단되면서 맨유와 아스톤 빌라가 경고를 받았습니다.",
+  "league": "EPL",
+  "status": "nego",
+  "lv": 3,
+  "src": "Football Italia",
+  "url": "https://football-italia.net/man-utd-and-aston-villa-alerted-as-mctominay/",
+  "fee": null,
+  "published": "2026-12-11T21:58:26+00:00"
+ },
+ {
   "id": "733259346c3c",
   "title": "Report: Besiktas join Gatti race as Juventus open to January sale",
   "player": "Federico Gatti",
@@ -1285,18 +1298,5 @@
   "url": "https://www.mirror.co.uk/sport/football/news/man-utd-news-premier-league-37927527",
   "fee": null,
   "published": "2026-11-30T05:00:00+00:00"
- },
- {
-  "id": "69bc5b6d7bd0",
-  "title": "Transfer Centre LIVE! Man Utd, Man City and Arsenal targets on our podcast!",
-  "player": null,
-  "title_ko": "이적 센터 라이브! 맨유, 맨시티, 아스널의 영입 대상에 대한 팟캐스트!",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 3,
-  "src": "Sky Sports Football",
-  "url": "https://www.skysports.com/football/live-blog/12040/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-  "fee": null,
-  "published": "2026-11-29T20:00:00+00:00"
  }
 ]
