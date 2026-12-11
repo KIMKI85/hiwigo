@@ -1,5 +1,18 @@
 [
  {
+  "id": "e7ac28a961a9",
+  "title": "Napoli, Milan and Nottingham Forest target André Luiz caught in Corinthians dispute",
+  "player": "André Luiz",
+  "title_ko": "나폴리, 밀란, 노팅엄 포레스트의 영입 대상인 안드레 루이스, 코린티앙스와의 분쟁에 휘말려",
+  "league": "SERIEA",
+  "status": "rumor",
+  "lv": 2,
+  "src": "Football Italia",
+  "url": "https://football-italia.net/napoli-milan-and-nottingham-forest-andre-luiz/",
+  "fee": null,
+  "published": "2026-12-11T17:01:08+00:00"
+ },
+ {
   "id": "3f2835577f0c",
   "title": "LIVE! Klose wechselt fünffach und bringt Kornwachs - Bei Bielefeld kehrt Grodowski zurück",
   "player": "Bei Bielefeld",
@@ -1285,18 +1298,5 @@
   "url": "https://www.theguardian.com/football/2026/nov/29/crystal-palace-hull-premier-league-match-report",
   "fee": null,
   "published": "2026-11-29T16:17:49+00:00"
- },
- {
-  "id": "5be77b6ec536",
-  "title": "LIVE! Beide Teams ohne Wechsel: Meppen beim SVWW zu Gast",
-  "player": "Beide Teams",
-  "title_ko": "라이브! 두 팀 모두 교체 선수 없이: 메펜이 SVWW 원정을 떠납니다",
-  "league": "BUND",
-  "status": "rumor",
-  "lv": 3,
-  "src": "kicker Fussball (DE)",
-  "url": "https://www.kicker.de/wiesbaden-gegen-meppen-2026-liga-5233355/spielbericht#omrss",
-  "fee": null,
-  "published": "2026-11-29T14:50:34+00:00"
  }
 ]
