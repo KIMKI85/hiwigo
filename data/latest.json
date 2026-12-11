@@ -1,5 +1,18 @@
 [
  {
+  "id": "3f2835577f0c",
+  "title": "LIVE! Klose wechselt fünffach und bringt Kornwachs - Bei Bielefeld kehrt Grodowski zurück",
+  "player": "Bei Bielefeld",
+  "title_ko": "라이브! 클로제 감독, 5명 교체로 콘바흐스 투입 - 빌레펠트, 그로도프스키 복귀",
+  "league": "BUND",
+  "status": "rumor",
+  "lv": 3,
+  "src": "kicker Fussball (DE)",
+  "url": "https://www.kicker.de/live-klose-wechselt-fuenffach-und-bringt-kornwachs-bei-bielefeld-kehrt-grodowski-zurueck-1279539/artikel#omrss",
+  "fee": null,
+  "published": "2026-12-11T16:27:57+00:00"
+ },
+ {
   "id": "5e9e5522535e",
   "title": "Estupinan attracts fresh Premier League interest after blocked Aston Villa move",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://www.kicker.de/wiesbaden-gegen-meppen-2026-liga-5233355/spielbericht#omrss",
   "fee": null,
   "published": "2026-11-29T14:50:34+00:00"
- },
- {
-  "id": "3839340db4e5",
-  "title": "Arsenal keeper Raya awaits medical clearance to face Man City",
-  "player": "David Raya",
-  "title_ko": "아스널 골키퍼 라야, 맨시티전을 앞두고 의료진의 허가를 기다리고 있음",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 3,
-  "src": "BBC Sport Football",
-  "url": "https://www.bbc.co.uk/sport/football/articles/cwdd1mvgv188o?at_medium=RSS&at_campaign=rss",
-  "fee": null,
-  "published": "2026-11-29T11:54:40+00:00"
  }
 ]
