@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T15:22:52.135882+00:00",
+ "updated": "2026-12-12T09:45:00.141211+00:00",
  "competitions": {
   "EPL": {
    "name": "프리미어리그",
@@ -397,12 +397,12 @@
      "pos": 5,
      "team": "Sevilla FC",
      "crest": "https://crests.football-data.org/559.png",
-     "played": 15,
+     "played": 16,
      "won": 7,
-     "draw": 4,
+     "draw": 5,
      "lost": 4,
      "gd": 5,
-     "pts": 25
+     "pts": 26
     },
     {
      "pos": 6,
@@ -551,12 +551,12 @@
      "pos": 19,
      "team": "Elche",
      "crest": "https://crests.football-data.org/285.png",
-     "played": 15,
+     "played": 16,
      "won": 2,
-     "draw": 5,
+     "draw": 6,
      "lost": 8,
      "gd": -9,
-     "pts": 11
+     "pts": 12
     },
     {
      "pos": 20,
@@ -753,12 +753,12 @@
      "pos": 6,
      "team": "Frosinone",
      "crest": "https://crests.football-data.org/470.png",
-     "played": 14,
-     "won": 7,
+     "played": 15,
+     "won": 8,
      "draw": 3,
      "lost": 4,
-     "gd": 8,
-     "pts": 24
+     "gd": 9,
+     "pts": 27
     },
     {
      "pos": 7,
@@ -896,11 +896,11 @@
      "pos": 19,
      "team": "Udinese",
      "crest": "https://crests.football-data.org/115.png",
-     "played": 14,
+     "played": 15,
      "won": 2,
      "draw": 3,
-     "lost": 9,
-     "gd": -16,
+     "lost": 10,
+     "gd": -17,
      "pts": 9
     },
     {
@@ -1153,11 +1153,11 @@
      "pos": 11,
      "team": "HSV",
      "crest": "https://crests.football-data.org/7.png",
-     "played": 12,
+     "played": 13,
      "won": 5,
      "draw": 1,
-     "lost": 6,
-     "gd": -13,
+     "lost": 7,
+     "gd": -15,
      "pts": 16
     },
     {
@@ -1208,12 +1208,12 @@
      "pos": 16,
      "team": "Schalke",
      "crest": "https://crests.football-data.org/6.png",
-     "played": 12,
-     "won": 1,
+     "played": 13,
+     "won": 2,
      "draw": 4,
      "lost": 7,
-     "gd": -14,
-     "pts": 7
+     "gd": -12,
+     "pts": 10
     },
     {
      "pos": 17,
@@ -1474,6 +1474,17 @@
     },
     {
      "pos": 11,
+     "team": "Toulouse",
+     "crest": "https://crests.football-data.org/511.png",
+     "played": 14,
+     "won": 4,
+     "draw": 6,
+     "lost": 4,
+     "gd": 0,
+     "pts": 18
+    },
+    {
+     "pos": 12,
      "team": "RC Lens",
      "crest": "https://crests.football-data.org/546.png",
      "played": 13,
@@ -1484,20 +1495,9 @@
      "pts": 17
     },
     {
-     "pos": 12,
-     "team": "Toulouse",
-     "crest": "https://crests.football-data.org/511.png",
-     "played": 13,
-     "won": 4,
-     "draw": 5,
-     "lost": 4,
-     "gd": 0,
-     "pts": 17
-    },
-    {
      "pos": 13,
      "team": "Le Mans",
-     "crest": "https://upload.wikimedia.org/wikipedia/en/5/57/Le_Mans_FC_logo.svg",
+     "crest": "https://crests.football-data.org/535.png",
      "played": 13,
      "won": 3,
      "draw": 6,
@@ -1520,12 +1520,12 @@
      "pos": 15,
      "team": "Auxerre",
      "crest": "https://crests.football-data.org/519.png",
-     "played": 13,
+     "played": 14,
      "won": 3,
-     "draw": 3,
+     "draw": 4,
      "lost": 7,
      "gd": -13,
-     "pts": 12
+     "pts": 13
     },
     {
      "pos": 16,
@@ -1562,6 +1562,13 @@
     }
    ],
    "results": [
+    {
+     "date": "2026-12-11",
+     "home": "Auxerre",
+     "away": "Toulouse",
+     "hs": 1,
+     "as": 1
+    },
     {
      "date": "2026-12-06",
      "home": "Marseille",
@@ -1609,13 +1616,6 @@
      "home": "Monaco",
      "away": "Angers SCO",
      "hs": 2,
-     "as": 1
-    },
-    {
-     "date": "2026-12-05",
-     "home": "Lille",
-     "away": "Auxerre",
-     "hs": 1,
      "as": 1
     }
    ],
