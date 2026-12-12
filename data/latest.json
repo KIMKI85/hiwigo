@@ -1,5 +1,18 @@
 [
  {
+  "id": "1c04a9551d76",
+  "title": "Arsenal only club to approach Pio Esposito as Inter make transfer decision",
+  "player": "Pio Esposito",
+  "title_ko": "인터밀란이 이적 결정을 내리면서 피오 에스포지토에게 접근한 유일한 클럽은 아스널",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 2,
+  "src": "Football Italia",
+  "url": "https://football-italia.net/arsenal-only-club-approach-esposito-inter/",
+  "fee": null,
+  "published": "2026-12-12T10:15:23+00:00"
+ },
+ {
   "id": "ec5cd47ed965",
   "title": "Mercato: plus d'obligation de vendre, un renfort souhaité en attaque... les priorités de l'OL pour cet hiver",
   "player": "Matthieu Louis-Jean",
@@ -1285,18 +1298,5 @@
   "url": "https://www.skysports.com/football/news/12040/13618357/man-utd-transfer-news-united-to-release-funds-in-january-to-help-avoid-relegation-battle-after-disastrous-start-to-season",
   "fee": null,
   "published": "2026-11-30T12:24:00+00:00"
- },
- {
-  "id": "b1b49b6bd3fa",
-  "title": "DIRECT. Mercato: suivez les infos et rumeurs du 30 novembre 2026 sur le marché des transferts en live",
-  "player": null,
-  "title_ko": null,
-  "league": "LIGUE1",
-  "status": "rumor",
-  "lv": 3,
-  "src": "RMC Sport (FR)",
-  "url": "https://rmcsport.bfmtv.com/football/transferts/direct-mercato-suivez-les-infos-et-rumeurs-du-30-novembre-2026-sur-le-marche-des-transferts-en-live_LN-202611300258.html",
-  "fee": null,
-  "published": "2026-11-30T07:34:36+00:00"
  }
 ]
