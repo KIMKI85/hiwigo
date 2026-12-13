@@ -1,5 +1,18 @@
 [
  {
+  "id": "6dab56670bfb",
+  "title": "Mercato: les proches de Vinicius le pousseraient à quitter le Real Madrid",
+  "player": "Selon Marca",
+  "title_ko": "이적 시장: 비니시우스의 측근들이 그에게 레알 마드리드를 떠나라고 부추기고 있음",
+  "league": "LALIGA",
+  "status": "rumor",
+  "lv": 3,
+  "src": "RMC Sport (FR)",
+  "url": "https://rmcsport.bfmtv.com/football/transferts/mercato-les-proches-de-vinicius-le-pousseraient-a-quitter-le-real-madrid_AV-202612130149.html",
+  "fee": null,
+  "published": "2026-12-13T08:04:23+00:00"
+ },
+ {
   "id": "33515db63d07",
   "title": "Brentford move into top four after comfortable win against Fulham",
   "player": "Jaidon Anthony",
@@ -1285,18 +1298,5 @@
   "url": "https://football-italia.net/roma-plan-malen-contract-extension-past-2030/",
   "fee": null,
   "published": "2026-11-30T21:10:00+00:00"
- },
- {
-  "id": "8fdda448f0b8",
-  "title": "Mercato: le Stade Rennais pense à Bruno Lage pour succéder à Franck Haise",
-  "player": "Stade Rennais",
-  "title_ko": "이적 시장: 스타드 렌, 프랑크 하이제를 대신할 감독으로 브루노 라지를 고려 중",
-  "league": "LIGUE1",
-  "status": "rumor",
-  "lv": 3,
-  "src": "RMC Sport (FR)",
-  "url": "https://rmcsport.bfmtv.com/football/transferts/mercato-le-stade-rennais-pense-a-bruno-lage-pour-succeder-a-franck-haise_AV-202611300784.html",
-  "fee": null,
-  "published": "2026-11-30T19:49:28+00:00"
  }
 ]
