@@ -1,5 +1,18 @@
 [
  {
+  "id": "9bcf48219aec",
+  "title": "Sunderland move out of drop zone after lively draw with Forest",
+  "player": null,
+  "title_ko": "선덜랜드, 노팅엄 포레스트와의 치열한 무승부로 강등권 탈출",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "Sky Sports Football",
+  "url": "https://www.skysports.com/football/sunderland-vs-nottingham-forest/report/559593",
+  "fee": null,
+  "published": "2026-12-13T16:00:00+00:00"
+ },
+ {
   "id": "cc8170195373",
   "title": "Un arbitre ougandais prêt à planter les joueurs avec son stylo",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://www.mirror.co.uk/sport/football/news/jason-wilcox-manchester-united-security-37933731",
   "fee": null,
   "published": "2026-12-01T16:59:06+00:00"
- },
- {
-  "id": "5b1c8f29c54e",
-  "title": "Galantic: ‘Roma big signing unlikely in Jan, want Gasperini to stay for seven years’",
-  "player": "John Galantic",
-  "title_ko": "갈란틱: '로마의 대형 영입은 1월에 이루어질 가능성이 낮으며, 가스페리니 감독이 7년간 팀에 남기를 원한다'",
-  "league": "SERIEA",
-  "status": "rumor",
-  "lv": 2,
-  "src": "Football Italia",
-  "url": "https://football-italia.net/galantic-roma-big-signing-unlikely-gasperini/",
-  "fee": null,
-  "published": "2026-12-01T16:33:45+00:00"
  }
 ]
