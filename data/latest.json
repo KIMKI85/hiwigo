@@ -1,5 +1,18 @@
 [
  {
+  "id": "cc8170195373",
+  "title": "Un arbitre ougandais prêt à planter les joueurs avec son stylo",
+  "player": null,
+  "title_ko": "우간다 심판이 펜으로 선수들을 찌르려 함",
+  "league": "LIGUE1",
+  "status": "rumor",
+  "lv": 3,
+  "src": "RMC Sport (FR)",
+  "url": "https://rmcsport.bfmtv.com/football/video-un-arbitre-ougandais-pret-a-planter-les-joueurs-avec-son-stylo_VN-202612130305.html",
+  "fee": null,
+  "published": "2026-12-13T15:01:51+00:00"
+ },
+ {
   "id": "27d03caa79e2",
   "title": "LIVE! Keine personellen Änderungen bei Mainz - Vier Wechsel bei Freiburg",
   "player": "Vier Wechsel",
@@ -1285,18 +1298,5 @@
   "url": "https://football-italia.net/galantic-roma-big-signing-unlikely-gasperini/",
   "fee": null,
   "published": "2026-12-01T16:33:45+00:00"
- },
- {
-  "id": "5e2c1644b934",
-  "title": "Carnevali confirms Juventus plan to sign more Italian players",
-  "player": "Giovanni Carnevali",
-  "title_ko": "카르네발리, 유벤투스가 더 많은 이탈리아 선수 영입을 계획하고 있음을 확인",
-  "league": "SERIEA",
-  "status": "rumor",
-  "lv": 2,
-  "src": "Football Italia",
-  "url": "https://football-italia.net/carnevali-juventus-plans-more-italian-players/",
-  "fee": null,
-  "published": "2026-12-01T15:57:50+00:00"
  }
 ]
