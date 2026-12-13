@@ -1,5 +1,18 @@
 [
  {
+  "id": "f7844fe3a2af",
+  "title": "LIVE! Vier Wechsel bei Wolfsburg und St. Pauli - Bleibt Bochum oben dran?",
+  "player": "Vier Wechsel",
+  "title_ko": "라이브! 볼프스부르크와 장크트파울리에서 4명의 선수 교체 - 보훔이 선두를 유지할 수 있을까요?",
+  "league": "BUND",
+  "status": "rumor",
+  "lv": 3,
+  "src": "kicker Fussball (DE)",
+  "url": "https://www.kicker.de/live-vier-wechsel-bei-wolfsburg-und-st-pauli-bleibt-bochum-oben-dran-1279884/artikel#omrss",
+  "fee": null,
+  "published": "2026-12-13T11:44:10+00:00"
+ },
+ {
   "id": "30cfcebf44ad",
   "title": "LIVE! Vier Wechsel bei Wolfsburg - Bleibt Bochum oben dran?",
   "player": "Vier Wechsel",
@@ -1285,18 +1298,5 @@
   "url": "https://football-italia.net/report-kaka-calls-endrick-milan-real-madrid/",
   "fee": null,
   "published": "2026-12-01T14:18:47+00:00"
- },
- {
-  "id": "420e88b052de",
-  "title": "Tonali: ‘I knew everything’ about De Zerbi before Tottenham move",
-  "player": "De Zerbi",
-  "title_ko": "토날리: \"토트넘 이적 전 데 제르비 감독에 대해 '모든 것을 알고 있었습니다'\"",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 2,
-  "src": "Football Italia",
-  "url": "https://football-italia.net/tonali-knew-everything-de-zerbi-tottenham-115/",
-  "fee": null,
-  "published": "2026-12-01T10:44:21+00:00"
  }
 ]
