@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T21:55:56.724244+00:00",
+ "updated": "2026-12-14T14:30:04.386460+00:00",
  "competitions": {
   "EPL": {
    "name": "프리미어리그",
@@ -573,6 +573,13 @@
    "results": [
     {
      "date": "2026-12-13",
+     "home": "Real Madrid",
+     "away": "Osasuna",
+     "hs": 5,
+     "as": 0
+    },
+    {
+     "date": "2026-12-13",
      "home": "Real Sociedad",
      "away": "Getafe",
      "hs": 2,
@@ -619,13 +626,6 @@
      "away": "Alavés",
      "hs": 3,
      "as": 3
-    },
-    {
-     "date": "2026-12-11",
-     "home": "Elche",
-     "away": "Sevilla FC",
-     "hs": 0,
-     "as": 0
     }
    ],
    "scorers": [
@@ -1497,7 +1497,7 @@
     {
      "pos": 13,
      "team": "Le Mans",
-     "crest": "https://upload.wikimedia.org/wikipedia/en/5/57/Le_Mans_FC_logo.svg",
+     "crest": "https://crests.football-data.org/535.png",
      "played": 14,
      "won": 3,
      "draw": 6,
@@ -1584,39 +1584,39 @@
      "as": 0
     },
     {
-     "date": "2026-12-06",
-     "home": "Marseille",
-     "away": "Nice",
-     "hs": 1,
-     "as": 0
-    },
-    {
-     "date": "2026-12-06",
-     "home": "Stade Rennais",
-     "away": "Brest",
-     "hs": 4,
-     "as": 3
-    },
-    {
-     "date": "2026-12-06",
-     "home": "Troyes",
-     "away": "Olympique Lyon",
-     "hs": 1,
-     "as": 2
-    },
-    {
-     "date": "2026-12-05",
-     "home": "Paris FC",
+     "date": "2026-12-12",
+     "home": "Le Havre",
      "away": "Le Mans",
-     "hs": 0,
+     "hs": 2,
      "as": 0
     },
     {
-     "date": "2026-12-05",
-     "home": "Strasbourg",
-     "away": "Lorient",
+     "date": "2026-12-12",
+     "home": "Brest",
+     "away": "Troyes",
      "hs": 0,
+     "as": 1
+    },
+    {
+     "date": "2026-12-12",
+     "home": "Angers SCO",
+     "away": "Strasbourg",
+     "hs": 1,
+     "as": 0
+    },
+    {
+     "date": "2026-12-12",
+     "home": "Nice",
+     "away": "RC Lens",
+     "hs": 1,
      "as": 2
+    },
+    {
+     "date": "2026-12-12",
+     "home": "PSG",
+     "away": "Paris FC",
+     "hs": 2,
+     "as": 0
     }
    ],
    "scorers": [
