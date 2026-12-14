@@ -1,5 +1,18 @@
 [
  {
+  "id": "4a850c7e4785",
+  "title": "Toothless Tottenham gift Hull win as Tigers move up to sixth",
+  "player": null,
+  "title_ko": "힘없는 토트넘, 헐에게 승리를 선물하며 타이거스가 6위로 올라섬",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "Sky Sports Football",
+  "url": "https://www.skysports.com/football/hull-city-vs-tottenham-hotspur/report/559589",
+  "fee": null,
+  "published": "2026-12-14T22:00:00+00:00"
+ },
+ {
   "id": "0cb38e4e941e",
   "title": "DIRECT. Mercato: entraîneur, président... du mouvement attendu à Rennes ce lundi",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://www.mirror.co.uk/sport/football/transfer-news/man-utd-transfers-roberto-fernandez-37935161",
   "fee": null,
   "published": "2026-12-01T22:31:02+00:00"
- },
- {
-  "id": "57d0d2decd9c",
-  "title": "Mercato: le portrait-robot du joueur qui pourrait pousser le PSG à recruter cet hiver",
-  "player": "Désiré Doué",
-  "title_ko": "이적 시장: 이번 겨울 PSG가 영입할 수 있는 선수의 프로필",
-  "league": "LIGUE1",
-  "status": "rumor",
-  "lv": 3,
-  "src": "RMC Sport (FR)",
-  "url": "https://rmcsport.bfmtv.com/football/transferts/mercato-le-pourtrait-robot-du-joueur-qui-pourrait-pousser-le-psg-a-recruter-cet-hiver_AV-202612010955.html",
-  "fee": null,
-  "published": "2026-12-01T21:50:17+00:00"
  }
 ]
