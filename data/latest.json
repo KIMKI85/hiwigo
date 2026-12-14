@@ -1,5 +1,18 @@
 [
  {
+  "id": "819a58f3357c",
+  "title": "Report Oosterwolde targeted by Juventus after failed Roma move",
+  "player": "Jayden Oosterwolde",
+  "title_ko": "유벤투스가 로마 이적 실패 후 오스터볼더 영입을 노린다는 보도",
+  "league": "SERIEA",
+  "status": "rumor",
+  "lv": 2,
+  "src": "Football Italia",
+  "url": "https://football-italia.net/report-oosterwolde-juventus-failed-roma-move/",
+  "fee": null,
+  "published": "2026-12-14T22:51:17+00:00"
+ },
+ {
   "id": "ac95be37148d",
   "title": "Hull move sixth with big win over wasteful Spurs",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://www.bbc.co.uk/sport/football/articles/c85y12w992vqo?at_medium=RSS&at_campaign=rss",
   "fee": null,
   "published": "2026-12-01T22:51:38+00:00"
- },
- {
-  "id": "643b50370629",
-  "title": "Koné, Gusto, Cherki... Quel mercato d'hiver pour les joueurs de l'équipe de France?",
-  "player": "Manu Koné",
-  "title_ko": "코네, 구스토, 체르키... 프랑스 대표팀 선수들에게는 어떤 겨울 이적 시장이 기다리고 있을까요?",
-  "league": "LIGUE1",
-  "status": "rumor",
-  "lv": 3,
-  "src": "RMC Sport (FR)",
-  "url": "https://rmcsport.bfmtv.com/football/transferts/kone-gusto-cherki-quel-mercato-d-hiver-pour-les-joueurs-de-l-equipe-de-france_AV-202612010974.html",
-  "fee": null,
-  "published": "2026-12-01T22:47:08+00:00"
  }
 ]
