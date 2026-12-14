@@ -1,5 +1,18 @@
 [
  {
+  "id": "ac95be37148d",
+  "title": "Hull move sixth with big win over wasteful Spurs",
+  "player": null,
+  "title_ko": "헐시티, 낭비가 심한 토트넘을 상대로 대승을 거두며 6위로 올라서다",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "Sky Sports Football",
+  "url": "https://www.skysports.com/watch/video/13623935/hull-city-2-0-spurs-premier-league-highlights",
+  "fee": null,
+  "published": "2026-12-14T22:09:00+00:00"
+ },
+ {
   "id": "4a850c7e4785",
   "title": "Toothless Tottenham gift Hull win as Tigers move up to sixth",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://rmcsport.bfmtv.com/football/transferts/kone-gusto-cherki-quel-mercato-d-hiver-pour-les-joueurs-de-l-equipe-de-france_AV-202612010974.html",
   "fee": null,
   "published": "2026-12-01T22:47:08+00:00"
- },
- {
-  "id": "2e4caa891dcd",
-  "title": "Man Utd identify new transfer target as Mauricio Pochettino takes charge after Jason Wilcox exit",
-  "player": "Mauricio Pochettino",
-  "title_ko": "제이슨 윌콕스가 떠난 후 마우리시오 포체티노가 지휘봉을 잡으면서 맨유가 새로운 영입 대상을 물색",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 1,
-  "src": "Mirror Football",
-  "url": "https://www.mirror.co.uk/sport/football/transfer-news/man-utd-transfers-roberto-fernandez-37935161",
-  "fee": null,
-  "published": "2026-12-01T22:31:02+00:00"
  }
 ]
