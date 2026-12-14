@@ -39,6 +39,19 @@
   "published": "2026-12-14T22:00:00+00:00"
  },
  {
+  "id": "467cc9f7509a",
+  "title": "Papers: PSG join race for Arsenal target Nusa",
+  "player": null,
+  "title_ko": null,
+  "league": "LIGUE1",
+  "status": "rumor",
+  "lv": 3,
+  "src": "Sky Sports Football",
+  "url": "https://www.skysports.com/football/news/12040/13623854/arsenal-transfer-news-psg-join-race-for-gunners-target-rb-leipzig-winger-antonio-nusa-paper-talk",
+  "fee": null,
+  "published": "2026-12-14T17:18:00+00:00"
+ },
+ {
   "id": "0cb38e4e941e",
   "title": "DIRECT. Mercato: entraîneur, président... du mouvement attendu à Rennes ce lundi",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://rmcsport.bfmtv.com/football/transferts/la-priorite-sera-le-terrain-a-14-ans-la-tres-jeune-pepite-thymeo-hanyurwimana-ferreira-cruz-signe-pro-a-rennes_AP-202612020441.html",
   "fee": null,
   "published": "2026-12-02T11:02:20+00:00"
- },
- {
-  "id": "1434cc68103e",
-  "title": "Bayern still want Ngumoha deal - Wednesday's gossip",
-  "player": "Rio Ngumoha",
-  "title_ko": "바이에른, 여전히 응고모하 영입을 원한다 - 수요일 가십",
-  "league": "BUND",
-  "status": "rumor",
-  "lv": 3,
-  "src": "BBC Sport Football",
-  "url": "https://www.bbc.co.uk/sport/football/articles/c85y12w992vqo?at_medium=RSS&at_campaign=rss",
-  "fee": null,
-  "published": "2026-12-01T22:51:38+00:00"
  }
 ]
