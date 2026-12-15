@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-히위고 HWG — RSS 수집기 v4.6 (경기 중계·회고 기사 필터, 비영어 선수태그 생략)
+히위고 HWG — RSS 수집기 v4.7 (다국어 번역 폴백·번역 자가 복구)
 v3 추가사항:
  1. 소스 확장: 6개 → 13개 (독일·프랑스·이탈리아·스페인 현지 매체 + 영어권 루머 전문지)
  2. 다국어 이적 키워드 (Wechsel/transfert/colpo/fichaje 등)
@@ -24,7 +24,7 @@ try:
     from deep_translator import GoogleTranslator, MyMemoryTranslator
     _engines.append(("google", lambda t: GoogleTranslator(source="auto", target="ko").translate(t)))
     # MyMemory는 소스 언어를 명시해야 함 → 영어 기준(대부분의 피드가 영어), 실패 시 그냥 스킵
-    _engines.append(("mymemory", lambda t: MyMemoryTranslator(source="en-GB", target="ko-KR").translate(t)))
+    _engines.append(("mymemory", lambda t, lang="en-GB": MyMemoryTranslator(source=lang, target="ko-KR").translate(t)))
 except Exception:
     pass
 
@@ -104,10 +104,10 @@ STRONG_RE = re.compile(
 
 # 4) 경기 라이브 중계·결과, 과거 일화·회고, 중계권·스폰서 (이적 진행 소식이 아님)
 MATCH_LIVE_RE = re.compile(
-    r"^live!|liveticker|live-ticker|halbzeit|anpfiff|abpfiff|startelf|aufstellung|elfmeter|"
+    r"^live!|^direct\b|en direct|liveticker|live-ticker|halbzeit|anpfiff|abpfiff|startelf|aufstellung|elfmeter|"
     r"\b\d{1,2}:\d{1,2}\b|match report|half-time|full-time|player ratings|line-?ups?\b", re.I)
 RETRO_RE = re.compile(
-    r"\b(anekdote|anecdote|erinnert|erinnerung|rückblick|throwback|on this day|years ago|"
+    r"\b(anekdote|anecdote|raconte|racconta|erzählt|questions answered|dilemmas?|truth behind|erinnert|erinnerung|rückblick|throwback|on this day|years ago|"
     r"vor \d+ jahren|interview|podcast|tv-?deal|tv-?rechte|broadcast(?:ing)? (?:deal|rights)|"
     r"sponsor\w*|naming rights)\b", re.I)
 
@@ -286,25 +286,33 @@ def _clean(ko, title):
         return None
     return ko
 
-def translate_ko(title: str):
-    """제목 한글 번역. 여러 엔진을 순차 시도하고, 일시 차단 시 재시도. 모두 실패하면 None."""
+_SRC_LANG = {"(FR)": "fr-FR", "(DE)": "de-DE", "(ES)": "es-ES", "(IT)": "it-IT"}
+
+def _src_lang(src_name):
+    for tag, lang in _SRC_LANG.items():
+        if tag in (src_name or ""):
+            return lang
+    return "en-GB"
+
+def translate_ko(title: str, src_name: str = None):
+    """제목 한글 번역. 구글 → MyMemory(매체 언어 지정) 순으로 시도, 일시 차단 시 재시도. 모두 실패하면 None."""
     if not _engines or not title:
         return None
     for name, fn in _engines:
-        for attempt in range(2):  # 엔진별 최대 2회 (429 대비)
+        for attempt in range(2):
             try:
-                ko = _clean(fn(title), title)
+                raw = fn(title) if name == "google" else fn(title, _src_lang(src_name))
+                ko = _clean(raw, title)
                 if ko:
                     return ko
-                break  # 깨끗이 실패(빈 값 등)면 다음 엔진으로
+                break
             except Exception as e:
                 msg = str(e).lower()
                 if ("429" in msg or "too many" in msg) and attempt == 0:
-                    _time.sleep(2)  # 잠깐 쉬고 재시도
+                    _time.sleep(2)
                     continue
-                break  # 그 외 오류는 다음 엔진으로
+                break
     return None
-
 
 def entry_to_item(entry, feed_cfg):
     title = (entry.get("title") or "").strip()
@@ -440,6 +448,24 @@ def main():
 
     latest = load_json(LATEST_FILE)
 
+    # ── 번역 자가 복구: 이전에 번역이 실패한 기사를 매 회차 조금씩 다시 시도 ──
+    healed = {}
+    for it in [x for x in latest if not x.get("title_ko")][:15]:
+        ko = translate_ko(it["title"], it.get("src"))
+        if ko:
+            it["title_ko"] = ko
+            healed[it["url"]] = ko
+    if healed:
+        save_json(LATEST_FILE, latest)
+        for month in {it["published"][:7] for it in latest if it["url"] in healed}:
+            path = ARCHIVE / f"{month}.json"
+            arc = load_json(path)
+            for a in arc:
+                if a["url"] in healed:
+                    a["title_ko"] = healed[a["url"]]
+            save_json(path, arc)
+        print(f"번역 자가 복구: {len(healed)}건")
+
     # ── 중복 제거: URL + 정규화 제목 둘 다 확인 ──
     known_urls = {it["url"] for it in latest}
     known_titles = {norm_title(it["title"]) for it in latest}
@@ -472,7 +498,7 @@ def main():
 
     # ── 신규 기사만 번역 (기존 기사는 다시 번역하지 않음) ──
     for it in new_items:
-        it["title_ko"] = translate_ko(it["title"])
+        it["title_ko"] = translate_ko(it["title"], it.get("src"))
     ok = sum(1 for it in new_items if it["title_ko"])
     print(f"번역 {ok}/{len(new_items)}건 성공")
 
