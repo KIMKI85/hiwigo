@@ -67,7 +67,7 @@
  {
   "id": "e130e9e961c8",
   "title": "Passage devant la DNCG, éventuels départs, profils recherchés: Genesio en dit plus sur les objectifs du mercato de l'OM",
-  "player": "Coupe de France",
+  "player": null,
   "title_ko": "DNCG 심사, 예상되는 이적, 필요한 선수 프로필: 제네시오 감독이 OM의 이적 시장 목표에 대해 더 자세히 이야기합니다",
   "league": "LIGUE1",
   "status": "rumor",
@@ -117,48 +117,9 @@
   "published": "2026-12-13T15:01:51+00:00"
  },
  {
-  "id": "27d03caa79e2",
-  "title": "LIVE! Keine personellen Änderungen bei Mainz - Vier Wechsel bei Freiburg",
-  "player": "Vier Wechsel",
-  "title_ko": null,
-  "league": "BUND",
-  "status": "rumor",
-  "lv": 3,
-  "src": "kicker Bundesliga (DE)",
-  "url": "https://www.kicker.de/live-keine-personellen-aenderungen-bei-mainz-vier-wechsel-bei-freiburg-1280705/artikel#omrss",
-  "fee": null,
-  "published": "2026-12-13T13:30:00+00:00"
- },
- {
-  "id": "f7844fe3a2af",
-  "title": "LIVE! Vier Wechsel bei Wolfsburg und St. Pauli - Bleibt Bochum oben dran?",
-  "player": "Vier Wechsel",
-  "title_ko": "라이브! 볼프스부르크와 장크트파울리에서 4명의 선수 교체 - 보훔이 선두를 유지할 수 있을까요?",
-  "league": "BUND",
-  "status": "rumor",
-  "lv": 3,
-  "src": "kicker Fussball (DE)",
-  "url": "https://www.kicker.de/live-vier-wechsel-bei-wolfsburg-und-st-pauli-bleibt-bochum-oben-dran-1279884/artikel#omrss",
-  "fee": null,
-  "published": "2026-12-13T11:44:10+00:00"
- },
- {
-  "id": "30cfcebf44ad",
-  "title": "LIVE! Vier Wechsel bei Wolfsburg - Bleibt Bochum oben dran?",
-  "player": "Vier Wechsel",
-  "title_ko": "라이브! 볼프스부르크에서 4명의 선수 교체 - 보훔이 선두를 유지할 수 있을까요?",
-  "league": "BUND",
-  "status": "rumor",
-  "lv": 3,
-  "src": "kicker Fussball (DE)",
-  "url": "https://www.kicker.de/live-vier-wechsel-bei-wolfsburg-bleibt-bochum-oben-dran-1279884/artikel#omrss",
-  "fee": null,
-  "published": "2026-12-13T11:44:10+00:00"
- },
- {
   "id": "0576b80fa097",
   "title": "Mercato: \"Je serai là\", assure Højbjerg qui ne veut pas quitter l'OM cet hiver",
-  "player": "Pierre-Emile Højbjerg",
+  "player": null,
   "title_ko": "이적 시장: \"저는 여기에 있을 겁니다.\" 이번 겨울 올림피크 드 마르세유(OM)를 떠나고 싶지 않다고 밝힌 회이비에르",
   "league": "LIGUE1",
   "status": "rumor",
@@ -171,7 +132,7 @@
  {
   "id": "6dab56670bfb",
   "title": "Mercato: les proches de Vinicius le pousseraient à quitter le Real Madrid",
-  "player": "Selon Marca",
+  "player": null,
   "title_ko": "이적 시장: 비니시우스의 측근들이 그에게 레알 마드리드를 떠나라고 부추기고 있음",
   "league": "LALIGA",
   "status": "rumor",
@@ -195,32 +156,6 @@
   "published": "2026-12-12T19:59:28+00:00"
  },
  {
-  "id": "ac23d8245655",
-  "title": "LIVE! Frankfurt macht das Spiel - Gladbach wechselt doppelt",
-  "player": "Vier Punkte",
-  "title_ko": "라이브! 프랑크푸르트가 경기를 주도하고 있습니다 - 글라트바흐가 두 명을 교체합니다",
-  "league": "BUND",
-  "status": "rumor",
-  "lv": 3,
-  "src": "kicker Bundesliga (DE)",
-  "url": "https://www.kicker.de/live-frankfurt-macht-das-spiel-gladbach-wechselt-doppelt-1280055/artikel#omrss",
-  "fee": null,
-  "published": "2026-12-12T16:43:19+00:00"
- },
- {
-  "id": "22b8b7219e00",
-  "title": "LIVE! Ohne Wechsel geht es weiter in Mönchengladbach",
-  "player": "Ohne Wechsel",
-  "title_ko": "라이브! 묀헨글라트바흐에서 교체 없이 경기가 계속됩니다.",
-  "league": "BUND",
-  "status": "rumor",
-  "lv": 3,
-  "src": "kicker Bundesliga (DE)",
-  "url": "https://www.kicker.de/live-ohne-wechsel-geht-es-weiter-in-moenchengladbach-1280055/artikel#omrss",
-  "fee": null,
-  "published": "2026-12-12T16:43:19+00:00"
- },
- {
   "id": "75e25fffda6c",
   "title": "Newspaper names seven Juventus left-back targets as Roma emerge as rivals for Barça man",
   "player": "Alejandro Balde",
@@ -232,19 +167,6 @@
   "url": "https://football-italia.net/juventus-7-left-back-targets-roma-barcelona/",
   "fee": null,
   "published": "2026-12-12T12:13:50+00:00"
- },
- {
-  "id": "e25f6f2d2309",
-  "title": "LIVE! Topduell RWE gegen MSV - Saric wechselt beim Debüt dreifach - FCS wieder mit Sontheimer",
-  "player": "Am Nachmittag",
-  "title_ko": "라이브! Topduell RWE 대 MSV - 사리치가 데뷔전에서 3번 교체 - FCS, 다시 존타이머 출전",
-  "league": "BUND",
-  "status": "rumor",
-  "lv": 3,
-  "src": "kicker Fussball (DE)",
-  "url": "https://www.kicker.de/live-topduell-rwe-gegen-msv-saric-wechselt-beim-debuet-dreifach-fcs-wieder-mit-sontheimer-1279782/artikel#omrss",
-  "fee": null,
-  "published": "2026-12-12T12:10:30+00:00"
  },
  {
   "id": "1c04a9551d76",
@@ -262,7 +184,7 @@
  {
   "id": "ec5cd47ed965",
   "title": "Mercato: plus d'obligation de vendre, un renfort souhaité en attaque... les priorités de l'OL pour cet hiver",
-  "player": "Matthieu Louis-Jean",
+  "player": null,
   "title_ko": "이적 시장: 더 이상 선수 매각 의무 없음, 공격진 보강 희망... 올림피크 리옹의 올겨울 우선순위",
   "league": "LIGUE1",
   "status": "rumor",
@@ -310,32 +232,6 @@
   "url": "https://football-italia.net/napoli-milan-and-nottingham-forest-andre-luiz/",
   "fee": null,
   "published": "2026-12-11T17:01:08+00:00"
- },
- {
-  "id": "b9da9cb9a7df",
-  "title": "LIVE! Langeneke wechselt offensiv und bringt einen Debütanten",
-  "player": "Viktoria Köln",
-  "title_ko": null,
-  "league": "BUND",
-  "status": "rumor",
-  "lv": 3,
-  "src": "kicker Fussball (DE)",
-  "url": "https://www.kicker.de/vikt-koeln-gegen-duesseldorf-2026-liga-5233376/spielbericht#omrss",
-  "fee": null,
-  "published": "2026-12-11T17:00:00+00:00"
- },
- {
-  "id": "3f2835577f0c",
-  "title": "LIVE! Klose wechselt fünffach und bringt Kornwachs - Bei Bielefeld kehrt Grodowski zurück",
-  "player": "Bei Bielefeld",
-  "title_ko": "라이브! 클로제 감독, 5명 교체로 콘바흐스 투입 - 빌레펠트, 그로도프스키 복귀",
-  "league": "BUND",
-  "status": "rumor",
-  "lv": 3,
-  "src": "kicker Fussball (DE)",
-  "url": "https://www.kicker.de/live-klose-wechselt-fuenffach-und-bringt-kornwachs-bei-bielefeld-kehrt-grodowski-zurueck-1279539/artikel#omrss",
-  "fee": null,
-  "published": "2026-12-11T16:27:57+00:00"
  },
  {
   "id": "5e9e5522535e",
@@ -392,7 +288,7 @@
  {
   "id": "2448e2372d08",
   "title": "\"Très, très bizarre\": Andy Delort raconte son transfert avorté à l'OM à cause des \"magouilles\" de Longoria",
-  "player": "Andy Delort",
+  "player": null,
   "title_ko": null,
   "league": "LIGUE1",
   "status": "rumor",
@@ -470,7 +366,7 @@
  {
   "id": "276522f0601f",
   "title": "DIRECT. Mercato: Arnaud Pouille aurait été averti de son éviction du Stade Rennais",
-  "player": "Arnaud Pouille",
+  "player": null,
   "title_ko": "라이브. 이적 시장: 아르노 푸이에, 스타드 렌에서 방출될 것이라는 통보를 받음",
   "league": "LIGUE1",
   "status": "rumor",
@@ -496,7 +392,7 @@
  {
   "id": "49824942e7e3",
   "title": "DIRECT. Arsenal-Real Madrid: le Real Madrid remporte un choc de haute-volée et signe un 6e succès en autant de journée, Mbappé double buteur",
-  "player": "José Mourinho",
+  "player": null,
   "title_ko": "생중계. 아스널-레알 마드리드: 레알 마드리드가 치열한 접전을 펼친 끝에 승리하며 6경기 연속 승리를 거뒀고, 음바페는 멀티골을 기록했습니다.",
   "league": "EPL",
   "status": "rumor",
@@ -507,35 +403,9 @@
   "published": "2026-12-09T21:57:21+00:00"
  },
  {
-  "id": "b2ed812c08bc",
-  "title": "LIVE! Früher Wechsel bei Inter Mailand - BVB um Kontrolle bemüht",
-  "player": "Früher Wechsel",
-  "title_ko": "라이브! 인터밀란의 이른 교체 - 도르트문트, 주도권 잡기 위해 노력 중",
-  "league": "SERIEA",
-  "status": "rumor",
-  "lv": 3,
-  "src": "kicker Fussball (DE)",
-  "url": "https://www.kicker.de/live-frueher-wechsel-bei-inter-mailand-bvb-um-kontrolle-bemueht-1278901/artikel#omrss",
-  "fee": null,
-  "published": "2026-12-09T20:30:24+00:00"
- },
- {
-  "id": "de30979f4b5f",
-  "title": "Ribery-Anekdote von Rummenigge: \"Wäre ein neuer Transfer-Weltrekord gewesen\"",
-  "player": "Ribery-Anekdote von Rummenigge",
-  "title_ko": "리베리 관련 루메니게의 일화: \"새로운 이적료 세계 신기록이 될 뻔했습니다\"",
-  "league": "BUND",
-  "status": "rumor",
-  "lv": 3,
-  "src": "kicker Bundesliga (DE)",
-  "url": "https://www.kicker.de/ribery-anekdote-von-rummenigge-waere-ein-neuer-transfer-weltrekord-gewesen-1279591/video#omrss",
-  "fee": null,
-  "published": "2026-12-09T16:30:58+00:00"
- },
- {
   "id": "fbfe2b120003",
   "title": "Mercato: avec une clause libératoire \"abordable\", Ez Abde la bonne affaire pour le PSG?",
-  "player": "Ez Abde",
+  "player": null,
   "title_ko": "이적 시장: \"합리적인\" 바이아웃 조항이 있는 에즈 압데, PSG에 좋은 영입이 될까?",
   "league": "LIGUE1",
   "status": "rumor",
@@ -544,19 +414,6 @@
   "url": "https://rmcsport.bfmtv.com/football/clubs/paris-saint-germain/transferts/mercato-avec-une-clause-liberatoire-abordable-ez-abde-la-bonne-affaire-pour-le-psg_AV-202612090646.html",
   "fee": null,
   "published": "2026-12-09T16:08:12+00:00"
- },
- {
-  "id": "91e15760187a",
-  "title": "Nur knapp ein Viertel der Bundesliga: Ligue 1 gibt neuen TV-Deal bekannt",
-  "player": "Viertel der",
-  "title_ko": null,
-  "league": "BUND",
-  "status": "rumor",
-  "lv": 3,
-  "src": "kicker Fussball (DE)",
-  "url": "https://www.kicker.de/nur-knapp-ein-viertel-der-bundesliga-ligue-1-gibt-neuen-tv-deal-bekannt-1279368/artikel#omrss",
-  "fee": null,
-  "published": "2026-12-08T23:38:45+00:00"
  },
  {
   "id": "3a10dd3d1d47",
@@ -587,7 +444,7 @@
  {
   "id": "6e5ff5510963",
   "title": "OM: le discours très rassurant du président Stéphane Richard avant le mercato d'hiver",
-  "player": "Stéphane Richard",
+  "player": null,
   "title_ko": "OM: 겨울 이적 시장을 앞두고 스테판 리샤르 회장의 매우 안심이 되는 발언",
   "league": "LIGUE1",
   "status": "rumor",
@@ -613,7 +470,7 @@
  {
   "id": "0afba1b83f8d",
   "title": "Mercato: le Barça et rien d'autre... Les consignes précises d'Erling Haaland à son clan pour l'après-Manchester City",
-  "player": "Erling Haaland",
+  "player": null,
   "title_ko": "이적 시장: 바르셀로나 외에는 없다... 맨체스터 시티 이후를 위한 엘링 홀란드의 측근들에게 전한 구체적인 지침",
   "league": "LALIGA",
   "status": "rumor",
@@ -691,7 +548,7 @@
  {
   "id": "f87804cf0d9c",
   "title": "Mercato: \"Je plaisante avec mes proches\", la réponse cash de Rodrigo Mora aux rumeurs l'envoyant au PSG",
-  "player": "Rodrigo Mora",
+  "player": null,
   "title_ko": "이적 시장: \"저는 가족들과 농담을 하는 겁니다.\" 파리 생제르맹(PSG) 이적설에 대한 로드리고 모라(Rodrigo Mora)의 솔직한 답변",
   "league": "LIGUE1",
   "status": "rumor",
@@ -834,7 +691,7 @@
  {
   "id": "96e6ff1b9b15",
   "title": "Passage devant la DNCG, mercato et violences contre Sofia: ce qui s'est dit dans la réunion entre le président de l'OM et les supporters",
-  "player": "Stéphane Richard",
+  "player": null,
   "title_ko": null,
   "league": "LIGUE1",
   "status": "rumor",
@@ -856,19 +713,6 @@
   "url": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
   "fee": null,
   "published": "2026-12-06T18:46:09+00:00"
- },
- {
-  "id": "0465f263a574",
-  "title": "LIVE! Trotz 0:3: Hoeneß verzichtet vorerst auf Wechsel",
-  "player": "Trainer Vincent Wagner",
-  "title_ko": null,
-  "league": "BUND",
-  "status": "rumor",
-  "lv": 3,
-  "src": "kicker Bundesliga (DE)",
-  "url": "https://www.kicker.de/live-trotz-0-3-hoeness-verzichtet-vorerst-auf-wechsel-1277227/artikel#omrss",
-  "fee": null,
-  "published": "2026-12-06T17:37:57+00:00"
  },
  {
   "id": "ef616dc2efe2",
@@ -899,7 +743,7 @@
  {
   "id": "859c8f232eaf",
   "title": "Mauvaise nouvelle confirmée pour un joueur prêt par le PSG: Moscardo victime d’une rupture des ligaments croisés avec l'Espanyol",
-  "player": "Gabriel Moscardo",
+  "player": null,
   "title_ko": "PSG 임대 선수에 대한 안타까운 소식이 확인되었습니다. 모스카르도가 에스파뇰에서 전방 십자 인대 파열 부상을 당했습니다.",
   "league": "LIGUE1",
   "status": "rumor",
@@ -908,19 +752,6 @@
   "url": "https://rmcsport.bfmtv.com/football/clubs/paris-saint-germain/mauvaise-nouvelle-confirmee-pour-un-joueur-pret-par-le-psg-gabriel-moscardo-victime-d-une-rupture-des-ligaments-croises-avec-l-espanyol_AV-202612060107.html",
   "fee": null,
   "published": "2026-12-06T06:59:24+00:00"
- },
- {
-  "id": "3e83d2a54494",
-  "title": "LIVE! Ginter artistisch - Kein Elfmeter für Leverkusen - Dreifach-Wechsel bei Leipzig",
-  "player": "Kein Elfmeter",
-  "title_ko": "라이브! 긴터의 예술적인 수비 - 레버쿠젠에게 페널티킥 없음 - 라이프치히의 트리플 교체",
-  "league": "SERIEA",
-  "status": "rumor",
-  "lv": 3,
-  "src": "kicker Bundesliga (DE)",
-  "url": "https://www.kicker.de/live-ginter-artistisch-kein-elfmeter-fuer-leverkusen-dreifach-wechsel-bei-leipzig-1277075/artikel#omrss",
-  "fee": null,
-  "published": "2026-12-05T13:50:54+00:00"
  },
  {
   "id": "90939c0baf05",
@@ -936,19 +767,6 @@
   "published": "2026-12-05T12:50:00+00:00"
  },
  {
-  "id": "c011648203d7",
-  "title": "LIVE! Bochum erhöht ohne Gegenwehr - FCK wechselt doppelt, trifft und kassiert Ausgleich",
-  "player": "In Karlsruhe",
-  "title_ko": "라이브! 보훔이 저항 없이 득점 - FCK가 두 명을 교체하고, 득점하고, 동점골을 내줍니다",
-  "league": "BUND",
-  "status": "rumor",
-  "lv": 3,
-  "src": "kicker Fussball (DE)",
-  "url": "https://www.kicker.de/live-bochum-erhoeht-ohne-gegenwehr-fck-wechselt-doppelt-trifft-und-kassiert-ausgleich-1277176/artikel#omrss",
-  "fee": null,
-  "published": "2026-12-05T12:31:39+00:00"
- },
- {
   "id": "85ceb9900738",
   "title": "Wolves HAMMER Southampton to move top LIVE!",
   "player": null,
@@ -958,32 +776,6 @@
   "lv": 3,
   "src": "Sky Sports Football",
   "url": "https://www.skysports.com/football/wolverhampton-wanderers-vs-southampton/live/560725",
-  "fee": null,
-  "published": "2026-12-05T12:00:00+00:00"
- },
- {
-  "id": "6ca88c7591ec",
-  "title": "LIVE! Otto bringt Viktoria auf Kurs - Hansa legt nach - Ein Wechsel bei RWE",
-  "player": "Ein Wechsel",
-  "title_ko": "라이브! 오토가 빅토리아를 올바른 방향으로 이끕니다 - 한자가 추가 득점을 올립니다 - RWE에서 교체가 이뤄집니다",
-  "league": "BUND",
-  "status": "rumor",
-  "lv": 3,
-  "src": "kicker Fussball (DE)",
-  "url": "https://www.kicker.de/live-otto-bringt-viktoria-auf-kurs-hansa-legt-nach-ein-wechsel-bei-rwe-1277222/artikel#omrss",
-  "fee": null,
-  "published": "2026-12-05T12:00:00+00:00"
- },
- {
-  "id": "397d360f6fc0",
-  "title": "LIVE! Viktoria mit der Derbysieger-Elf - Ein Wechsel bei RWE - Keller-Trio unter Druck",
-  "player": "Ein Wechsel",
-  "title_ko": "라이브! 빅토리아, 더비 승리 팀과 함께 - RWE의 교체 - 하위권 3팀에 가해지는 압박",
-  "league": "BUND",
-  "status": "rumor",
-  "lv": 3,
-  "src": "kicker Fussball (DE)",
-  "url": "https://www.kicker.de/live-viktoria-mit-der-derbysieger-elf-ein-wechsel-bei-rwe-keller-trio-unter-druck-1277222/artikel#omrss",
   "fee": null,
   "published": "2026-12-05T12:00:00+00:00"
  },
@@ -1042,7 +834,7 @@
  {
   "id": "4e4fec1da5c1",
   "title": "Mercato-OM : \"Sinon on est à la rue...\" Di Meco veut garder Gouiri et Paixao",
-  "player": "Di Meco",
+  "player": null,
   "title_ko": null,
   "league": "LIGUE1",
   "status": "rumor",
@@ -1055,7 +847,7 @@
  {
   "id": "861aebad2ab0",
   "title": "Vers une grande lessive hivernale: Maresca s'attend à voir des joueurs quitter Manchester City pendant le mercato (mais n'a pas de problème avec Cherki)",
-  "player": "Enzo Maresca",
+  "player": null,
   "title_ko": "겨울 이적 시장에서 대대적인 선수단 개편이 예상되는 가운데, 마레스카 감독은 맨체스터 시티 선수들이 이적할 것으로 예상(하지만 체르키와는 문제가 없음)",
   "league": "EPL",
   "status": "rumor",
@@ -1107,7 +899,7 @@
  {
   "id": "4943a56cffd2",
   "title": "Mercato OM : “Je ne suis au courant de rien du tout”, répond Gouri sur la rumeur Bayern",
-  "player": "Amine Gouiri",
+  "player": null,
   "title_ko": "이적 시장 OM: \"저는 전혀 아는 바가 없습니다.\" 바이에른 이적설에 대한 구리의 답변",
   "league": "BUND",
   "status": "rumor",
@@ -1133,7 +925,7 @@
  {
   "id": "b29af8aab661",
   "title": "Mercato: un ex-coach de l’OM pour les Fennecs? Sampaoli aurait reçu une offre de l’Algérie",
-  "player": "Jorge Sampaoli",
+  "player": null,
   "title_ko": "이적 시장: 알제리 축구 대표팀에 마르세유의 전 감독이? 삼파올리 감독, 알제리 대표팀으로부터 제안을 받았다고 전해짐",
   "league": "LIGUE1",
   "status": "rumor",
@@ -1146,7 +938,7 @@
  {
   "id": "bab098306220",
   "title": "OM: \"Je laisse tout entre les mains du club\", les confidences de Paixao sur le mercato et son avenir",
-  "player": "Igor Paixao",
+  "player": null,
   "title_ko": "OM: \"저는 모든 것을 구단의 손에 맡깁니다.\" 파이상의 이적 시장 및 자신의 미래에 대한 솔직한 이야기",
   "league": "LIGUE1",
   "status": "rumor",
@@ -1198,7 +990,7 @@
  {
   "id": "0dd64018abc1",
   "title": "Mercato: pourquoi le Barça est le \"club idéal\" pour Kroupi selon Acherchour",
-  "player": "Walid Acherchour",
+  "player": null,
   "title_ko": "이적 시장: 아셰르슈르에 따르면, 바르셀로나가 크루피에게 '이상적인 클럽'인 이유는 무엇인가?",
   "league": "LALIGA",
   "status": "rumor",
@@ -1289,7 +1081,7 @@
  {
   "id": "65628b87893e",
   "title": "\"La priorité sera le terrain\": à 14 ans, la (très) jeune pépite Thyméo Hanyurwimana Ferreira Cruz signe pro à Rennes",
-  "player": "Thyméo Hanyurwimana Ferreira",
+  "player": null,
   "title_ko": null,
   "league": "LIGUE1",
   "status": "rumor",

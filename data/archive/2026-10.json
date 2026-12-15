@@ -80,7 +80,7 @@
  {
   "id": "1b7a99c46517",
   "title": "Klose zu Chatzialexiou-Wechsel: \"War Thema in der Mannschaft\"",
-  "player": "War Thema",
+  "player": null,
   "title_ko": null,
   "league": "BUND",
   "status": "rumor",
@@ -171,7 +171,7 @@
  {
   "id": "99caa3ac4415",
   "title": "FCB-Leihe Zaragoza mit scharfer Hereingabe: Espanyol besiegt Villarreal",
-  "player": "Leihe Zaragoza",
+  "player": null,
   "title_ko": "FCB-Leihe Zaragoza MIT 스카퍼 Hereingabe: Espanyol besiegt Villarreal",
   "league": "LALIGA",
   "status": "rumor",
@@ -197,7 +197,7 @@
  {
   "id": "1621c8fa37c3",
   "title": "Drei Tore, eine Vorlage: SGE-Leihe Wahi schraubt Rennes auseinander",
-  "player": "Drei Tore",
+  "player": null,
   "title_ko": null,
   "league": "LIGUE1",
   "status": "rumor",
@@ -431,7 +431,7 @@
  {
   "id": "6d5df808808a",
   "title": "Mercato: Maza ne viendra pas au PSG cet hiver",
-  "player": "Ibrahim Maza",
+  "player": null,
   "title_ko": null,
   "league": "LIGUE1",
   "status": "rumor",
@@ -496,7 +496,7 @@
  {
   "id": "626e05417e33",
   "title": "Wechsel nach Derby-Pleite: Fener-Coach Kartal tritt zurück - Kuijt übernimmt",
-  "player": "Fener-Coach Kartal",
+  "player": null,
   "title_ko": null,
   "league": "BUND",
   "status": "rumor",
@@ -522,7 +522,7 @@
  {
   "id": "102dc8675d81",
   "title": "Mercato: l'amende étonnante infligée au Barça pour avoir contacté Julian Alvarez dans le dos de l'Atlético",
-  "player": "Julian Alvarez",
+  "player": null,
   "title_ko": "Mercato: l 'amende étonnante infligée au Barça pour avoir contacté Julian Alvarez dans le dos de l' Atlético",
   "league": "LALIGA",
   "status": "rumor",
@@ -691,7 +691,7 @@
  {
   "id": "ec847ca371a7",
   "title": "Wechsel im Hansa-Tor: Breitenreiter macht Klewin Hoffnung auf mehr",
-  "player": "Klewin Hoffnung",
+  "player": null,
   "title_ko": null,
   "league": "BUND",
   "status": "rumor",
@@ -704,7 +704,7 @@
  {
   "id": "37657f128afa",
   "title": "DIRECT. Mercato: un candidat déclaré pour remplacer Michael Carrick à Manchester United",
-  "player": "Michael Carrick",
+  "player": null,
   "title_ko": "직접. Mercato: un candidat déclaré pour remplacer Michael Carrick à Manchester United",
   "league": "EPL",
   "status": "rumor",
@@ -726,19 +726,6 @@
   "url": "https://www.skysports.com/watch/video/13603655/crystal-palace-0-2-newcastle-united-premier-league-highlights",
   "fee": null,
   "published": "2026-10-25T16:17:00+00:00"
- },
- {
-  "id": "6404e608a6f2",
-  "title": "LIVE! Saarbrücken bei Schlusslicht Havelse - Je ein Wechsel in der Startelf",
-  "player": "Schlusslicht Havelse",
-  "title_ko": "라이브! Saarbrücken bei Schlusslicht Havelse - Je ein Wechsel in der Startelf",
-  "league": "BUND",
-  "status": "rumor",
-  "lv": 3,
-  "src": "kicker Fussball (DE)",
-  "url": "https://www.kicker.de/havelse-gegen-saarbruecken-2026-liga-5233319/spielbericht#omrss",
-  "fee": null,
-  "published": "2026-10-25T12:05:17+00:00"
  },
  {
   "id": "5006feb3e93a",
@@ -819,19 +806,6 @@
   "published": "2026-10-24T15:05:45+00:00"
  },
  {
-  "id": "dad477b8b966",
-  "title": "LIVE! Werder startet mit Weiser - Leipzig wechselt achtmal",
-  "player": "In Köln",
-  "title_ko": null,
-  "league": "BUND",
-  "status": "rumor",
-  "lv": 3,
-  "src": "kicker Bundesliga (DE)",
-  "url": "https://www.kicker.de/live-werder-startet-mit-weiser-leipzig-wechselt-achtmal-1263993/artikel#omrss",
-  "fee": null,
-  "published": "2026-10-24T12:29:12+00:00"
- },
- {
   "id": "6ac503c84df5",
   "title": "Malen could have joined Napoli: why the deal collapsed before his Roma move",
   "player": "Donyell Malen",
@@ -873,7 +847,7 @@
  {
   "id": "8ac920d5da6d",
   "title": "ENTRETIEN EVENEMENT. Gavi avant le Clasico: \"Mbappé peut même marquer 5 buts, tant que le Barça gagne, je signe\"",
-  "player": "Lamine Yamal",
+  "player": null,
   "title_ko": null,
   "league": "LALIGA",
   "status": "rumor",
@@ -1068,7 +1042,7 @@
  {
   "id": "113d991d689f",
   "title": "Mercato: courtisé par le PSG, le grand espoir Laciné Megnan prolonge à Montpellier",
-  "player": "Laciné Megnan",
+  "player": null,
   "title_ko": null,
   "league": "LIGUE1",
   "status": "rumor",
@@ -1107,7 +1081,7 @@
  {
   "id": "d9db11eaa449",
   "title": "El Liverpool chequea la cesión de Elliott en Valencia",
-  "player": "Kiko Espinar",
+  "player": null,
   "title_ko": null,
   "league": "EPL",
   "status": "rumor",
@@ -1120,7 +1094,7 @@
  {
   "id": "49cf5d77d730",
   "title": "Mercato: le message énigmatique de Paul Pogba, bientôt de retour dans un club ?",
-  "player": "Paul Pogba",
+  "player": null,
   "title_ko": "Mercato: le message énigmatique de Paul Pogba, bientôt de retour dans un club?",
   "league": "LIGUE1",
   "status": "rumor",
@@ -1133,7 +1107,7 @@
  {
   "id": "4fa1312c2e01",
   "title": "SüperLig-Erfahrung: Gütersloh verpflichtet Ex-Erfurter Uzun",
-  "player": "Ex-Erfurter Uzun",
+  "player": null,
   "title_ko": null,
   "league": "BUND",
   "status": "rumor",
@@ -1146,7 +1120,7 @@
  {
   "id": "96e67c93b179",
   "title": "Argentinien vor Scaloni-Deal - Tresoldi rückt in Arsenals Fokus",
-  "player": "Arsenals Fokus",
+  "player": null,
   "title_ko": "아르헨티나 VOR Scaloni-Deal - Arsenals Fokus의 Tresoldi rückt",
   "league": "EPL",
   "status": "rumor",
@@ -1159,7 +1133,7 @@
  {
   "id": "75428ee49b6b",
   "title": "Viessmann-Deal durch: FC Bayern verkauft weitere Anteile",
-  "player": "Die Viessmann Generations",
+  "player": null,
   "title_ko": null,
   "league": "BUND",
   "status": "rumor",
@@ -1168,19 +1142,6 @@
   "url": "https://www.kicker.de/viessmann-deal-durch-fc-bayern-verkauft-weitere-anteile-1263928/artikel#omrss",
   "fee": null,
   "published": "2026-10-22T08:19:21+00:00"
- },
- {
-  "id": "1664af274c70",
-  "title": "Podcast: Is Celta a must-win for Celtic? And what do fans want from new TV deal?",
-  "player": null,
-  "title_ko": "팟캐스트: 셀타는 셀틱에게 꼭 필요한 아이템인가요? 그리고 팬들은 새로운 TV 거래에서 무엇을 원합니까?",
-  "league": "LALIGA",
-  "status": "rumor",
-  "lv": 3,
-  "src": "BBC Sport Football",
-  "url": "https://www.bbc.co.uk/sounds/play/p0phyhpt?at_medium=RSS&at_campaign=rss",
-  "fee": null,
-  "published": "2026-10-22T07:00:00+00:00"
  },
  {
   "id": "777eb30daa00",
@@ -1250,7 +1211,7 @@
  {
   "id": "d631aecd68d9",
   "title": "Mercato: Athekame va bien finir la saison à l’OL malgré l’intérêt de l’AC Milan pour un retour précoce",
-  "player": "Zachary Athekame",
+  "player": null,
   "title_ko": "Mercato: Athekame va bien finir la saison à l 'ol malgré l' intérêt de l 'AC Milan pour un retour précoce",
   "league": "SERIEA",
   "status": "rumor",
@@ -1263,7 +1224,7 @@
  {
   "id": "5f3f17a88101",
   "title": "Ligue Europa: \"Le pire mercato de l'Histoire du club\", les retrouvailles du Stade Rennais avec le flop Massara",
-  "player": "Stade Rennais",
+  "player": null,
   "title_ko": "리그 유로파: \"Le pire mercato de l 'Histoire du club\", les retrouvailles du Stade Rennais avec le flop Massara",
   "league": "LIGUE1",
   "status": "rumor",
@@ -1302,7 +1263,7 @@
  {
   "id": "ac0140dec8d8",
   "title": "\"Je n'ai traité personne de nazi\": Tebas persiste et signe après avoir critiqué les méthodes \"à la Goebbels\" du Real Madrid",
-  "player": "Javier Tebas",
+  "player": null,
   "title_ko": "\"Je n 'ai traité personne de nazi\": Tebas persiste et signe après avoir critiqué les méthodes \"à la Goebbels\" du Real Madrid",
   "league": "LALIGA",
   "status": "rumor",
@@ -1432,7 +1393,7 @@
  {
   "id": "b1b126f17e78",
   "title": "Essen verpflichtet Ex-Schalker Pöpperl",
-  "player": "Ex-Schalker Pöpperl",
+  "player": null,
   "title_ko": null,
   "league": "BUND",
   "status": "rumor",
@@ -1458,7 +1419,7 @@
  {
   "id": "e8983cc7a9e7",
   "title": "Mercato: Pierre Sage déjà sur la sellette à Crystal Palace",
-  "player": "Pierre Sage",
+  "player": null,
   "title_ko": "메르카토: 피에르 세이지 데자 쉬르 라 셀레트 아 크리스탈 팰리스",
   "league": "EPL",
   "status": "rumor",
@@ -1575,7 +1536,7 @@
  {
   "id": "99b64262bb80",
   "title": "Kurz vor einer Einigung mit Milan? Eintracht bekäme Ablöse für Krösche",
-  "player": "Markus Krösche",
+  "player": null,
   "title_ko": "Kurz vor einer Einigung MIT Milan? Eintracht bekäme Ablöse für Krösche",
   "league": "SERIEA",
   "status": "rumor",
@@ -1690,19 +1651,6 @@
   "published": "2026-10-18T16:11:00+00:00"
  },
  {
-  "id": "bc53462b44c8",
-  "title": "LIVE! Keine Wechsel bei Duisburg: Tabellenführer MSV empfängt Viktoria Köln",
-  "player": "Keine Wechsel",
-  "title_ko": null,
-  "league": "BUND",
-  "status": "rumor",
-  "lv": 3,
-  "src": "kicker Fussball (DE)",
-  "url": "https://www.kicker.de/duisburg-gegen-vikt-koeln-2026-liga-5233302/spielbericht#omrss",
-  "fee": null,
-  "published": "2026-10-18T13:48:34+00:00"
- },
- {
   "id": "eb9891803b17",
   "title": "Graeme Souness sends Virgil van Dijk contract demand and unearths Liverpool issue",
   "player": "Graeme Souness",
@@ -1794,19 +1742,6 @@
   "published": "2026-10-17T12:56:03+00:00"
  },
  {
-  "id": "ed208812936c",
-  "title": "LIVE! Schalke geht mit Dzeko ins Rennen - Fünf Wechsel beim BVB",
-  "player": "Fünf Wechsel",
-  "title_ko": "라이브! Schalke geht mit Dzeko ins Rennen - Fünf Wechsel beim BVB",
-  "league": "BUND",
-  "status": "rumor",
-  "lv": 3,
-  "src": "kicker Bundesliga (DE)",
-  "url": "https://www.kicker.de/live-schalke-geht-mit-dzeko-ins-rennen-fuenf-wechsel-beim-bvb-1261742/artikel#omrss",
-  "fee": null,
-  "published": "2026-10-17T12:21:33+00:00"
- },
- {
   "id": "380335aff994",
   "title": "Newcastle join Juventus and Roma in race for Sporting’s Doumbia",
   "player": "Issa Doumbia",
@@ -1831,19 +1766,6 @@
   "url": "https://www.mirror.co.uk/sport/football/news/michael-carrick-man-utd-transfer-37782681",
   "fee": null,
   "published": "2026-10-17T12:05:12+00:00"
- },
- {
-  "id": "6a302fba4dd6",
-  "title": "LIVE! Düsseldorf mit vier Wechsel - Hält Essens Lauf? - Gelingt Aachen gegen Rostock mal wieder ein Sieg?",
-  "player": "Hält Essens Lauf",
-  "title_ko": "라이브! 뒤셀도르프 mit vier Wechsel - Hält Essens Lauf? - Gelingt Aachen gegen Rostock mal wieder ein Sieg?",
-  "league": "BUND",
-  "status": "rumor",
-  "lv": 3,
-  "src": "kicker Fussball (DE)",
-  "url": "https://www.kicker.de/live-duesseldorf-mit-vier-wechsel-haelt-essens-lauf-gelingt-aachen-gegen-rostock-mal-wieder-ein-sieg-1261736/artikel#omrss",
-  "fee": null,
-  "published": "2026-10-17T11:08:15+00:00"
  },
  {
   "id": "07efaa6b5251",
@@ -2082,7 +2004,7 @@
  {
   "id": "63b90d6c1c09",
   "title": "El informe de La Masía que desaconsejaba el fichaje de Messi en el 2000: \"Creo que no se debe fichar\"",
-  "player": "Florent Torchut",
+  "player": null,
   "title_ko": null,
   "league": "LALIGA",
   "status": "rumor",
@@ -2091,19 +2013,6 @@
   "url": "https://www.marca.com/futbol/barcelona/2026/10/15/informe-masia-desaconsejaba-fichaje-messi-2000-creo-debe-fichar.html",
   "fee": null,
   "published": "2026-10-15T20:29:36+00:00"
- },
- {
-  "id": "a33af79b4749",
-  "title": "LIVE! Tillman mit der nächsten Chance - Früher Wechsel bei beiden Teams",
-  "player": "Früher Wechsel",
-  "title_ko": null,
-  "league": "BUND",
-  "status": "rumor",
-  "lv": 3,
-  "src": "kicker Fussball (DE)",
-  "url": "https://www.kicker.de/live-tillman-mit-der-naechsten-chance-frueher-wechsel-bei-beiden-teams-1261579/artikel#omrss",
-  "fee": null,
-  "published": "2026-10-15T17:11:22+00:00"
  },
  {
   "id": "295a7e06ffae",
@@ -2160,7 +2069,7 @@
  {
   "id": "0c022adcb864",
   "title": "Real Madrid: \"Ils devront se battre avec moi\", Mourinho ne veut surtout pas entendre parler d'un prêt pour Endrick",
-  "player": "José Mourinho",
+  "player": null,
   "title_ko": "레알 마드리드: \"Ils devront se battre avec moi\", Mourinho ne veut surtout pas entendre parler d 'un prêt pour Endrick",
   "league": "LALIGA",
   "status": "rumor",
@@ -2303,7 +2212,7 @@
  {
   "id": "aab53b8a12c1",
   "title": "Funes ya tiene a su último fichaje listo",
-  "player": "Jens Cajuste",
+  "player": null,
   "title_ko": null,
   "league": "LALIGA",
   "status": "rumor",
@@ -2342,7 +2251,7 @@
  {
   "id": "7515604ac3ba",
   "title": "Mercato: l’entraîneur de Valenciennes écarté... après une victoire 13-0",
-  "player": "Pierre Blois",
+  "player": null,
   "title_ko": "Mercato: l 'entraîneur de Valenciennes écarté... après une victoire 13-0",
   "league": "LIGUE1",
   "status": "rumor",
@@ -2355,7 +2264,7 @@
  {
   "id": "91b132314c17",
   "title": "Mercato: Paixao révèle le moment où il a \"le plus de chances\" de quitter l'OM",
-  "player": "Igor Paixao",
+  "player": null,
   "title_ko": "Mercato: Paixao révèle le moment où il a \"le plus de chances\" de quitter l 'OM",
   "league": "LIGUE1",
   "status": "rumor",
@@ -2457,22 +2366,9 @@
   "published": "2026-10-11T16:09:39+00:00"
  },
  {
-  "id": "5a42628bed7a",
-  "title": "LIVE! Zu Gast bei unbesiegten Freiburgern: Vier Wechsel bei Schalke",
-  "player": "Zu Gast",
-  "title_ko": null,
-  "league": "BUND",
-  "status": "rumor",
-  "lv": 3,
-  "src": "kicker Bundesliga (DE)",
-  "url": "https://www.kicker.de/live-zu-gast-bei-unbesiegten-freiburgern-vier-wechsel-bei-schalke-1259182/artikel#omrss",
-  "fee": null,
-  "published": "2026-10-11T15:00:44+00:00"
- },
- {
   "id": "6a648c5b23a2",
   "title": "OM: \"C'est la meilleure chose à faire\", Paixao prêt à baisser son salaire pour aider le club",
-  "player": "Igor Paixão",
+  "player": null,
   "title_ko": "OM: \"C 'est la meilleure chose à faire\", Paixao prêt à baisser son salaire pour aider le club",
   "league": "LIGUE1",
   "status": "rumor",
@@ -2481,19 +2377,6 @@
   "url": "https://rmcsport.bfmtv.com/football/clubs/olympique-marseille/om-c-est-la-meilleure-chose-a-faire-paixao-pret-a-baisser-son-salaire-pour-aider-le-club_AV-202610110252.html",
   "fee": null,
   "published": "2026-10-11T14:09:32+00:00"
- },
- {
-  "id": "643ba5153a03",
-  "title": "LIVE! Vier Wechsel beim FC - Holt Gladbach beim Blessin-Debüt die ersten Punkte?",
-  "player": "Vier Wechsel",
-  "title_ko": null,
-  "league": "BUND",
-  "status": "rumor",
-  "lv": 3,
-  "src": "kicker Bundesliga (DE)",
-  "url": "https://www.kicker.de/live-vier-wechsel-beim-fc-holt-gladbach-beim-blessin-debuet-die-ersten-punkte-1259174/artikel#omrss",
-  "fee": null,
-  "published": "2026-10-11T13:22:33+00:00"
  },
  {
   "id": "cfab9491fbc3",
@@ -2563,7 +2446,7 @@
  {
   "id": "375048ba2973",
   "title": "Ángel Torres avala para que LaLiga admita el fichaje de Carvajal: “Estamos pendientes de que Dani diga”",
-  "player": "Ángel Torres",
+  "player": null,
   "title_ko": "앙헬 토레스 avala para que LaLiga admita el fichaje de Carvajal: “Estamos pendientes de que Dani diga”",
   "league": "LALIGA",
   "status": "rumor",
@@ -2576,7 +2459,7 @@
  {
   "id": "2f1dfa4b4742",
   "title": "Sochaux-Boulogne: le craquage de Jonas Martin, prêt à en venir aux mains avec un supporter",
-  "player": "Jonas Martin",
+  "player": null,
   "title_ko": null,
   "league": "LIGUE1",
   "status": "rumor",
@@ -2624,19 +2507,6 @@
   "url": "https://www.skysports.com/football/news/12040/13597179/cole-palmer-contract-chelsea-forward-signs-extension-at-stamford-bridge-until-2034",
   "fee": null,
   "published": "2026-10-10T11:09:00+00:00"
- },
- {
-  "id": "bb85c2682cfd",
-  "title": "LIVE! Niederlage beim Debüt? Wagner greift zum letzten Wechsel - Vukotic bügelt Fehler aus und überwindet Lotka",
-  "player": "Sandro Wagner",
-  "title_ko": null,
-  "league": "BUND",
-  "status": "rumor",
-  "lv": 3,
-  "src": "kicker Fussball (DE)",
-  "url": "https://www.kicker.de/live-niederlage-beim-debuet-wagner-greift-zum-letzten-wechsel-vukotic-buegelt-fehler-aus-und-ueberwindet-lotka-1259000/artikel#omrss",
-  "fee": null,
-  "published": "2026-10-10T09:59:24+00:00"
  },
  {
   "id": "4c2967981943",
@@ -2797,7 +2667,7 @@
  {
   "id": "9139c2e30b32",
   "title": "Mercato: comment Julian Alvarez mise sur Javier Pastore pour l'exfiltrer de l'Atlético de Madrid cet hiver",
-  "player": "Julian Alvarez",
+  "player": null,
   "title_ko": "Mercato: Comment Julian Alvarez mise sur Javier Pastore pour l 'exfiltrer de l' Atlético de Madrid cet hiver",
   "league": "LALIGA",
   "status": "rumor",
@@ -2849,7 +2719,7 @@
  {
   "id": "fd8452469793",
   "title": "Einst teuerste Spielerin: Kundananji wechselt nach Chicago",
-  "player": "Racheal Kundananji",
+  "player": null,
   "title_ko": "Einst teuerste Spielerin: Kundananji wechselt nach 시카고",
   "league": "BUND",
   "status": "rumor",
@@ -2888,7 +2758,7 @@
  {
   "id": "a1ce6d36efc4",
   "title": "Mercato: Medhi Benatia serait dans le viseur de l’AC Milan",
-  "player": "Medhi Benatia",
+  "player": null,
   "title_ko": "Mercato: Medhi Benatia serait dans le viseur de l 'AC Milan",
   "league": "SERIEA",
   "status": "rumor",
@@ -3005,7 +2875,7 @@
  {
   "id": "efd8371ecadc",
   "title": "Le transfert de Dani Carvajal à Getafe bloqué en raison de son salaire trop bas?",
-  "player": "Dani Carvajal",
+  "player": null,
   "title_ko": null,
   "league": "LALIGA",
   "status": "rumor",
@@ -3044,7 +2914,7 @@
  {
   "id": "0937dc462e28",
   "title": "DIRECT. Mercato: David Silva sort de sa retraite à 40 ans et signe dans une destination exotique",
-  "player": "David Silva",
+  "player": null,
   "title_ko": "직접. Mercato: David Silva sort de sa retraite à 40 ans et signe dans une destination exotique",
   "league": "LIGUE1",
   "status": "rumor",
@@ -3432,22 +3302,9 @@
   "published": "2026-10-06T04:00:00+00:00"
  },
  {
-  "id": "5b72f18b4ddd",
-  "title": "ARSENAL PODCAST: Listen to an Arteta new contract special!",
-  "player": null,
-  "title_ko": "ARSENAL 팟캐스트: Arteta 신규 계약 스페셜을 들어보세요!",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 3,
-  "src": "Sky Sports Football",
-  "url": "https://www.skysports.com/football/live-blog/12040/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-  "fee": null,
-  "published": "2026-10-05T21:50:00+00:00"
- },
- {
   "id": "829ceb2a38fd",
   "title": "France-Belgique: Restes signe une performance inédite en 53 ans pour ses débuts chez les Bleus",
-  "player": "Zinédine Zidane",
+  "player": null,
   "title_ko": null,
   "league": "LIGUE1",
   "status": "rumor",
@@ -3469,19 +3326,6 @@
   "url": "https://www.mirror.co.uk/sport/football/news/jj-gabriel-man-utd-exit-37737824",
   "fee": null,
   "published": "2026-10-05T18:19:41+00:00"
- },
- {
-  "id": "0d86045e6cb0",
-  "title": "LIVE! Zehn Wechsel bei Frankreich - Schlägt Italien die Türkei erneut?",
-  "player": "Zehn Wechsel",
-  "title_ko": "라이브! Zehn Wechsel bei Frankreich - Schlägt Italien die Türkei erneut?",
-  "league": "BUND",
-  "status": "rumor",
-  "lv": 3,
-  "src": "kicker Fussball (DE)",
-  "url": "https://www.kicker.de/live-zehn-wechsel-bei-frankreich-schlaegt-italien-die-tuerkei-erneut-1257518/artikel#omrss",
-  "fee": null,
-  "published": "2026-10-05T17:59:21+00:00"
  },
  {
   "id": "7b9b2a14c6c0",
@@ -3551,7 +3395,7 @@
  {
   "id": "77ad6853d1b1",
   "title": "Ballon d’or: \"Ne pas l’avoir remporté m’a fait mal\", Ribéry revient sur son immense déception en 2013 et se dit prêt à entamer sa carrière de coach",
-  "player": "Franck Ribéry",
+  "player": null,
   "title_ko": "Ballon d 'or: \"Ne pas l' avoir remporté m 'a fait mal\", Ribéry revient sur son immense déception en 2013 et se dit prêt à entamer sa carrière de coach",
   "league": "LIGUE1",
   "status": "rumor",
@@ -3759,7 +3603,7 @@
  {
   "id": "b9d8f49d9dce",
   "title": "Mercato: Lionel Messi devient le propriétaire d’un club de D2 espagnole",
-  "player": "Lionel Messi",
+  "player": null,
   "title_ko": "Mercato: Lionel Messi devient le propriétaire d 'un club de D2 espagnole",
   "league": "LIGUE1",
   "status": "rumor",
@@ -3768,19 +3612,6 @@
   "url": "https://rmcsport.bfmtv.com/football/liga/mercato-lionel-messi-devient-le-proprietaire-d-un-club-de-d2-espagnole_AN-202610010890.html",
   "fee": null,
   "published": "2026-10-01T19:59:37+00:00"
- },
- {
-  "id": "f2d5e95020c7",
-  "title": "Man City to argue sponsorship deals came from Abu Dhabi government",
-  "player": "Abu Dhabi",
-  "title_ko": "스폰서십 계약을 주장하는 맨시티는 아부다비 정부에서 나왔습니다.",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 3,
-  "src": "BBC Sport Football",
-  "url": "https://www.bbc.co.uk/sport/football/articles/cjkg7g93y5yno?at_medium=RSS&at_campaign=rss",
-  "fee": null,
-  "published": "2026-10-01T15:38:08+00:00"
  },
  {
   "id": "de99fa81996a",
@@ -3794,19 +3625,6 @@
   "url": "https://www.mirror.co.uk/sport/football/transfer-news/man-utd-jj-gabriel-barcelona-37723902",
   "fee": null,
   "published": "2026-10-01T13:58:17+00:00"
- },
- {
-  "id": "ec0b34090237",
-  "title": "Man City fight back with 'PROOF' government paid sponsorship deals in appeal over 115 charges",
-  "player": null,
-  "title_ko": "맨시티는 115건의 혐의에 대해 항소하는 '증명' 정부가 지불한 스폰서십 거래로 맞서 싸운다.",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 1,
-  "src": "Mirror Football",
-  "url": "https://www.mirror.co.uk/sport/football/news/man-city-premier-league-evidence-37723814",
-  "fee": null,
-  "published": "2026-10-01T13:16:04+00:00"
  },
  {
   "id": "650cbcf2bf77",

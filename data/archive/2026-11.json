@@ -15,7 +15,7 @@
  {
   "id": "8fdda448f0b8",
   "title": "Mercato: le Stade Rennais pense à Bruno Lage pour succéder à Franck Haise",
-  "player": "Stade Rennais",
+  "player": null,
   "title_ko": "이적 시장: 스타드 렌, 프랑크 하이제를 대신할 감독으로 브루노 라지를 고려 중",
   "league": "LIGUE1",
   "status": "rumor",
@@ -67,7 +67,7 @@
  {
   "id": "4ad786c28fa8",
   "title": "Deal noch am Montag: Maza verlängert bei Bayer bis 2031",
-  "player": "Ibrahim Maza",
+  "player": null,
   "title_ko": "월요일에도 성사된 계약: 마자가 바이에른과 2031년까지 계약 연장",
   "league": "BUND",
   "status": "rumor",
@@ -143,19 +143,6 @@
   "published": "2026-11-29T16:17:49+00:00"
  },
  {
-  "id": "5be77b6ec536",
-  "title": "LIVE! Beide Teams ohne Wechsel: Meppen beim SVWW zu Gast",
-  "player": "Beide Teams",
-  "title_ko": "라이브! 두 팀 모두 교체 선수 없이: 메펜이 SVWW 원정을 떠납니다",
-  "league": "BUND",
-  "status": "rumor",
-  "lv": 3,
-  "src": "kicker Fussball (DE)",
-  "url": "https://www.kicker.de/wiesbaden-gegen-meppen-2026-liga-5233355/spielbericht#omrss",
-  "fee": null,
-  "published": "2026-11-29T14:50:34+00:00"
- },
- {
   "id": "3839340db4e5",
   "title": "Arsenal keeper Raya awaits medical clearance to face Man City",
   "player": "David Raya",
@@ -171,7 +158,7 @@
  {
   "id": "15bdd2cfd4ac",
   "title": "PSG: \"Nous savons ce que nous voulons\", la réaction de Luis Campos sur le mercato",
-  "player": "Luis Campos",
+  "player": null,
   "title_ko": "PSG: \"우리가 원하는 것을 알고 있습니다.\" 루이스 캄포스의 이적 시장에 대한 반응",
   "league": "LIGUE1",
   "status": "rumor",
@@ -197,7 +184,7 @@
  {
   "id": "f46b449e8eb4",
   "title": "Wagner wechselt den Sieg ein - und will sich an nichts erinnern",
-  "player": "Drei Siege",
+  "player": null,
   "title_ko": "바그너, 승리를 교환하다 - 그리고 아무것도 기억하고 싶지 않다",
   "league": "BUND",
   "status": "rumor",
@@ -210,7 +197,7 @@
  {
   "id": "4bb9e3d1e29c",
   "title": "Coupe de France: Lannion fait tomber Laval, Grenoble et Pau éliminés, Saint-Étienne signe un carton... les résultats du 8e tour",
-  "player": "Coupe de France",
+  "player": null,
   "title_ko": "쿠프 드 프랑스: 라니옹이 라발을 꺾고, 그르노블과 포가 탈락했으며, 생테티엔이 경고 카드를 받았습니다... 8라운드 결과",
   "league": "LIGUE1",
   "status": "rumor",
@@ -232,19 +219,6 @@
   "url": "https://www.bbc.co.uk/sport/football/articles/c6jre5ypznleo?at_medium=RSS&at_campaign=rss",
   "fee": null,
   "published": "2026-11-28T21:26:08+00:00"
- },
- {
-  "id": "81b155b74e94",
-  "title": "LIVE! Keine Wechsel zur Pause in Stuttgart",
-  "player": "Keine Wechsel",
-  "title_ko": "라이브! 슈투트가르트에서는 하프타임에 교체 선수가 없습니다.",
-  "league": "BUND",
-  "status": "rumor",
-  "lv": 3,
-  "src": "kicker Bundesliga (DE)",
-  "url": "https://www.kicker.de/live-keine-wechsel-zur-pause-in-stuttgart-1275272/artikel#omrss",
-  "fee": null,
-  "published": "2026-11-28T18:20:11+00:00"
  },
  {
   "id": "53405e711710",
@@ -271,19 +245,6 @@
   "url": "https://football-italia.net/fresh-italian-report-chelsea-palestra-transfer/",
   "fee": null,
   "published": "2026-11-28T11:55:02+00:00"
- },
- {
-  "id": "72f3335b4192",
-  "title": "LIVE! Früher Wechsel bei Hertha - St. Paulis Keeper Voll muss sich strecken",
-  "player": "Früher Wechsel",
-  "title_ko": "라이브! 헤르타 경기 초반 교체 - 장크트파울리 골키퍼 폴이 몸을 날려야 했습니다.",
-  "league": "BUND",
-  "status": "rumor",
-  "lv": 3,
-  "src": "kicker Fussball (DE)",
-  "url": "https://www.kicker.de/live-frueher-wechsel-bei-hertha-st-paulis-keeper-voll-muss-sich-strecken-1275252/artikel#omrss",
-  "fee": null,
-  "published": "2026-11-28T11:12:03+00:00"
  },
  {
   "id": "d6b986bc7c1c",
@@ -327,7 +288,7 @@
  {
   "id": "5a8eb6873f49",
   "title": "Mercato: Franck Haise à Rennes, c’est fini",
-  "player": "Franck Haise",
+  "player": null,
   "title_ko": "이적 시장: 프랑크 아이제, 렌행 이적 확정",
   "league": "LIGUE1",
   "status": "rumor",
@@ -431,7 +392,7 @@
  {
   "id": "083f24b94a75",
   "title": "PSG : \"On reste ouvert, mais ce n'est pas facile…\", lance Luis Enrique sur le mercato d'hiver",
-  "player": "Luis Enrique",
+  "player": null,
   "title_ko": "PSG: \"우리는 여전히 열려 있지만, 쉽지 않습니다...\", 루이스 엔리케 감독이 겨울 이적 시장에 대해 언급",
   "league": "LIGUE1",
   "status": "rumor",
@@ -444,7 +405,7 @@
  {
   "id": "94de562a6dc1",
   "title": "PSG: \"On reste ouvert mais ce n'est pas facile\", confie Luis Enrique sur le mercato",
-  "player": "Luis Enrique",
+  "player": null,
   "title_ko": "PSG: \"우리는 여전히 열려 있지만 쉽지 않습니다.\" 루이스 엔리케 감독이 이적 시장에 대해 밝힘",
   "league": "LIGUE1",
   "status": "rumor",
@@ -522,7 +483,7 @@
  {
   "id": "2701b2e56cac",
   "title": "Ilzer wechselt gegen seinen Ex-Klub den Sieg ein",
-  "player": "Ex-Klub den Sieg",
+  "player": null,
   "title_ko": "일처, 자신의 전 소속팀을 상대로 승리를 거두다",
   "league": "BUND",
   "status": "rumor",
@@ -535,7 +496,7 @@
  {
   "id": "1acd31743e6c",
   "title": "Mercato: Lucas Chevalier envisage un départ du PSG",
-  "player": "Lucas Chevalier",
+  "player": null,
   "title_ko": "이적 시장: 루카스 슈발리에, PSG 이적 고려",
   "league": "LIGUE1",
   "status": "rumor",
@@ -587,7 +548,7 @@
  {
   "id": "0f53f97dc308",
   "title": "PSG: \"ll va falloir trouver la petite pépite\", Rothen milite pour un mercato actif après les blessures de Doué et Kvaratskhelia",
-  "player": "Khvicha Kvaratskhelia",
+  "player": null,
   "title_ko": "PSG: \"ll va falloir trouver la petite pépite\", 로탱, 두에와 크바라츠헬리아의 부상 이후 적극적인 이적 시장 활동을 촉구",
   "league": "LIGUE1",
   "status": "rumor",
@@ -639,7 +600,7 @@
  {
   "id": "379825e7448a",
   "title": "Berger erklärt Wechsel: \"Einfach nochmal genießen\"",
-  "player": "Torhüterin Ann-Katrin Berger",
+  "player": null,
   "title_ko": null,
   "league": "BUND",
   "status": "rumor",
@@ -665,7 +626,7 @@
  {
   "id": "84e20645006e",
   "title": "\"Ich dachte mir einfach: Versuch's mal\": Wirtz' längste Torserie seit Liverpool-Wechsel",
-  "player": "Florian Wirtz",
+  "player": null,
   "title_ko": "\"그냥 한 번 해보자고 생각했어요\": 리버풀 이적 후 비르츠의 최장 득점 행진",
   "league": "EPL",
   "status": "rumor",
@@ -691,7 +652,7 @@
  {
   "id": "678e8b4207da",
   "title": "Mercato: \"Explorer n'importe quelle opportunité\", Emmanuel Petit milite pour que le PSG recrute dès cet hiver",
-  "player": "Emmanuel Petit",
+  "player": null,
   "title_ko": "이적 시장: \"모든 기회를 탐색하라\", 에마뉘엘 프티, PSG가 이번 겨울 이적 시장에서 선수 영입에 나서야 한다고 주장",
   "league": "LIGUE1",
   "status": "rumor",
@@ -730,7 +691,7 @@
  {
   "id": "d9c7b46ffe52",
   "title": "Freund bekräftigt: Bayern planen keine Transfers im Winter",
-  "player": "Sportdirektor Christoph Freund",
+  "player": null,
   "title_ko": "프로운드 단장, \"바이에른은 겨울 이적 시장에서 이적을 계획하고 있지 않다\"고 재차 강조",
   "league": "BUND",
   "status": "rumor",
@@ -756,7 +717,7 @@
  {
   "id": "defae4fc89de",
   "title": "Ein Wechsel mit Genussfaktor: Wie Berger die Bundesliga bereichern will",
-  "player": "Ein Wechsel",
+  "player": null,
   "title_ko": "즐거움이 있는 변화: 베르거가 분데스리가를 풍요롭게 하고자 하는 방식",
   "league": "BUND",
   "status": "rumor",
@@ -782,7 +743,7 @@
  {
   "id": "9cfcb9160533",
   "title": "\"Je voulais rester et j'étais prêt à faire des efforts pour rester\": la mise au poing d'Hojbjerg après son été mouvementé à l'OM",
-  "player": "Levski Sofia",
+  "player": null,
   "title_ko": "\"저는 팀에 남고 싶었고, 남기 위해 노력할 준비가 되어 있었습니다\": OM에서의 다사다난했던 여름을 보낸 후 호이비에르가 털어놓은 이야기",
   "league": "LIGUE1",
   "status": "rumor",
@@ -912,7 +873,7 @@
  {
   "id": "d4c41e412664",
   "title": "Cyril Hanouna est-il vraiment prêt à investir dans le club de Guingamp?",
-  "player": "Cyril Hanouna",
+  "player": null,
   "title_ko": "시릴 아누나는 정말 갱강 클럽에 투자할 준비가 되었습니까?",
   "league": "LIGUE1",
   "status": "rumor",
@@ -964,7 +925,7 @@
  {
   "id": "1ff7629dcf56",
   "title": "Mercato: Bellingham en \"négociations avancées\" pour une prolongation XXL avec le Real Madrid?",
-  "player": "Jude Bellingham",
+  "player": null,
   "title_ko": null,
   "league": "LALIGA",
   "status": "rumor",
@@ -1081,7 +1042,7 @@
  {
   "id": "e18e73aceb4d",
   "title": "Große Überraschung: Berger wechselt im Winter zu Union",
-  "player": "Ann-Katrin Berger",
+  "player": null,
   "title_ko": "깜짝 놀랄 소식: 베르거, 겨울 이적 시장에서 우니온으로 이적",
   "league": "SERIEA",
   "status": "rumor",
@@ -1107,7 +1068,7 @@
  {
   "id": "5bc216be0222",
   "title": "Krösche steht offenbar vor Wechsel nach Mailand",
-  "player": "Sportvorstand von Eintracht",
+  "player": null,
   "title_ko": "크뢰셰, 밀라노 이적 임박",
   "league": "BUND",
   "status": "rumor",
@@ -1120,7 +1081,7 @@
  {
   "id": "cc5a42c81934",
   "title": "Wechsel in Leipzigs Abwehr: Lukeba fällt aus - Esteve vor Premiere",
-  "player": "Leipzigs Abwehr",
+  "player": null,
   "title_ko": "라이프치히 수비진에 변화: 루케바 결장 - 에스테베 데뷔 예정",
   "league": "BUND",
   "status": "rumor",
@@ -1146,7 +1107,7 @@
  {
   "id": "85eb115f950a",
   "title": "Blessure de Désiré Doué: le PSG observe avant d’agir, mais ses pistes pour le mercato sont déjà identifiées",
-  "player": "Désiré Doué",
+  "player": null,
   "title_ko": "데지레 두에의 부상: PSG는 행동에 앞서 관망 중이지만, 이적 시장을 위한 후보는 이미 파악했습니다.",
   "league": "LIGUE1",
   "status": "rumor",
@@ -1378,19 +1339,6 @@
   "published": "2026-11-21T19:21:01+00:00"
  },
  {
-  "id": "63b66cac7cee",
-  "title": "LIVE! Richtungweisendes Duell? Drei Wechsel bei St. Pauli",
-  "player": "Richtungweisendes Duell",
-  "title_ko": "라이브! 방향을 제시하는 대결? 장크트 파울리에서 3명의 선수 교체",
-  "league": "BUND",
-  "status": "rumor",
-  "lv": 3,
-  "src": "kicker Fussball (DE)",
-  "url": "https://www.kicker.de/live-richtungweisendes-duell-drei-wechsel-bei-st-pauli-1272810/artikel#omrss",
-  "fee": null,
-  "published": "2026-11-21T18:39:51+00:00"
- },
- {
   "id": "ec8c5c917707",
   "title": "Aston Villa latest: 'Replacements were signed - but not for Tielemans'",
   "player": null,
@@ -1404,45 +1352,6 @@
   "published": "2026-11-21T17:52:00+00:00"
  },
  {
-  "id": "f64b992232e0",
-  "title": "LIVE! Wiederanpfiff ohne Wechsel - Schalker Führung liegt in der Luft",
-  "player": "Schalker Führung",
-  "title_ko": "라이브! 교체 없이 다시 시작 - 샬케의 리드가 임박했습니다",
-  "league": "BUND",
-  "status": "rumor",
-  "lv": 3,
-  "src": "kicker Bundesliga (DE)",
-  "url": "https://www.kicker.de/live-wiederanpfiff-ohne-wechsel-schalker-fuehrung-liegt-in-der-luft-1272758/artikel#omrss",
-  "fee": null,
-  "published": "2026-11-21T17:00:34+00:00"
- },
- {
-  "id": "7fa24a003d9d",
-  "title": "LIVE! Auch Schalke wechselt - Mittelstädt sieht erste Gelbe Karte der Partie",
-  "player": "Auch Schalke",
-  "title_ko": "라이브! 샬케도 교체합니다 - 미텔슈테트가 경기 첫 번째 옐로 카드를 받습니다.",
-  "league": "BUND",
-  "status": "rumor",
-  "lv": 3,
-  "src": "kicker Bundesliga (DE)",
-  "url": "https://www.kicker.de/live-auch-schalke-wechselt-mittelstaedt-sieht-erste-gelbe-karte-der-partie-1272758/artikel#omrss",
-  "fee": null,
-  "published": "2026-11-21T17:00:34+00:00"
- },
- {
-  "id": "78aca3d0433d",
-  "title": "LIVE! Karius rettet gegen Führich - Muslic wechselt defensiv",
-  "player": null,
-  "title_ko": "라이브! 카리우스가 퓌리히의 슈팅을 막아냅니다 - 무슬리치가 수비적으로 교체합니다",
-  "league": "BUND",
-  "status": "rumor",
-  "lv": 3,
-  "src": "kicker Bundesliga (DE)",
-  "url": "https://www.kicker.de/live-karius-rettet-gegen-fuehrich-muslic-wechselt-defensiv-1272758/artikel#omrss",
-  "fee": null,
-  "published": "2026-11-21T17:00:34+00:00"
- },
- {
   "id": "842d6c38095d",
   "title": "Warning signs for Chelsea as Liverpool push for opener LIVE!",
   "player": null,
@@ -1454,19 +1363,6 @@
   "url": "https://www.skysports.com/football/liverpool-women-vs-chelsea-women/live/575829",
   "fee": null,
   "published": "2026-11-21T12:20:00+00:00"
- },
- {
-  "id": "1a9bc91c0b9a",
-  "title": "LIVE! Weiner patzt, Wolfsburg führt - Wagner wechselt doppelt",
-  "player": "Der Tabellenzweite Nürnberg",
-  "title_ko": "라이브! 바이너가 실수를 저지르고, 볼프스부르크가 앞서 나갑니다 - 바그너가 두 명을 교체합니다",
-  "league": "BUND",
-  "status": "rumor",
-  "lv": 3,
-  "src": "kicker Fussball (DE)",
-  "url": "https://www.kicker.de/live-weiner-patzt-wolfsburg-fuehrt-wagner-wechselt-doppelt-1272756/artikel#omrss",
-  "fee": null,
-  "published": "2026-11-21T11:14:06+00:00"
  },
  {
   "id": "a8d5b6acfc9c",
@@ -1523,7 +1419,7 @@
  {
   "id": "f7d0bc7cdf8a",
   "title": "Mercato: Tom Brady en discussion pour devenir actionnaire minoritaire de Chelsea après son départ de Birmingham",
-  "player": "Tom Brady",
+  "player": null,
   "title_ko": null,
   "league": "EPL",
   "status": "rumor",
@@ -1575,7 +1471,7 @@
  {
   "id": "9520605724bf",
   "title": "\"Das kannst du in der heutigen Zeit keinem mehr erklären\": Wollitz kritisiert Nike-Deal vom DFB",
-  "player": "Cottbus-Trainer Claus-Dieter Wollitz",
+  "player": null,
   "title_ko": "\"요즘에는 아무에게도 설명할 수 없는 일이다\": 볼리츠, DFB의 나이키 계약을 비판하다",
   "league": "BUND",
   "status": "rumor",
@@ -1588,7 +1484,7 @@
  {
   "id": "2ec764bc8207",
   "title": "\"Das kannst du in der heutigen Zeit keinem mehr erklären\": Wollitz kritisiert Nike-Deal des DFB",
-  "player": "Cottbus-Trainer Claus-Dieter Wollitz",
+  "player": null,
   "title_ko": "\"요즘 세상에 그런 걸 아무에게도 설명할 수 없다\": 볼리츠, DFB의 나이키 계약을 비판하다",
   "league": "BUND",
   "status": "rumor",
@@ -1757,7 +1653,7 @@
  {
   "id": "8705042358ad",
   "title": "DIRECT. Mercato: pourquoi Nico Paz a snobé le Real Madrid",
-  "player": "Nico Paz",
+  "player": null,
   "title_ko": null,
   "league": "LALIGA",
   "status": "rumor",
@@ -1796,7 +1692,7 @@
  {
   "id": "49d86dab13ee",
   "title": "OL: DNCG à venir, mercato hivernal... des finances toujours fragiles mais en nette amélioration",
-  "player": "Michele Kang",
+  "player": null,
   "title_ko": "OL: DNCG(프랑스 프로축구 재정감독위원회) 심사 예정, 겨울 이적 시장... 여전히 취약한 재정 상황이지만 확실히 개선되고 있음",
   "league": "LIGUE1",
   "status": "rumor",
@@ -1874,7 +1770,7 @@
  {
   "id": "74354ce63222",
   "title": "FIFA : \"Il est prêt pour ce combat\", Bana optimiste pour Diallo dans son duel avec Infantino",
-  "player": "Gianni Infantino",
+  "player": null,
   "title_ko": "FIFA: \"그는 이 싸움에 나설 준비가 되어 있습니다.\" 디알로와 인판티노의 대결에 대해 낙관적인 바나 회장",
   "league": "LIGUE1",
   "status": "rumor",
@@ -1991,7 +1887,7 @@
  {
   "id": "ec538f3f09a4",
   "title": "MLS: Antoine Griezmann élu recrue de l'année quatre mois après son arrivée",
-  "player": "Antoine Griezmann",
+  "player": null,
   "title_ko": "MLS: 앙투안 그리즈만, 입단 4개월 만에 올해의 영입 선수로 선정",
   "league": "LIGUE1",
   "status": "rumor",
@@ -2132,19 +2028,6 @@
   "published": "2026-11-17T16:01:14+00:00"
  },
  {
-  "id": "b607c5841da7",
-  "title": "LIVE! Lenz köpft knapp vorbei - Vier Wechsel bei Deutschland",
-  "player": "Vier Wechsel",
-  "title_ko": "라이브! 렌츠의 헤더가 골대를 살짝 빗나갑니다 - 독일, 4명 교체",
-  "league": "BUND",
-  "status": "rumor",
-  "lv": 3,
-  "src": "kicker Fussball (DE)",
-  "url": "https://www.kicker.de/live-lenz-koepft-knapp-vorbei-vier-wechsel-bei-deutschland-1272083/artikel#omrss",
-  "fee": null,
-  "published": "2026-11-17T16:00:36+00:00"
- },
- {
   "id": "0b4d0b1555c7",
   "title": "Mikel Arteta delivering on Arsenal promise after Gunners strike triple agreement",
   "player": "Mikel Arteta",
@@ -2238,7 +2121,7 @@
  {
   "id": "a256280a34ad",
   "title": "Mercato: Wissam Ben Yedder aurait retrouvé un club en France… en Ligue 3",
-  "player": "Wissam Ben Yedder",
+  "player": null,
   "title_ko": "이적 시장: 위삼 벤 예데르, 프랑스 리그 3 구단과 계약 체결...",
   "league": "LIGUE1",
   "status": "rumor",
@@ -2329,7 +2212,7 @@
  {
   "id": "bdd58325f43c",
   "title": "Viele Joker, wenig Ertrag: Diskussion um Senfts Wechsel",
-  "player": "Viele Joker",
+  "player": null,
   "title_ko": "많은 조커, 적은 성과: 젠프트의 이적에 대한 논의",
   "league": "BUND",
   "status": "rumor",
@@ -2368,7 +2251,7 @@
  {
   "id": "203b060011f1",
   "title": "Mercato: le gardien du RC Lens Robin Risser serait pisté par le Bayern Munich",
-  "player": "Robin Risser",
+  "player": null,
   "title_ko": null,
   "league": "LIGUE1",
   "status": "rumor",
@@ -2420,7 +2303,7 @@
  {
   "id": "a7af6915b656",
   "title": "DIRECT. Mercato: suivez en live les infos et rumeurs du lundi 16 novembre",
-  "player": "Yannick Cahuzac",
+  "player": null,
   "title_ko": "라이브. 이적 시장: 11월 16일 월요일의 소식과 소문을 실시간으로 확인하세요.",
   "league": "LIGUE1",
   "status": "rumor",
@@ -2537,7 +2420,7 @@
  {
   "id": "1d73440473ba",
   "title": "\"Avec le recul, je réalise que j'ai joué avec une star mondiale\": France-Turquie sous le signe des retrouvailles entre Zidane et Bordeaux",
-  "player": "Stade Atlantique",
+  "player": null,
   "title_ko": "\"돌이켜보면, 저는 세계적인 스타와 함께 뛰었다는 것을 깨닫습니다\": 지단과 보르도의 재회라는 의미가 있는 프랑스-튀르키예 경기",
   "league": "LIGUE1",
   "status": "rumor",
@@ -2693,7 +2576,7 @@
  {
   "id": "1c73761aad01",
   "title": "\"Bien sûr qu'il m'a menti!\" Benatia règle ses comptes avec Longoria sur le mercato de l'OM",
-  "player": "Medhi Benatia",
+  "player": null,
   "title_ko": "\"물론 그는 저에게 거짓말을 했습니다!\" 베나티아가 OM 이적 시장과 관련해 롱고리아와 갈등을 해결하다",
   "league": "LIGUE1",
   "status": "rumor",
@@ -2719,7 +2602,7 @@
  {
   "id": "e781009b6304",
   "title": "Mercato: Lens se renseigne sur la piste Walid Regragui (mais n'oublie pas Pierre Sage)",
-  "player": "Walid Regragui",
+  "player": null,
   "title_ko": "이적 시장: 랑스가 월리드 레그라귀 감독 영입 가능성을 타진(하지만 피에르 사주 감독도 잊지 않음)",
   "league": "LIGUE1",
   "status": "rumor",
@@ -2784,7 +2667,7 @@
  {
   "id": "f70922697892",
   "title": "\"J'espère qu'il sera prêt\", Zinédine Zidane compte sur Kylian Mbappé pour France-Turquie",
-  "player": "Zinédine Zidane",
+  "player": null,
   "title_ko": "\"그가 준비가 되기를 바랍니다.\" 지네딘 지단, 프랑스-튀르키예 경기에서 킬리앙 음바페를 기대",
   "league": "LIGUE1",
   "status": "rumor",
@@ -2810,7 +2693,7 @@
  {
   "id": "cb75c8e20010",
   "title": "\"J'espère qu'il sera prêt\", confie Zidane sur Mbappé",
-  "player": "Zinedine Zidane",
+  "player": null,
   "title_ko": "\"그가 준비가 되어 있기를 바랍니다.\" 지단 감독이 음바페에 대해 밝힘",
   "league": "LIGUE1",
   "status": "rumor",
@@ -2888,7 +2771,7 @@
  {
   "id": "5bb76243a01c",
   "title": "Coup für Großaspach: Öztunali wechselt in die 3. Liga",
-  "player": "Monaten Vereinslosigkeit",
+  "player": null,
   "title_ko": "그로사스파흐의 깜짝 영입: 외츠투날리가 3부 리그로 이적",
   "league": "BUND",
   "status": "rumor",
@@ -2901,7 +2784,7 @@
  {
   "id": "b77ff4ce7477",
   "title": "Mercato: Manchester United officialise le départ de Carrick mais pas encore l'arrivée de Pochettino",
-  "player": "Michael Carrick",
+  "player": null,
   "title_ko": "이적 시장: 맨체스터 유나이티드, 캐릭의 이적은 공식화했지만 포체티노의 영입은 아직 공식화하지 않음",
   "league": "EPL",
   "status": "official",
@@ -2914,7 +2797,7 @@
  {
   "id": "16b7a2308f8c",
   "title": "DIRECT. Mercato: Pep Guardiola de retour sur un banc? Une sélection l'a placé en pole",
-  "player": "Pep Guardiola",
+  "player": null,
   "title_ko": "직통. 이적 시장: 펩 과르디올라 감독이 다시 벤치에 앉을까? 한 대표팀이 그를 1순위 후보로 선정했습니다.",
   "league": "LIGUE1",
   "status": "rumor",
@@ -2953,7 +2836,7 @@
  {
   "id": "9726f4e98904",
   "title": "Mercato: Sage veut retourner à Lens, Digard ne viendra pas",
-  "player": "Yannick Cahuzac",
+  "player": null,
   "title_ko": "이적 시장: 사주가 랑스로 복귀를 원하고, 디가르는 오지 않을 것",
   "league": "LIGUE1",
   "status": "rumor",
@@ -3031,7 +2914,7 @@
  {
   "id": "5b8ccf07a38f",
   "title": "Mercato: pourquoi Crystal Palace voit d'un bon œil un potentiel retour de Pierre Sage à Lens",
-  "player": "Pierre Sage",
+  "player": null,
   "title_ko": "Mercato: pourquoi Crystal Palace voit d 'un bon œil un potentiel retour de Pierre Sage à Lens",
   "league": "EPL",
   "status": "rumor",
@@ -3148,7 +3031,7 @@
  {
   "id": "a1992a214cb8",
   "title": "Füllkrug erklärt Kontakt mit Klopp: \"War ein guter Move\"",
-  "player": "Niclas Füllkrug",
+  "player": null,
   "title_ko": "Füllkrug erklärt Kontakt MIT Klopp: \"War ein guter Move\"",
   "league": "BUND",
   "status": "rumor",
@@ -3265,7 +3148,7 @@
  {
   "id": "c83f4b30da23",
   "title": "Mercato: Manchester United devra lâcher un petit pactole s'il veut débaucher Pochettino",
-  "player": "Michael Carrick",
+  "player": null,
   "title_ko": "메르카토: 맨체스터 유나이티드 devra lâcher un petit pactole s 'il veut débaucher Pochettino",
   "league": "EPL",
   "status": "rumor",
@@ -3330,7 +3213,7 @@
  {
   "id": "a5528d085efd",
   "title": "Mercato: rescapé de l'incendie de Crans-Montana, Tahirys Dos Santos lance sa carrière en Ligue 3",
-  "player": "Tahirys Dos Santos",
+  "player": null,
   "title_ko": "Mercato: rescapé de l 'incendie de Crans-Montana, Tahirys Dos Santos lance sa carrière en Ligue 3",
   "league": "LIGUE1",
   "status": "rumor",
@@ -3395,7 +3278,7 @@
  {
   "id": "34cd7c364a6b",
   "title": "DIRECT. Mercato: Pierre Sage vers la sortie, déjà un grand favori pour le remplacer",
-  "player": "Pierre Sage",
+  "player": null,
   "title_ko": "직접. 메르카토: Pierre Sage vers la sortie, déjà un grand favori pour le remplacer",
   "league": "LIGUE1",
   "status": "rumor",
@@ -3551,7 +3434,7 @@
  {
   "id": "a5ea75d7b8b0",
   "title": "Früherer Chatzialexiou-Wechsel nach Frankfurt naht",
-  "player": "Früherer Chatzialexiou-Wechsel",
+  "player": null,
   "title_ko": "Früherer Chatzialexiou-Wechsel nach 프랑크푸르트 나트",
   "league": "BUND",
   "status": "rumor",
@@ -3601,19 +3484,6 @@
   "published": "2026-11-06T21:25:26+00:00"
  },
  {
-  "id": "371747ae9b1d",
-  "title": "LIVE! Dresden vor Befreiungsschlag - Cottbus wechselt erstmals",
-  "player": "Zum Auftakt",
-  "title_ko": null,
-  "league": "BUND",
-  "status": "rumor",
-  "lv": 3,
-  "src": "kicker Fussball (DE)",
-  "url": "https://www.kicker.de/live-dresden-vor-befreiungsschlag-cottbus-wechselt-erstmals-1268399/artikel#omrss",
-  "fee": null,
-  "published": "2026-11-06T18:20:01+00:00"
- },
- {
   "id": "2286fa8d3b55",
   "title": "Wolves hoping to move top of Championship at Wrexham LIVE!",
   "player": null,
@@ -3627,22 +3497,9 @@
   "published": "2026-11-06T16:06:00+00:00"
  },
  {
-  "id": "597d3875aa3b",
-  "title": "LIVE! Kinsombi ersetzt Cigerci - Vier Wechsel bei Dresden",
-  "player": "Vier Wechsel",
-  "title_ko": "라이브! Kinsombi ersetzt Cigerci - Vier Wechsel bei Dresden",
-  "league": "BUND",
-  "status": "rumor",
-  "lv": 3,
-  "src": "kicker Fussball (DE)",
-  "url": "https://www.kicker.de/live-kinsombi-ersetzt-cigerci-vier-wechsel-bei-dresden-1268399/artikel#omrss",
-  "fee": null,
-  "published": "2026-11-06T16:00:00+00:00"
- },
- {
   "id": "4ea20a3120b3",
   "title": "Affaire Mbappé: un premier signe de réchauffement entre le Real Madrid et la Chine après la polémique du \"dictateur\"",
-  "player": "Affaire Mbappé",
+  "player": null,
   "title_ko": null,
   "league": "LALIGA",
   "status": "rumor",
@@ -3772,7 +3629,7 @@
  {
   "id": "9d9fa92bcba7",
   "title": "Mort de Jesus de Miguel: \"un signe d'humanité, le syndicat des joueurs espagnols appelle au report de tous les matchs ce week-end",
-  "player": "Mort de Jesus",
+  "player": null,
   "title_ko": "Mort de Jesus de Miguel: \"un signe d 'humanité, le syndicat des joueurs espagnols appelle au report de tous les matchs ce 주말",
   "league": "LIGUE1",
   "status": "rumor",
@@ -3915,7 +3772,7 @@
  {
   "id": "0208d8eab0c2",
   "title": "Mercato: \"Ce serait un rêve immense\", le gros appel du pied d'Ibrahim Maza au PSG",
-  "player": "Ibrahim Maza",
+  "player": null,
   "title_ko": "Mercato: \"Ce serait un rêve immense\", le gros appel du pied d 'Ibrahim Maza au PSG",
   "league": "LIGUE1",
   "status": "rumor",
@@ -3954,7 +3811,7 @@
  {
   "id": "96e67c93b179",
   "title": "Maza spricht über PSG - Toptalent Gabriel vor Wechsel zu Real",
-  "player": "Toptalent Gabriel",
+  "player": null,
   "title_ko": null,
   "league": "LIGUE1",
   "status": "rumor",
@@ -3980,7 +3837,7 @@
  {
   "id": "afcb97f51ce0",
   "title": "Mercato: l'OL annonce le départ de Paulo Fonseca pour le Sporting CP",
-  "player": "Paulo Fonseca",
+  "player": null,
   "title_ko": "Mercato: l 'ol annonce le départ de Paulo Fonseca pour le Sporting CP",
   "league": "LIGUE1",
   "status": "rumor",
@@ -3993,7 +3850,7 @@
  {
   "id": "f342fd096df5",
   "title": "DIRECT. Mercato: l'OL officialise le départ de Paulo Fonseca",
-  "player": "Paulo Fonseca",
+  "player": null,
   "title_ko": "직접. 메르카토: l 'ol officialise le départ de Paulo Fonseca",
   "league": "LIGUE1",
   "status": "official",
@@ -4084,7 +3941,7 @@
  {
   "id": "acf26fb1c6df",
   "title": "4 buts en moins de 17 minutes: le PSG signe à Villarreal le meilleur début de match de l'histoire de la Ligue des champions",
-  "player": "Les Parisiens",
+  "player": null,
   "title_ko": "4 buts en moins de 17 minutes: le PSG signe à Villarreal le meilleur début de match de l 'histoire de la Ligue des champions",
   "league": "LALIGA",
   "status": "rumor",
@@ -4162,7 +4019,7 @@
  {
   "id": "3f330a6041d3",
   "title": "Kane schwärmt: \"Wechsel zu Bayern hat mein Leben verändert\"",
-  "player": "Harry Kane",
+  "player": null,
   "title_ko": null,
   "league": "BUND",
   "status": "rumor",
@@ -4290,19 +4147,6 @@
   "published": "2026-11-01T18:30:00+00:00"
  },
  {
-  "id": "f1b1aaaee5ae",
-  "title": "LIVE! Keine Wechsel zur Pause: Beendet Arsenal seine Anfield-Negativserie?",
-  "player": "Keine Wechsel",
-  "title_ko": "라이브! Keine Wechsel zur 일시 중지: Beendet Arsenal seine Anfield-Negativserie?",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 3,
-  "src": "kicker Fussball (DE)",
-  "url": "https://www.kicker.de/liverpool-gegen-arsenal-2026-premier-league-5213356/spielbericht#omrss",
-  "fee": null,
-  "published": "2026-11-01T17:41:07+00:00"
- },
- {
   "id": "271757877210",
   "title": "Jamie Carragher fumes over VAR as Liverpool penalty agreement reached - 'Do your job!'",
   "player": "Jamie Carragher",
@@ -4316,22 +4160,9 @@
   "published": "2026-11-01T17:38:46+00:00"
  },
  {
-  "id": "cbde7c79fe56",
-  "title": "LIVE! Keine Wechsel zur Pause: Was geht noch für den FC?",
-  "player": "Keine Wechsel",
-  "title_ko": null,
-  "league": "BUND",
-  "status": "rumor",
-  "lv": 3,
-  "src": "kicker Bundesliga (DE)",
-  "url": "https://www.kicker.de/live-keine-wechsel-zur-pause-was-geht-noch-fuer-den-fc-1266561/artikel#omrss",
-  "fee": null,
-  "published": "2026-11-01T13:39:56+00:00"
- },
- {
   "id": "83d2ead4f5cd",
   "title": "Chatzialexiou erklärt Wechsel: \"Die Legende wird auch ohne mich leben\"",
-  "player": "Die Legende",
+  "player": null,
   "title_ko": null,
   "league": "BUND",
   "status": "rumor",
