@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-히위고 HWG — RSS 수집기 v4 (선수명 자동 추출 추가)
+히위고 HWG — RSS 수집기 v4.6 (경기 중계·회고 기사 필터, 비영어 선수태그 생략)
 v3 추가사항:
  1. 소스 확장: 6개 → 13개 (독일·프랑스·이탈리아·스페인 현지 매체 + 영어권 루머 전문지)
  2. 다국어 이적 키워드 (Wechsel/transfert/colpo/fichaje 등)
@@ -66,7 +66,8 @@ TRANSFER_RE = re.compile(
     r"\b(transfers?|signs?|signing|signed|deal|deals|loan|loans|bid|bids|fee|fees|"
     r"medical|joins?|joined|move|moves|swap|agreement|agreed|contract|unveils?|"
     r"release clause|here we go|done deal|targets?|"
-    r"wechsel|wechselt|verpflichtet|transfergerücht|ablöse|leihe|"      # 독일어
+    r"wechselt (?:zu|nach|ablösefrei|in die|für)|wechsel (?:zu|nach|perfekt|fix|ist fix)|"  # 독일어 (경기 중 '교체' 제외)
+    r"winterwechsel|sommerwechsel|verpflichtet|verpflichtung|transfergerücht|ablöse|leihe|"
     r"transfert|signe|prêt|recrue|mercato|"                             # 프랑스어
     r"acquisto|cessione|trattativa|colpo|"                              # 이탈리아어
     r"fichajes?|ficha|traspaso|cesión|acuerdo)\b",                     # 스페인어
@@ -100,6 +101,26 @@ OPINION_RE = re.compile(
 STRONG_RE = re.compile(
     r"\b(complete[sd]? (?:a |his |shock |surprise )?(?:move|transfer|switch|signing)|signs? for|joins|"
     r"here we go|official|seals|medical|bid for|done deal)\b", re.I)
+
+# 4) 경기 라이브 중계·결과, 과거 일화·회고, 중계권·스폰서 (이적 진행 소식이 아님)
+MATCH_LIVE_RE = re.compile(
+    r"^live!|liveticker|live-ticker|halbzeit|anpfiff|abpfiff|startelf|aufstellung|elfmeter|"
+    r"\b\d{1,2}:\d{1,2}\b|match report|half-time|full-time|player ratings|line-?ups?\b", re.I)
+RETRO_RE = re.compile(
+    r"\b(anekdote|anecdote|erinnert|erinnerung|rückblick|throwback|on this day|years ago|"
+    r"vor \d+ jahren|interview|podcast|tv-?deal|tv-?rechte|broadcast(?:ing)? (?:deal|rights)|"
+    r"sponsor\w*|naming rights)\b", re.I)
+
+def is_noise(title: str) -> bool:
+    """이적 진행 소식이 아닌 기사 판정 (수집·재정리 공통)"""
+    return bool(NON_TRANSFER_RE.search(title) or ANALYSIS_RE.search(title) or is_opinion(title)
+                or MATCH_LIVE_RE.search(title) or RETRO_RE.search(title))
+
+# 비영어 매체는 명사도 대문자로 시작해 선수명 오추출이 잦음 → 선수 태그 생략
+NON_EN_TAGS = ("(DE)", "(FR)", "(ES)", "(IT)")
+
+def is_english_src(src_name: str) -> bool:
+    return not any(tag in (src_name or "") for tag in NON_EN_TAGS)
 
 def is_opinion(title: str) -> bool:
     return bool(OPINION_RE.search(title)) and not STRONG_RE.search(title)
@@ -293,7 +314,7 @@ def entry_to_item(entry, feed_cfg):
     if not feed_cfg.get("skip_filter") and not TRANSFER_RE.search(title):
         return None
     # 이적 무관 주제(지분·감독·부상 등)와 분석 칼럼은 제외
-    if NON_TRANSFER_RE.search(title) or ANALYSIS_RE.search(title) or is_opinion(title):
+    if is_noise(title):
         return None
     league = classify_league(title) or feed_cfg.get("league_hint")
     if league is None:
@@ -321,7 +342,7 @@ def entry_to_item(entry, feed_cfg):
     return {
         "id": hashlib.md5(link.encode()).hexdigest()[:12],
         "title": title,
-        "player": extract_player(title, summary),
+        "player": extract_player(title, summary) if is_english_src(feed_cfg["name"]) else None,
         "title_ko": None,  # 신규 판정 후에만 번역 (호출 최소화)
         "league": league,
         "status": status,
