@@ -1,5 +1,31 @@
 [
  {
+  "id": "f4932a00d34b",
+  "title": "'What a goal!' - Cherki scores stunner to move Man City out of sight",
+  "player": "Rayan Cherki",
+  "title_ko": "'멋진 골!' - 셰르키, 놀라운 골로 맨시티를 따돌리다",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "Sky Sports Football",
+  "url": "https://www.skysports.com/watch/video/13624230/rayan-cherki-scores-stunner-to-move-man-city-out-of-sight",
+  "fee": null,
+  "published": "2026-12-15T21:17:00+00:00"
+ },
+ {
+  "id": "a009c8e6d326",
+  "title": "Chelsea latest: Blues unlikely to sign midfielder in January",
+  "player": null,
+  "title_ko": "첼시 최신 소식: 1월에 미드필더를 영입할 가능성은 낮음",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "Sky Sports Football",
+  "url": "https://www.skysports.com/football/live-blog/12040/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+  "fee": null,
+  "published": "2026-12-15T21:00:00+00:00"
+ },
+ {
   "id": "eca49ff981d2",
   "title": "Ekitiké’s Liverpool return delayed as Iraola rules out January stopgap signing",
   "player": "Van Dijk",
