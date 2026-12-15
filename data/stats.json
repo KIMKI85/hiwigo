@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T14:30:04.386460+00:00",
+ "updated": "2026-12-15T14:09:39.749692+00:00",
  "competitions": {
   "EPL": {
    "name": "프리미어리그",
@@ -61,6 +61,17 @@
     },
     {
      "pos": 6,
+     "team": "Hull City",
+     "crest": "https://crests.football-data.org/322.png",
+     "played": 15,
+     "won": 6,
+     "draw": 6,
+     "lost": 3,
+     "gd": 7,
+     "pts": 24
+    },
+    {
+     "pos": 7,
      "team": "Leeds United",
      "crest": "https://crests.football-data.org/341.png",
      "played": 15,
@@ -71,7 +82,7 @@
      "pts": 24
     },
     {
-     "pos": 7,
+     "pos": 8,
      "team": "Chelsea",
      "crest": "https://crests.football-data.org/61.png",
      "played": 15,
@@ -82,7 +93,7 @@
      "pts": 23
     },
     {
-     "pos": 8,
+     "pos": 9,
      "team": "Aston Villa",
      "crest": "https://crests.football-data.org/58.png",
      "played": 15,
@@ -93,7 +104,7 @@
      "pts": 22
     },
     {
-     "pos": 9,
+     "pos": 10,
      "team": "Newcastle",
      "crest": "https://crests.football-data.org/67.png",
      "played": 15,
@@ -104,7 +115,7 @@
      "pts": 22
     },
     {
-     "pos": 10,
+     "pos": 11,
      "team": "Bournemouth",
      "crest": "https://crests.football-data.org/bournemouth.png",
      "played": 15,
@@ -115,25 +126,14 @@
      "pts": 22
     },
     {
-     "pos": 11,
-     "team": "Hull City",
-     "crest": "https://crests.football-data.org/322.png",
-     "played": 14,
-     "won": 5,
-     "draw": 6,
-     "lost": 3,
-     "gd": 5,
-     "pts": 21
-    },
-    {
      "pos": 12,
      "team": "Tottenham",
      "crest": "https://crests.football-data.org/73.png",
-     "played": 14,
+     "played": 15,
      "won": 5,
      "draw": 5,
-     "lost": 4,
-     "gd": 3,
+     "lost": 5,
+     "gd": 1,
      "pts": 20
     },
     {
@@ -227,6 +227,13 @@
    ],
    "results": [
     {
+     "date": "2026-12-14",
+     "home": "Hull City",
+     "away": "Tottenham",
+     "hs": 2,
+     "as": 0
+    },
+    {
      "date": "2026-12-13",
      "home": "Crystal Palace",
      "away": "Man United",
@@ -274,13 +281,6 @@
      "away": "Brentford",
      "hs": 0,
      "as": 2
-    },
-    {
-     "date": "2026-12-12",
-     "home": "Liverpool",
-     "away": "Leeds United",
-     "hs": 0,
-     "as": 0
     }
    ],
    "scorers": [
@@ -315,6 +315,12 @@
      "assists": 2
     },
     {
+     "name": "Oliver McBurnie",
+     "team": "Hull City",
+     "goals": 7,
+     "assists": 3
+    },
+    {
      "name": "Marcus Tavernier",
      "team": "Bournemouth",
      "goals": 6,
@@ -337,12 +343,6 @@
      "team": "Aston Villa",
      "goals": 6,
      "assists": 0
-    },
-    {
-     "name": "Evanilson",
-     "team": "Bournemouth",
-     "goals": 6,
-     "assists": 5
     }
    ]
   },
@@ -483,6 +483,17 @@
     },
     {
      "pos": 13,
+     "team": "Espanyol",
+     "crest": "https://crests.football-data.org/80.png",
+     "played": 16,
+     "won": 4,
+     "draw": 6,
+     "lost": 6,
+     "gd": 0,
+     "pts": 18
+    },
+    {
+     "pos": 14,
      "team": "Rayo Vallecano",
      "crest": "https://crests.football-data.org/87.png",
      "played": 16,
@@ -491,17 +502,6 @@
      "lost": 8,
      "gd": -12,
      "pts": 18
-    },
-    {
-     "pos": 14,
-     "team": "Espanyol",
-     "crest": "https://crests.football-data.org/80.png",
-     "played": 15,
-     "won": 4,
-     "draw": 5,
-     "lost": 6,
-     "gd": 0,
-     "pts": 17
     },
     {
      "pos": 15,
@@ -518,12 +518,12 @@
      "pos": 16,
      "team": "Celta",
      "crest": "https://crests.football-data.org/558.png",
-     "played": 15,
+     "played": 16,
      "won": 2,
-     "draw": 7,
+     "draw": 8,
      "lost": 6,
      "gd": -5,
-     "pts": 13
+     "pts": 14
     },
     {
      "pos": 17,
@@ -669,7 +669,7 @@
      "name": "Roberto Fernández",
      "team": "Espanyol",
      "goals": 8,
-     "assists": 0
+     "assists": 1
     },
     {
      "name": "Alejandro Grimaldo",
@@ -764,11 +764,11 @@
      "pos": 7,
      "team": "Juventus",
      "crest": "https://crests.football-data.org/109.png",
-     "played": 14,
+     "played": 15,
      "won": 7,
      "draw": 3,
-     "lost": 4,
-     "gd": 8,
+     "lost": 5,
+     "gd": 7,
      "pts": 24
     },
     {
@@ -784,6 +784,17 @@
     },
     {
      "pos": 9,
+     "team": "Atalanta",
+     "crest": "https://crests.football-data.org/102.png",
+     "played": 15,
+     "won": 6,
+     "draw": 4,
+     "lost": 5,
+     "gd": 1,
+     "pts": 22
+    },
+    {
+     "pos": 10,
      "team": "Napoli",
      "crest": "https://crests.football-data.org/113.png",
      "played": 15,
@@ -794,25 +805,14 @@
      "pts": 20
     },
     {
-     "pos": 10,
-     "team": "Atalanta",
-     "crest": "https://crests.football-data.org/102.png",
-     "played": 14,
-     "won": 5,
-     "draw": 4,
-     "lost": 5,
-     "gd": -2,
-     "pts": 19
-    },
-    {
      "pos": 11,
      "team": "Genoa",
      "crest": "https://crests.football-data.org/107.png",
-     "played": 14,
+     "played": 15,
      "won": 5,
      "draw": 2,
-     "lost": 7,
-     "gd": -7,
+     "lost": 8,
+     "gd": -10,
      "pts": 17
     },
     {
@@ -841,12 +841,12 @@
      "pos": 14,
      "team": "Monza",
      "crest": "https://crests.football-data.org/5911.png",
-     "played": 14,
-     "won": 4,
+     "played": 15,
+     "won": 5,
      "draw": 1,
      "lost": 9,
-     "gd": -7,
-     "pts": 13
+     "gd": -6,
+     "pts": 16
     },
     {
      "pos": 15,
@@ -989,7 +989,7 @@
     {
      "name": "Nikola Krstović",
      "team": "Atalanta",
-     "goals": 9,
+     "goals": 10,
      "assists": 2
     },
     {
