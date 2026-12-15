@@ -16,13 +16,14 @@ TIERS = {f["name"]: f["tier"] for f in fr.FEEDS}
 
 
 def keep(it):
-    t = it.get("title", "")
-    return not (fr.NON_TRANSFER_RE.search(t) or fr.ANALYSIS_RE.search(t) or fr.is_opinion(t))
+    return not fr.is_noise(it.get("title", ""))
 
 
 def fix(it):
     p = it.get("player") or ""
-    if not p or p.endswith("-"):
+    if not fr.is_english_src(it.get("src")):
+        it["player"] = None                      # 비영어 매체: 선수 태그 생략
+    elif not p or p.endswith("-"):
         it["player"] = fr.extract_player(it.get("title", ""), "")
     it["status"] = fr.classify_status(it.get("title", ""))
     it["lv"] = fr.reliability(TIERS.get(it.get("src"), 2), it["status"])
