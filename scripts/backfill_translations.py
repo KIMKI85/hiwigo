@@ -38,7 +38,7 @@ def process(path: Path):
     for it in items:
         if not needs_translation(it):
             continue
-        ko = translate_ko(it.get("title", ""))
+        ko = translate_ko(it.get("title", ""), it.get("src"))
         it["title_ko"] = ko  # 성공하면 한글, 실패하면 None(원문 표시)
         if ko:
             done += 1
