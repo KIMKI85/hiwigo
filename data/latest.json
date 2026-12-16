@@ -1,5 +1,18 @@
 [
  {
+  "id": "57c2f9548429",
+  "title": "Il y est presque: Cristiano Ronaldo signe un doublé et se rapproche encore des 1.000 buts",
+  "player": null,
+  "title_ko": null,
+  "league": "LIGUE1",
+  "status": "rumor",
+  "lv": 3,
+  "src": "RMC Sport (FR)",
+  "url": "https://rmcsport.bfmtv.com/football/saudi-pro-league/il-y-est-presque-cristiano-ronaldo-signe-un-double-et-se-rapproche-encore-des-1-000-buts_AV-202612160779.html",
+  "fee": null,
+  "published": "2026-12-16T19:07:14+00:00"
+ },
+ {
   "id": "08ce4dd2c83e",
   "title": "Mercato: Cristiano Junior va passer pro à Al Nassr, bientôt un duo avec Cristiano Ronaldo et son fils?",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://football-italia.net/bologna-interested-in-january-deal-stankovic/",
   "fee": null,
   "published": "2026-12-03T13:17:20+00:00"
- },
- {
-  "id": "d8a085ca7ccc",
-  "title": "Journalist drops Sergio Ramos transfer hint amid Atalanta speculation",
-  "player": "Sergio Ramos",
-  "title_ko": "기자가 아탈란타 이적설 속에서 세르히오 라모스 이적 힌트를 흘림",
-  "league": "SERIEA",
-  "status": "rumor",
-  "lv": 2,
-  "src": "Football Italia",
-  "url": "https://football-italia.net/journalist-sergio-ramos-transfer-atalanta-hint/",
-  "fee": null,
-  "published": "2026-12-03T12:07:37+00:00"
  }
 ]
