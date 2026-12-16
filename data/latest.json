@@ -1,5 +1,31 @@
 [
  {
+  "id": "08ce4dd2c83e",
+  "title": "Mercato: Cristiano Junior va passer pro à Al Nassr, bientôt un duo avec Cristiano Ronaldo et son fils?",
+  "player": null,
+  "title_ko": "이적 시장: 크리스티아누 주니어가 알 나스르에서 프로로 데뷔합니다. 곧 크리스티아누 호날두와 그의 아들이 한 팀에서 뛰게 될까요?",
+  "league": "LIGUE1",
+  "status": "rumor",
+  "lv": 3,
+  "src": "RMC Sport (FR)",
+  "url": "https://rmcsport.bfmtv.com/football/saudi-pro-league/mercato-cristiano-junior-va-passer-pro-a-al-nassr-bientot-un-duo-avec-cristiano-ronaldo-et-son-fils_AV-202612160684.html",
+  "fee": null,
+  "published": "2026-12-16T17:24:33+00:00"
+ },
+ {
+  "id": "f0b0a8cde390",
+  "title": "Arsenal agree deal to appoint Cushing as manager",
+  "player": "Denver Summit",
+  "title_ko": "아스널, 쿠싱 감독 선임에 합의",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "BBC Sport Football",
+  "url": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss",
+  "fee": null,
+  "published": "2026-12-16T17:22:44+00:00"
+ },
+ {
   "id": "bbab4d4eb809",
   "title": "Arsenal Women agree deal to appoint Cushing",
   "player": "Denver Summit",
@@ -1272,31 +1298,5 @@
   "url": "https://football-italia.net/todays-papers-endrick-milan-kolo-muani-spalle/",
   "fee": null,
   "published": "2026-12-03T08:27:09+00:00"
- },
- {
-  "id": "0dd64018abc1",
-  "title": "Mercato: pourquoi le Barça est le \"club idéal\" pour Kroupi selon Acherchour",
-  "player": null,
-  "title_ko": "이적 시장: 아셰르슈르에 따르면, 바르셀로나가 크루피에게 '이상적인 클럽'인 이유는 무엇인가?",
-  "league": "LALIGA",
-  "status": "rumor",
-  "lv": 3,
-  "src": "RMC Sport (FR)",
-  "url": "https://rmcsport.bfmtv.com/football/transferts/mercato-pourquoi-le-barca-est-le-club-ideal-pour-kroupi-selon-acherchour_AV-202612030233.html",
-  "fee": null,
-  "published": "2026-12-03T07:14:46+00:00"
- },
- {
-  "id": "0e0d9080d093",
-  "title": "DIRECT. Mercato: \"Aucune chance\", le père de Neymar annonce la décision pour l'avenir de son fils",
-  "player": null,
-  "title_ko": "직접 보도. 이적 시장: \"전혀 가능성 없음\", 네이마르의 아버지가 아들의 미래에 대한 결정을 발표하다",
-  "league": "LIGUE1",
-  "status": "rumor",
-  "lv": 3,
-  "src": "RMC Sport (FR)",
-  "url": "https://rmcsport.bfmtv.com/football/transferts/direct-mercato-suivez-en-live-les-infos-et-rumeurs-du-3-decembre-2026_LN-202612030190.html",
-  "fee": null,
-  "published": "2026-12-03T06:34:13+00:00"
  }
 ]
