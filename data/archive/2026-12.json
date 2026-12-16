@@ -1,5 +1,31 @@
 [
  {
+  "id": "cd91042b90f8",
+  "title": "Mercato: \"Luis Enrique l'adore\", pour Rothen, le PSG doit foncer sur Vinicius cet hiver",
+  "player": null,
+  "title_ko": null,
+  "league": "LIGUE1",
+  "status": "rumor",
+  "lv": 3,
+  "src": "RMC Sport (FR)",
+  "url": "https://rmcsport.bfmtv.com/football/transferts/mercato-luis-enrique-l-adore-pour-rothen-le-psg-doit-foncer-sur-vinicius-cet-hiver_AV-202612160850.html",
+  "fee": null,
+  "published": "2026-12-16T20:55:52+00:00"
+ },
+ {
+  "id": "f1468661c875",
+  "title": "Man Utd target Schlotterbeck move - Thursday's gossip",
+  "player": "Nico Schlotterbeck",
+  "title_ko": null,
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "BBC Sport Football",
+  "url": "https://www.bbc.co.uk/sport/football/articles/cx62pyme4d35o?at_medium=RSS&at_campaign=rss",
+  "fee": null,
+  "published": "2026-12-16T20:49:20+00:00"
+ },
+ {
   "id": "57c2f9548429",
   "title": "Il y est presque: Cristiano Ronaldo signe un doublé et se rapproche encore des 1.000 buts",
   "player": null,
