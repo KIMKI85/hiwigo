@@ -1,5 +1,18 @@
 [
  {
+  "id": "39a2d95ebe23",
+  "title": "Großes Leistungsgefälle in der Eintracht-Abwehr: Winter-Transfers als Chance und Verpflichtung",
+  "player": null,
+  "title_ko": null,
+  "league": "SERIEA",
+  "status": "rumor",
+  "lv": 3,
+  "src": "kicker Bundesliga (DE)",
+  "url": "https://www.kicker.de/grosses-leistungsgefaelle-in-der-eintracht-abwehr-winter-transfers-als-chance-und-verpflichtung-1281587/artikel#omrss",
+  "fee": null,
+  "published": "2026-12-16T15:02:46+00:00"
+ },
+ {
   "id": "484bb3a3cdca",
   "title": "Report: Napoli secure Thorstvedt but could bring transfer forward to January",
   "player": "Kristian Thorstvedt",
@@ -1285,18 +1298,5 @@
   "url": "https://football-italia.net/report-dodo-talks-atletico-madrid-fiorentina/",
   "fee": null,
   "published": "2026-12-02T17:37:13+00:00"
- },
- {
-  "id": "4cf203461a8e",
-  "title": "Official: Lazio extend director of sport Fabiani contract to 2032",
-  "player": "Angelo Mariano Fabiani",
-  "title_ko": "공식 발표: 라치오, 스포츠 디렉터 파비아니의 계약을 2032년까지 연장",
-  "league": "SERIEA",
-  "status": "official",
-  "lv": 4,
-  "src": "Football Italia",
-  "url": "https://football-italia.net/official-lazio-extend-director-sport-fabiani/",
-  "fee": null,
-  "published": "2026-12-02T16:31:47+00:00"
  }
 ]
