@@ -1,5 +1,18 @@
 [
  {
+  "id": "7b7bfca4ec41",
+  "title": "Papers: Man Utd make Dortmund defender prime January target",
+  "player": null,
+  "title_ko": null,
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "Sky Sports Football",
+  "url": "https://www.skysports.com/football/news/12040/13624651/xxxx-paper-talk",
+  "fee": null,
+  "published": "2026-12-16T23:00:00+00:00"
+ },
+ {
   "id": "a9d0bacc5d33",
   "title": "Mercato: \"Nous n'avons pas besoin de lui mais il s'intégrerait parfaitement\", Cubarsi ouvre la porte à un transfert de Haaland au Barça",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://rmcsport.bfmtv.com/football/video-mercato-om-je-ne-suis-au-courant-de-rien-du-tout-repond-gouri-sur-la-rumeur-bayern_VN-202612040375.html",
   "fee": null,
   "published": "2026-12-04T09:31:13+00:00"
- },
- {
-  "id": "7b3c9e7db12f",
-  "title": "The big transfer dilemmas facing 'desperate' Man Utd in January window",
-  "player": null,
-  "title_ko": "1월 이적 시장에서 '절박한' 맨유가 직면한 큰 이적 딜레마",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 3,
-  "src": "Sky Sports Football",
-  "url": "https://www.skysports.com/football/news/12040/13619591/man-utd-transfer-dilemmas-ahead-of-january-window-that-could-be-decisive-in-premier-league-relegation-battle",
-  "fee": null,
-  "published": "2026-12-04T08:00:00+00:00"
  }
 ]
