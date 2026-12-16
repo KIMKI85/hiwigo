@@ -1,5 +1,18 @@
 [
  {
+  "id": "d9236dc1c370",
+  "title": "Como interested in January loan for Chelsea striker Emegha",
+  "player": "Moise Kean",
+  "title_ko": "코모, 첼시 스트라이커 에메가 1월 임대 영입에 관심",
+  "league": "SERIEA",
+  "status": "rumor",
+  "lv": 2,
+  "src": "Football Italia",
+  "url": "https://football-italia.net/como-interested-in-january-loan-for-emegha/",
+  "fee": null,
+  "published": "2026-12-16T12:32:10+00:00"
+ },
+ {
   "id": "dffe54ea92dc",
   "title": "Report: Milan lining up €10m Nagida bid and have two Premier League alternatives",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://www.mirror.co.uk/sport/football/transfer-news/arsenal-antonio-nusa-rb-leipzig-37937845",
   "fee": null,
   "published": "2026-12-02T14:16:39+00:00"
- },
- {
-  "id": "65628b87893e",
-  "title": "\"La priorité sera le terrain\": à 14 ans, la (très) jeune pépite Thyméo Hanyurwimana Ferreira Cruz signe pro à Rennes",
-  "player": null,
-  "title_ko": "\"우선순위는 경기장입니다.\" 14세의 (아주) 어린 유망주 티메오 아뉴르위마나 페레이라 크루즈가 렌과 프로 계약을 체결했습니다.",
-  "league": "LIGUE1",
-  "status": "rumor",
-  "lv": 3,
-  "src": "RMC Sport (FR)",
-  "url": "https://rmcsport.bfmtv.com/football/transferts/la-priorite-sera-le-terrain-a-14-ans-la-tres-jeune-pepite-thymeo-hanyurwimana-ferreira-cruz-signe-pro-a-rennes_AP-202612020441.html",
-  "fee": null,
-  "published": "2026-12-02T11:02:20+00:00"
  }
 ]
