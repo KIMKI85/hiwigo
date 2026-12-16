@@ -1,5 +1,18 @@
 [
  {
+  "id": "a9d0bacc5d33",
+  "title": "Mercato: \"Nous n'avons pas besoin de lui mais il s'intégrerait parfaitement\", Cubarsi ouvre la porte à un transfert de Haaland au Barça",
+  "player": null,
+  "title_ko": null,
+  "league": "LALIGA",
+  "status": "rumor",
+  "lv": 3,
+  "src": "RMC Sport (FR)",
+  "url": "https://rmcsport.bfmtv.com/football/transferts/mercato-nous-n-avons-pas-besoin-de-lui-mais-il-s-integrerait-parfaitement-cubarsi-ouvre-la-porte-a-un-transfert-de-haaland-au-barca_AV-202612160893.html",
+  "fee": null,
+  "published": "2026-12-16T22:08:09+00:00"
+ },
+ {
   "id": "cd91042b90f8",
   "title": "Mercato: \"Luis Enrique l'adore\", pour Rothen, le PSG doit foncer sur Vinicius cet hiver",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://www.skysports.com/football/news/12040/13619591/man-utd-transfer-dilemmas-ahead-of-january-window-that-could-be-decisive-in-premier-league-relegation-battle",
   "fee": null,
   "published": "2026-12-04T08:00:00+00:00"
- },
- {
-  "id": "b29af8aab661",
-  "title": "Mercato: un ex-coach de l’OM pour les Fennecs? Sampaoli aurait reçu une offre de l’Algérie",
-  "player": null,
-  "title_ko": "이적 시장: 알제리 축구 대표팀에 마르세유의 전 감독이? 삼파올리 감독, 알제리 대표팀으로부터 제안을 받았다고 전해짐",
-  "league": "LIGUE1",
-  "status": "rumor",
-  "lv": 3,
-  "src": "RMC Sport (FR)",
-  "url": "https://rmcsport.bfmtv.com/football/equipe-algerie/mercato-un-ex-coach-de-l-om-pour-les-fennecs-sampaoli-aurait-recu-une-offre-de-l-algerie_AV-202612030951.html",
-  "fee": null,
-  "published": "2026-12-03T22:57:34+00:00"
  }
 ]
