@@ -1,5 +1,18 @@
 [
  {
+  "id": "54100bb58431",
+  "title": "Man Utd target defender Simakan - Friday's gossip",
+  "player": "Mohamed Simakan",
+  "title_ko": null,
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "BBC Sport Football",
+  "url": "https://www.bbc.co.uk/sport/football/articles/cm9d77xzz644o?at_medium=RSS&at_campaign=rss",
+  "fee": null,
+  "published": "2026-12-17T21:24:52+00:00"
+ },
+ {
   "id": "a842cb47834f",
   "title": "RB Leipzig ready to block January move by Arsenal for Antonio Nusa",
   "player": "Antonio Nusa",
@@ -1285,18 +1298,5 @@
   "url": "https://www.skysports.com/football/wolverhampton-wanderers-vs-southampton/live/560725",
   "fee": null,
   "published": "2026-12-05T12:00:00+00:00"
- },
- {
-  "id": "e0f92ee4f343",
-  "title": "Burn extends Newcastle deal until summer of 2028",
-  "player": "Dan Burn",
-  "title_ko": "번, 뉴캐슬과의 계약을 2028년 여름까지 연장",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 3,
-  "src": "BBC Sport Football",
-  "url": "https://www.bbc.co.uk/sport/football/articles/cwzr50y6yj8do?at_medium=RSS&at_campaign=rss",
-  "fee": null,
-  "published": "2026-12-05T11:41:23+00:00"
  }
 ]
