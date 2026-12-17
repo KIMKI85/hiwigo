@@ -1,5 +1,18 @@
 [
  {
+  "id": "442b0c163e4a",
+  "title": "Report: Manchester United express interest in €40m Provstgaard deal with Lazio",
+  "player": null,
+  "title_ko": "보도: 맨체스터 유나이티드, 라치오와의 4천만 유로 규모의 프로브스트가르드 영입에 관심을 표명",
+  "league": "SERIEA",
+  "status": "rumor",
+  "lv": 2,
+  "src": "Football Italia",
+  "url": "https://football-italia.net/report-man-united-express-interest-provstgaard/",
+  "fee": "€40M",
+  "published": "2026-12-17T12:12:58+00:00"
+ },
+ {
   "id": "861b26637046",
   "title": "Manchester United target Al-Nassr’s £45m centre-back Mohamed Simakan",
   "player": "Mohamed Simakan",
@@ -219,6 +232,19 @@
   "url": "https://www.bbc.co.uk/sport/football/articles/ck792pyq3z9po?at_medium=RSS&at_campaign=rss",
   "fee": null,
   "published": "2026-12-16T11:31:58+00:00"
+ },
+ {
+  "id": "824793f336aa",
+  "title": "Man Utd transfer Q&A: January ins, outs and Fernandes' future analysed",
+  "player": null,
+  "title_ko": "맨유 이적 Q&A: 1월 이적 시장의 영입 및 방출, 그리고 페르난데스의 미래 분석",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "Sky Sports Football",
+  "url": "https://www.skysports.com/football/news/12040/13624416/man-utd-transfer-news-january-window-plans-bruno-fernandes-future-and-potential-outgoings-analysed",
+  "fee": null,
+  "published": "2026-12-16T11:00:00+00:00"
  },
  {
   "id": "29853aa075fd",
