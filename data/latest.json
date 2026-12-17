@@ -1,5 +1,18 @@
 [
  {
+  "id": "8f25413417bf",
+  "title": "\"Pourquoi ne pas aider ?\": Lewandowski prêt pour un retour au Bayern",
+  "player": null,
+  "title_ko": null,
+  "league": "BUND",
+  "status": "rumor",
+  "lv": 3,
+  "src": "RMC Sport (FR)",
+  "url": "https://rmcsport.bfmtv.com/football/transferts/pourquoi-ne-pas-aider-lewandowski-pret-pour-un-retour-au-bayern_AV-202612170721.html",
+  "fee": null,
+  "published": "2026-12-17T17:12:54+00:00"
+ },
+ {
   "id": "b869f3ce559c",
   "title": "Report André will join Napoli from Corinthians for €10m plus bonus",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://football-italia.net/report-inter-unconvinced-stones-availability/",
   "fee": null,
   "published": "2026-12-04T18:24:22+00:00"
- },
- {
-  "id": "4e4fec1da5c1",
-  "title": "Mercato-OM : \"Sinon on est à la rue...\" Di Meco veut garder Gouiri et Paixao",
-  "player": null,
-  "title_ko": "이적 시장-OM: \"그렇지 않으면 우리는 길거리에 나앉게 됩니다...\" 디 메코, 구이리와 파이샹을 지키고 싶어 해",
-  "league": "LIGUE1",
-  "status": "rumor",
-  "lv": 3,
-  "src": "RMC Sport (FR)",
-  "url": "https://rmcsport.bfmtv.com/football/ligue-1/video-mercato-om-sinon-on-est-a-la-rue-di-meco-veut-garder-gouiri-et-paixao_VN-202612040679.html",
-  "fee": null,
-  "published": "2026-12-04T16:52:38+00:00"
  }
 ]
