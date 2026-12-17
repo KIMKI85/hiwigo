@@ -1,5 +1,18 @@
 [
  {
+  "id": "02af528e7ab3",
+  "title": "\"Pour moi, j’allais mourir\": l'incroyable destin d'un joueur de Milizac, prêt à défier le PSG un mois après avoir été opéré d'un cancer des testicules",
+  "player": null,
+  "title_ko": null,
+  "league": "LIGUE1",
+  "status": "rumor",
+  "lv": 3,
+  "src": "RMC Sport (FR)",
+  "url": "https://rmcsport.bfmtv.com/football/coupe-de-france/pour-moi-j-allais-mourir-l-incroyable-destin-d-un-joueur-de-milizac-pret-a-defier-le-psg-un-mois-apres-avoir-ete-opere-d-un-cancer-des-testicules_AV-202612170753.html",
+  "fee": null,
+  "published": "2026-12-17T17:40:08+00:00"
+ },
+ {
   "id": "8f25413417bf",
   "title": "\"Pourquoi ne pas aider ?\": Lewandowski prêt pour un retour au Bayern",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://football-italia.net/modric-plans-milan-farewell-as-contract/",
   "fee": null,
   "published": "2026-12-05T11:20:00+00:00"
- },
- {
-  "id": "3322889bdad4",
-  "title": "Report: Inter unconvinced by Stones and could dip into the January transfer market",
-  "player": "John Stones",
-  "title_ko": "보도: 스톤스에 확신을 갖지 못한 인터밀란, 1월 이적 시장에 뛰어들 가능성",
-  "league": "SERIEA",
-  "status": "rumor",
-  "lv": 2,
-  "src": "Football Italia",
-  "url": "https://football-italia.net/report-inter-unconvinced-stones-availability/",
-  "fee": null,
-  "published": "2026-12-04T18:24:22+00:00"
  }
 ]
