@@ -52,6 +52,19 @@
   "published": "2026-12-16T22:08:09+00:00"
  },
  {
+  "id": "f4a62e2706f6",
+  "title": "Palace latest: 'Mateta keen on Man Utd move' but Frank adamant he will stay",
+  "player": null,
+  "title_ko": "팰리스 최신 소식: '마테타, 맨유 이적에 관심'이지만 프랭크 감독은 그가 잔류할 것이라고 단언",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "Sky Sports Football",
+  "url": "https://www.skysports.com/football/live-blog/12040/13279298/crystal-palace-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+  "fee": null,
+  "published": "2026-12-16T21:40:00+00:00"
+ },
+ {
   "id": "cd91042b90f8",
   "title": "Mercato: \"Luis Enrique l'adore\", pour Rothen, le PSG doit foncer sur Vinicius cet hiver",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://rmcsport.bfmtv.com/football/premier-league/vers-une-grande-lessive-hivernale-maresca-s-attend-a-voir-des-joueurs-quitter-manchester-city-pendant-le-mercato-mais-n-a-pas-de-probleme-avec-cherki_AV-202612040579.html",
   "fee": null,
   "published": "2026-12-04T14:40:23+00:00"
- },
- {
-  "id": "108b6e2397c9",
-  "title": "Liverpool latest: Nyoni signs new long-term contract",
-  "player": null,
-  "title_ko": "리버풀 최신 소식: 니오니, 새로운 장기 계약 체결",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 3,
-  "src": "Sky Sports Football",
-  "url": "https://www.skysports.com/football/live-blog/12040/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-  "fee": null,
-  "published": "2026-12-04T14:05:00+00:00"
  }
 ]
