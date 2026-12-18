@@ -1,5 +1,18 @@
 [
  {
+  "id": "46e80b9cfd13",
+  "title": "Curtis' new Rangers deal 'means everything'",
+  "player": "Findlay Curtis",
+  "title_ko": "커티스의 새로운 레인저스 계약은 '모든 것을 의미합니다'",
+  "league": "LIGUE1",
+  "status": "rumor",
+  "lv": 3,
+  "src": "BBC Sport Football",
+  "url": "https://www.bbc.co.uk/sport/football/articles/cq3dgdvd9002o?at_medium=RSS&at_campaign=rss",
+  "fee": null,
+  "published": "2026-12-18T17:13:49+00:00"
+ },
+ {
   "id": "9772aa8db8f5",
   "title": "\"Ça ne va pas nous servir à grand-chose pour l'instant\": pourquoi Genesio ne se \"réjouit pas\" de l'autorisation de recruter pour l'OM durant le mercato hivernal",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://football-italia.net/mancini-manchester-city-problem-not-mine/",
   "fee": "£8M",
   "published": "2026-12-06T19:31:30+00:00"
- },
- {
-  "id": "96e6ff1b9b15",
-  "title": "Passage devant la DNCG, mercato et violences contre Sofia: ce qui s'est dit dans la réunion entre le président de l'OM et les supporters",
-  "player": null,
-  "title_ko": "DNCG(프랑스 프로축구 재정감독위원회) 심의, 이적 시장, 소피아에 대한 폭력 사태: OM 구단주와 서포터 간 회의에서 논의된 내용",
-  "league": "LIGUE1",
-  "status": "rumor",
-  "lv": 3,
-  "src": "RMC Sport (FR)",
-  "url": "https://rmcsport.bfmtv.com/football/clubs/olympique-marseille/passage-devant-la-dncg-mercato-et-violences-contre-sofia-ce-qui-s-est-dit-dans-la-reunion-entre-le-president-de-l-om-et-les-supporters_AV-202612060397.html",
-  "fee": null,
-  "published": "2026-12-06T19:19:33+00:00"
  }
 ]
