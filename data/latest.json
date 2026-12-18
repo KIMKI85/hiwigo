@@ -1,5 +1,18 @@
 [
  {
+  "id": "cfd11b22d2b9",
+  "title": "Papers: Man Utd expected to bank seven-figure transfer fee for JJ Gabriel",
+  "player": null,
+  "title_ko": null,
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "Sky Sports Football",
+  "url": "https://www.skysports.com/football/news/12040/13625513/man-utd-transfer-news-united-expected-to-bank-seven-figure-transfer-fee-for-jj-gabriel-from-real-madrid",
+  "fee": null,
+  "published": "2026-12-18T23:18:00+00:00"
+ },
+ {
   "id": "e4d1296c9d38",
   "title": "Leihe mit Luft nach oben: Alfa-Ruprecht klickt bei Hertha noch nicht",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://football-italia.net/serie-a-star-january-window-edge-milan-title/",
   "fee": null,
   "published": "2026-12-07T09:39:51+00:00"
- },
- {
-  "id": "b2afe59c0e5a",
-  "title": "Today’s Papers – Milan join title race, De Laurentiis pushes Allegri out of Napoli",
-  "player": "De Laurentiis",
-  "title_ko": "오늘의 신문 – AC 밀란, 우승 경쟁에 합류. 데 라우렌티스, 알레그리를 나폴리에서 내쫓다",
-  "league": "SERIEA",
-  "status": "rumor",
-  "lv": 2,
-  "src": "Football Italia",
-  "url": "https://football-italia.net/todays-papers-milan-title-race-allegri-napoli/",
-  "fee": null,
-  "published": "2026-12-07T08:24:04+00:00"
  }
 ]
