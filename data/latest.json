@@ -13,6 +13,19 @@
   "published": "2026-12-18T17:13:49+00:00"
  },
  {
+  "id": "4d4998aa9be6",
+  "title": "Nick Cushing targets trophies after being appointed Arsenal Women head coach",
+  "player": "Nick Cushing",
+  "title_ko": "닉 커싱, 아스널 여자팀 감독으로 선임된 후 우승 트로피를 목표로 삼다",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "Guardian Football",
+  "url": "https://www.theguardian.com/football/2026/dec/18/nick-cushing-arsenal-women-wsl-womens-super-league",
+  "fee": null,
+  "published": "2026-12-18T17:00:12+00:00"
+ },
+ {
   "id": "9772aa8db8f5",
   "title": "\"Ça ne va pas nous servir à grand-chose pour l'instant\": pourquoi Genesio ne se \"réjouit pas\" de l'autorisation de recruter pour l'OM durant le mercato hivernal",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://rmcsport.bfmtv.com/football/transferts/direct-mercato-toutes-les-infos-et-rumeurs-du-7-decembre-2026-sur-le-marche-des-transferts-en-live_LN-202612070256.html",
   "fee": null,
   "published": "2026-12-07T07:43:28+00:00"
- },
- {
-  "id": "0f5a1dc912bb",
-  "title": "Mancini: ‘It is Manchester City’s problem, not mine’ over hidden £8m contract",
-  "player": "Roberto Mancini",
-  "title_ko": "만치니: \"8백만 파운드의 비밀 계약은 제 문제가 아니라 맨체스터 시티의 문제입니다\"",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 2,
-  "src": "Football Italia",
-  "url": "https://football-italia.net/mancini-manchester-city-problem-not-mine/",
-  "fee": "£8M",
-  "published": "2026-12-06T19:31:30+00:00"
  }
 ]
