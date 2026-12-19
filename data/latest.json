@@ -1,5 +1,18 @@
 [
  {
+  "id": "fc1024a8c8c6",
+  "title": "Report: Man Utd and Everton target Inter’s Stones in January swoop",
+  "player": "John Stones",
+  "title_ko": "보도: 맨유와 에버턴, 1월 이적 시장에서 인터밀란의 스톤스를 영입 목표로 삼다",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 2,
+  "src": "Football Italia",
+  "url": "https://football-italia.net/report-man-utd-and-everton-target-inter-stones/",
+  "fee": null,
+  "published": "2026-12-19T17:59:59+00:00"
+ },
+ {
   "id": "4c354a586a8f",
   "title": "Mercato: quel avenir pour Lucas Chevalier au PSG?",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://www.bbc.co.uk/sport/football/articles/cm8945q31ed1o?at_medium=RSS&at_campaign=rss",
   "fee": null,
   "published": "2026-12-07T21:16:15+00:00"
- },
- {
-  "id": "38f44df8a477",
-  "title": "Former Milan chief Galliani questions timing of transfer probe ahead of FIGC elections",
-  "player": "Adriano Galliani",
-  "title_ko": "전 AC밀란 구단주 갈리아니, FIGC 선거를 앞두고 이적 조사 시점에 의문을 제기",
-  "league": "SERIEA",
-  "status": "rumor",
-  "lv": 2,
-  "src": "Football Italia",
-  "url": "https://football-italia.net/galliani-questions-timing-probe-figc/",
-  "fee": null,
-  "published": "2026-12-07T20:34:28+00:00"
  }
 ]
