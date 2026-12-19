@@ -1,5 +1,18 @@
 [
  {
+  "id": "50586f69a3ad",
+  "title": "Napoli leave out Rrahmani, De Bruyne and Lucca amid transfer reports",
+  "player": "De Bruyne",
+  "title_ko": "나폴리, 이적설 속 라흐마니, 드 브루인, 루카 제외",
+  "league": "SERIEA",
+  "status": "rumor",
+  "lv": 2,
+  "src": "Football Italia",
+  "url": "https://football-italia.net/napoli-leave-out-rrahmani-de-bruyne-and-lucca/",
+  "fee": null,
+  "published": "2026-12-19T16:54:25+00:00"
+ },
+ {
   "id": "370006cf64f3",
   "title": "Report Endrick agreed personal terms with Milan, but Real Madrid resist €80m offer",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://www.skysports.com/football/hibernian-vs-rangers/live/558432",
   "fee": null,
   "published": "2026-12-07T18:00:00+00:00"
- },
- {
-  "id": "763d6a971646",
-  "title": "Rodrigo Mora: ‘Sporting is always a difficult game, Roma move best for both parties’",
-  "player": "Rodrigo Mora",
-  "title_ko": "로드리고 모라: ‘스포르팅과의 경기는 항상 어렵습니다. 로마로의 이적은 양측 모두에게 최선의 선택이었습니다.’",
-  "league": "SERIEA",
-  "status": "rumor",
-  "lv": 2,
-  "src": "Football Italia",
-  "url": "https://football-italia.net/rodrigo-mora-roma-move-best-for-both-parties/",
-  "fee": null,
-  "published": "2026-12-07T14:36:44+00:00"
  }
 ]
