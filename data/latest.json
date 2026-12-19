@@ -1,5 +1,18 @@
 [
  {
+  "id": "370006cf64f3",
+  "title": "Report Endrick agreed personal terms with Milan, but Real Madrid resist €80m offer",
+  "player": null,
+  "title_ko": "엔드릭이 밀란과 개인 협상을 마쳤지만, 레알 마드리드가 8천만 유로의 제안을 거절했다는 보도",
+  "league": "LALIGA",
+  "status": "nego",
+  "lv": 3,
+  "src": "Football Italia",
+  "url": "https://football-italia.net/report-endrick-personal-term-milan-real-madrid/",
+  "fee": "€80M",
+  "published": "2026-12-19T16:19:34+00:00"
+ },
+ {
   "id": "138edbfa8b9b",
   "title": "Mourinho drops cheeky Endrick transfer hint with two photos amid Milan speculation",
   "player": "José Mourinho",
@@ -1285,18 +1298,5 @@
   "url": "https://football-italia.net/rodrigo-mora-roma-move-best-for-both-parties/",
   "fee": null,
   "published": "2026-12-07T14:36:44+00:00"
- },
- {
-  "id": "18f6626f9978",
-  "title": "Liverpool's Bezos deal: All the key questions answered",
-  "player": "Liverpool's Bezos",
-  "title_ko": "리버풀의 베조스 인수 협상: 모든 핵심 질문에 대한 답변",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 3,
-  "src": "Sky Sports Football",
-  "url": "https://www.skysports.com/football/news/12040/13621190/liverpool-key-questions-answered-as-jeff-bezos-consortium-wins-ifr-approval-to-buy-reds-stake",
-  "fee": null,
-  "published": "2026-12-07T12:51:00+00:00"
  }
 ]
