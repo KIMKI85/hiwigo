@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T22:10:38.726667+00:00",
+ "updated": "2026-12-19T05:27:28.892531+00:00",
  "competitions": {
   "EPL": {
    "name": "프리미어리그",
@@ -1240,6 +1240,13 @@
    ],
    "results": [
     {
+     "date": "2026-12-18",
+     "home": "Bayern",
+     "away": "Bremen",
+     "hs": 2,
+     "as": 0
+    },
+    {
      "date": "2026-12-13",
      "home": "Bremen",
      "away": "Leverkusen",
@@ -1287,13 +1294,6 @@
      "away": "Union Berlin",
      "hs": 2,
      "as": 1
-    },
-    {
-     "date": "2026-12-12",
-     "home": "SC Paderborn",
-     "away": "Elversberg",
-     "hs": 1,
-     "as": 4
     }
    ],
    "scorers": [
