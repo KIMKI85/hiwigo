@@ -13,6 +13,19 @@
   "published": "2026-12-19T22:56:37+00:00"
  },
  {
+  "id": "90635ca9fa1f",
+  "title": "Papers: Man Utd and Arsenal in race to sign Watkins",
+  "player": null,
+  "title_ko": null,
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "Sky Sports Football",
+  "url": "https://www.skysports.com/football/news/12040/13625963/paper-talkman-utd-and-arsenal-transfer-news-premier-league-rivals-in-race-to-sign-ollie-watkins-paper-talk",
+  "fee": null,
+  "published": "2026-12-19T22:30:00+00:00"
+ },
+ {
   "id": "18a53a56aef7",
   "title": "Fenerbahçe make first move for Arsenal defender on Inter’s Christmas list",
   "player": "Cristhian Mosquera",
@@ -1285,18 +1298,5 @@
   "url": "https://www.skysports.com/football/news/12040/13519251/declan-rice-contract-arsenal-midfielder-extends-deal-at-premier-league-champions-until-2031-with-option-of-further-year",
   "fee": null,
   "published": "2026-12-08T10:00:00+00:00"
- },
- {
-  "id": "f87804cf0d9c",
-  "title": "Mercato: \"Je plaisante avec mes proches\", la réponse cash de Rodrigo Mora aux rumeurs l'envoyant au PSG",
-  "player": null,
-  "title_ko": "이적 시장: \"저는 가족들과 농담을 하는 겁니다.\" 파리 생제르맹(PSG) 이적설에 대한 로드리고 모라(Rodrigo Mora)의 솔직한 답변",
-  "league": "LIGUE1",
-  "status": "rumor",
-  "lv": 3,
-  "src": "RMC Sport (FR)",
-  "url": "https://rmcsport.bfmtv.com/football/transferts/mercato-je-plaisante-avec-mes-proches-la-reponse-cash-de-rodrigo-mora-aux-rumeurs-l-envoyant-au-psg_AV-202612080348.html",
-  "fee": null,
-  "published": "2026-12-08T09:52:40+00:00"
  }
 ]
