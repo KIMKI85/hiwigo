@@ -1,5 +1,18 @@
 [
  {
+  "id": "252dcd98d408",
+  "title": "Arsenal v Manchester United buildup; Palace bid to avoid being bottom at Christmas – matchday live",
+  "player": "Mail Sarah",
+  "title_ko": "아스널 대 맨체스터 유나이티드 경기 전 상황; 크리스마스에 최하위를 피하기 위한 팰리스의 노력 – 경기 당일 라이브",
+  "league": "EPL",
+  "status": "nego",
+  "lv": 4,
+  "src": "Guardian Football",
+  "url": "https://www.theguardian.com/football/live/2026/dec/20/matchday-live-arsenal-manchester-united",
+  "fee": null,
+  "published": "2026-12-20T08:08:21+00:00"
+ },
+ {
   "id": "23c4f39b803c",
   "title": "Upamecanos cleverer Deal - und der Angriff nach vorne",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://football-italia.net/stones-struggling-1st-inter-season-man-city/",
   "fee": null,
   "published": "2026-12-08T10:19:14+00:00"
- },
- {
-  "id": "7085fd8e18a0",
-  "title": "Milan make Cisse transfer decision amid Brighton and Arsenal speculation",
-  "player": "Alphadjo Cisse",
-  "title_ko": "밀란, 브라이턴과 아스널의 관심을 받는 시세의 이적에 대한 결정을 내리다",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 2,
-  "src": "Football Italia",
-  "url": "https://football-italia.net/milan-cisse-transfer-brighton-arsenal-transfer/",
-  "fee": null,
-  "published": "2026-12-08T10:08:21+00:00"
  }
 ]
