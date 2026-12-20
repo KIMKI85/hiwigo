@@ -1,5 +1,18 @@
 [
  {
+  "id": "a91ae67113f2",
+  "title": "Milan eyeing Napoli’s Rrahmani and three other targets after Gila injury",
+  "player": "Amir Rrahmani",
+  "title_ko": "밀란, 질라 부상 후 나폴리의 라흐마니와 다른 3명의 영입 대상에 관심을 보임",
+  "league": "SERIEA",
+  "status": "rumor",
+  "lv": 2,
+  "src": "Football Italia",
+  "url": "https://football-italia.net/milan-eyeing-napolis-rrahmani-and-three-others/",
+  "fee": null,
+  "published": "2026-12-20T17:43:33+00:00"
+ },
+ {
   "id": "c43a79cdf645",
   "title": "Ndoye and Delap on target as Nottingham Forest hold on to defeat Everton",
   "player": "For David Moyes",
@@ -1285,18 +1298,5 @@
   "url": "https://rmcsport.bfmtv.com/football/ligue-1/ligue-1-une-bonne-nouvelle-venue-de-la-dncg-pour-monaco-avant-le-mercato_AV-202612080882.html",
   "fee": null,
   "published": "2026-12-08T20:59:19+00:00"
- },
- {
-  "id": "6e5ff5510963",
-  "title": "OM: le discours très rassurant du président Stéphane Richard avant le mercato d'hiver",
-  "player": null,
-  "title_ko": "OM: 겨울 이적 시장을 앞두고 스테판 리샤르 회장의 매우 안심이 되는 발언",
-  "league": "LIGUE1",
-  "status": "rumor",
-  "lv": 3,
-  "src": "RMC Sport (FR)",
-  "url": "https://rmcsport.bfmtv.com/football/clubs/olympique-marseille/om-le-discours-tres-rassurant-du-president-stephane-richard-avant-le-mercato-d-hiver_AV-202612080832.html",
-  "fee": null,
-  "published": "2026-12-08T19:41:46+00:00"
  }
 ]
