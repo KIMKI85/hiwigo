@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T05:17:32.062422+00:00",
+ "updated": "2026-12-20T12:36:58.045290+00:00",
  "competitions": {
   "EPL": {
    "name": "프리미어리그",
@@ -572,6 +572,34 @@
    ],
    "results": [
     {
+     "date": "2026-12-19",
+     "home": "Barça",
+     "away": "Real Sociedad",
+     "hs": 3,
+     "as": 0
+    },
+    {
+     "date": "2026-12-19",
+     "home": "Osasuna",
+     "away": "Villarreal",
+     "hs": 1,
+     "as": 3
+    },
+    {
+     "date": "2026-12-19",
+     "home": "Valencia",
+     "away": "Espanyol",
+     "hs": 0,
+     "as": 2
+    },
+    {
+     "date": "2026-12-19",
+     "home": "Sevilla FC",
+     "away": "Santander",
+     "hs": 4,
+     "as": 0
+    },
+    {
      "date": "2026-12-14",
      "home": "Espanyol",
      "away": "Celta",
@@ -598,34 +626,6 @@
      "away": "Athletic",
      "hs": 1,
      "as": 1
-    },
-    {
-     "date": "2026-12-13",
-     "home": "Atleti",
-     "away": "Valencia",
-     "hs": 2,
-     "as": 2
-    },
-    {
-     "date": "2026-12-12",
-     "home": "Real Betis",
-     "away": "Santander",
-     "hs": 1,
-     "as": 1
-    },
-    {
-     "date": "2026-12-12",
-     "home": "Málaga",
-     "away": "Barça",
-     "hs": 0,
-     "as": 6
-    },
-    {
-     "date": "2026-12-12",
-     "home": "Villarreal",
-     "away": "Rayo Vallecano",
-     "hs": 2,
-     "as": 0
     }
    ],
    "scorers": [
@@ -773,23 +773,23 @@
     },
     {
      "pos": 8,
-     "team": "Bologna",
-     "crest": "https://crests.football-data.org/103.png",
-     "played": 15,
-     "won": 6,
-     "draw": 4,
-     "lost": 5,
-     "gd": 2,
-     "pts": 22
-    },
-    {
-     "pos": 9,
      "team": "Atalanta",
      "crest": "https://crests.football-data.org/102.png",
      "played": 15,
      "won": 6,
      "draw": 4,
      "lost": 5,
+     "gd": 1,
+     "pts": 22
+    },
+    {
+     "pos": 9,
+     "team": "Bologna",
+     "crest": "https://crests.football-data.org/103.png",
+     "played": 16,
+     "won": 6,
+     "draw": 4,
+     "lost": 6,
      "gd": 1,
      "pts": 22
     },
@@ -850,6 +850,17 @@
     },
     {
      "pos": 15,
+     "team": "Fiorentina",
+     "crest": "https://crests.football-data.org/99.png",
+     "played": 16,
+     "won": 4,
+     "draw": 3,
+     "lost": 9,
+     "gd": -10,
+     "pts": 15
+    },
+    {
+     "pos": 16,
      "team": "Sassuolo",
      "crest": "https://crests.football-data.org/471.png",
      "played": 16,
@@ -860,7 +871,7 @@
      "pts": 15
     },
     {
-     "pos": 16,
+     "pos": 17,
      "team": "Lecce",
      "crest": "https://crests.football-data.org/5890.png",
      "played": 16,
@@ -869,17 +880,6 @@
      "lost": 11,
      "gd": -18,
      "pts": 13
-    },
-    {
-     "pos": 17,
-     "team": "Fiorentina",
-     "crest": "https://crests.football-data.org/99.png",
-     "played": 15,
-     "won": 3,
-     "draw": 3,
-     "lost": 9,
-     "gd": -11,
-     "pts": 12
     },
     {
      "pos": 18,
@@ -1017,6 +1017,12 @@
      "assists": 1
     },
     {
+     "name": "Mateo Pellegrino",
+     "team": "Fiorentina",
+     "goals": 7,
+     "assists": 0
+    },
+    {
      "name": "Lautaro Martínez",
      "team": "Inter",
      "goals": 7,
@@ -1027,12 +1033,6 @@
      "team": "Lazio",
      "goals": 7,
      "assists": 5
-    },
-    {
-     "name": "Christian Pulisic",
-     "team": "Milan",
-     "goals": 7,
-     "assists": 1
     }
    ]
   },
@@ -1497,7 +1497,7 @@
     {
      "pos": 13,
      "team": "Le Mans",
-     "crest": "https://crests.football-data.org/535.png",
+     "crest": "https://upload.wikimedia.org/wikipedia/en/5/57/Le_Mans_FC_logo.svg",
      "played": 14,
      "won": 3,
      "draw": 6,
