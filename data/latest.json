@@ -1,5 +1,18 @@
 [
  {
+  "id": "b2e9ddf07760",
+  "title": "Top at Christmas - are McInnes' Rangers finally the real deal?",
+  "player": "Scottish Premiership",
+  "title_ko": "크리스마스에 선두 - 맥이네스의 레인저스가 드디어 진정한 강팀이 되었는가?",
+  "league": "LIGUE1",
+  "status": "rumor",
+  "lv": 3,
+  "src": "BBC Sport Football",
+  "url": "https://www.bbc.co.uk/sport/football/articles/c62eedw4x7r8o?at_medium=RSS&at_campaign=rss",
+  "fee": null,
+  "published": "2026-12-20T18:43:07+00:00"
+ },
+ {
   "id": "a91ae67113f2",
   "title": "Milan eyeing Napoli’s Rrahmani and three other targets after Gila injury",
   "player": "Amir Rrahmani",
@@ -1285,18 +1298,5 @@
   "url": "https://www.skysports.com/football/news/12040/13621710/liverpool-transfer-news-reds-increasingly-likely-to-re-sign-jarell-quansah-from-bayer-leverkusen-paper-talk",
   "fee": null,
   "published": "2026-12-08T22:30:00+00:00"
- },
- {
-  "id": "d77685c41dcf",
-  "title": "Ligue 1: une bonne nouvelle venue de la DNCG pour Monaco avant le mercato",
-  "player": null,
-  "title_ko": "리그 1: 이적 시장을 앞두고 DNCG에서 AS 모나코에 전한 좋은 소식",
-  "league": "LIGUE1",
-  "status": "rumor",
-  "lv": 3,
-  "src": "RMC Sport (FR)",
-  "url": "https://rmcsport.bfmtv.com/football/ligue-1/ligue-1-une-bonne-nouvelle-venue-de-la-dncg-pour-monaco-avant-le-mercato_AV-202612080882.html",
-  "fee": null,
-  "published": "2026-12-08T20:59:19+00:00"
  }
 ]
