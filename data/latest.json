@@ -1,5 +1,18 @@
 [
  {
+  "id": "c43a79cdf645",
+  "title": "Ndoye and Delap on target as Nottingham Forest hold on to defeat Everton",
+  "player": "For David Moyes",
+  "title_ko": "노팅엄 포레스트, 에버턴을 상대로 승리하며 은도예와 델라프가 골을 넣었습니다.",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "Guardian Football",
+  "url": "https://www.theguardian.com/football/2026/dec/20/nottingham-forest-everton-premier-league-match-report",
+  "fee": null,
+  "published": "2026-12-20T16:12:41+00:00"
+ },
+ {
   "id": "96e67c93b179",
   "title": "Freiburg schließt Winterwechsel von Matanovic aus - Erneutes S04-Interesse an Grodowski?",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://rmcsport.bfmtv.com/football/clubs/olympique-marseille/om-le-discours-tres-rassurant-du-president-stephane-richard-avant-le-mercato-d-hiver_AV-202612080832.html",
   "fee": null,
   "published": "2026-12-08T19:41:46+00:00"
- },
- {
-  "id": "cbc3f4975374",
-  "title": "Report: Three Serie A clubs interested in Sebastiano Esposito, who wants January transfer",
-  "player": "Sebastiano Esposito",
-  "title_ko": "보도: 세리에 A 구단 3곳이 세바스티아노 에스포시토 영입에 관심을 보이고 있으며, 에스포시토는 1월 이적을 원하고 있습니다.",
-  "league": "SERIEA",
-  "status": "rumor",
-  "lv": 2,
-  "src": "Football Italia",
-  "url": "https://football-italia.net/three-serie-a-clubs-interested-seba-esposito/",
-  "fee": null,
-  "published": "2026-12-08T12:56:47+00:00"
  }
 ]
