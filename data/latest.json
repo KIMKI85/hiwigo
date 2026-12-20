@@ -1,5 +1,18 @@
 [
  {
+  "id": "78752a96df00",
+  "title": "Sarri: ‘Atalanta not ready to set specific target for this season’",
+  "player": "Maurizio Sarri",
+  "title_ko": "사리 감독: '아탈란타는 이번 시즌에 구체적인 목표를 세울 준비가 되어 있지 않다'",
+  "league": "SERIEA",
+  "status": "rumor",
+  "lv": 2,
+  "src": "Football Italia",
+  "url": "https://football-italia.net/sarri-atalanta-not-ready-set-specific-target/",
+  "fee": null,
+  "published": "2026-12-20T19:16:40+00:00"
+ },
+ {
   "id": "b2e9ddf07760",
   "title": "Top at Christmas - are McInnes' Rangers finally the real deal?",
   "player": "Scottish Premiership",
@@ -1285,18 +1298,5 @@
   "url": "https://rmcsport.bfmtv.com/football/clubs/paris-saint-germain/transferts/mercato-avec-une-clause-liberatoire-abordable-ez-abde-la-bonne-affaire-pour-le-psg_AV-202612090646.html",
   "fee": null,
   "published": "2026-12-09T16:08:12+00:00"
- },
- {
-  "id": "3a10dd3d1d47",
-  "title": "Papers: Liverpool 'increasingly likely' to re-sign defender",
-  "player": null,
-  "title_ko": "언론 보도: 리버풀, 수비수와 재계약 가능성 '점점 높아져'",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 3,
-  "src": "Sky Sports Football",
-  "url": "https://www.skysports.com/football/news/12040/13621710/liverpool-transfer-news-reds-increasingly-likely-to-re-sign-jarell-quansah-from-bayer-leverkusen-paper-talk",
-  "fee": null,
-  "published": "2026-12-08T22:30:00+00:00"
  }
 ]
