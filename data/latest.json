@@ -1,5 +1,18 @@
 [
  {
+  "id": "23c4f39b803c",
+  "title": "Upamecanos cleverer Deal - und der Angriff nach vorne",
+  "player": null,
+  "title_ko": "우파메카노의 영리한 계약 - 그리고 공격진의 전진",
+  "league": "BUND",
+  "status": "rumor",
+  "lv": 3,
+  "src": "kicker Bundesliga (DE)",
+  "url": "https://www.kicker.de/upamecanos-cleverer-deal-und-der-angriff-nach-vorne-1282556/artikel#omrss",
+  "fee": null,
+  "published": "2026-12-20T07:22:13+00:00"
+ },
+ {
   "id": "1365876a1a6f",
   "title": "Mario Gila injury will force Milan to rethink January transfer strategy",
   "player": "Mario Gila",
@@ -1285,18 +1298,5 @@
   "url": "https://football-italia.net/milan-cisse-transfer-brighton-arsenal-transfer/",
   "fee": null,
   "published": "2026-12-08T10:08:21+00:00"
- },
- {
-  "id": "b0572e140f83",
-  "title": "Rice signs new Arsenal contract until 2031",
-  "player": "Declan Rice",
-  "title_ko": "라이스, 2031년까지 아스널과 새 계약 체결",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 3,
-  "src": "Sky Sports Football",
-  "url": "https://www.skysports.com/football/news/12040/13519251/declan-rice-contract-arsenal-midfielder-extends-deal-at-premier-league-champions-until-2031-with-option-of-further-year",
-  "fee": null,
-  "published": "2026-12-08T10:00:00+00:00"
  }
 ]
