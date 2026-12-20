@@ -1,5 +1,18 @@
 [
  {
+  "id": "3b06b9321289",
+  "title": "Calabro and Giampaolo among Lecce targets to replace Di Francesco",
+  "player": "Di Francesco",
+  "title_ko": "디프란체스코 감독을 대체할 레체의 영입 대상에 칼라브로와 잠파올로 감독이 포함됨",
+  "league": "SERIEA",
+  "status": "rumor",
+  "lv": 2,
+  "src": "Football Italia",
+  "url": "https://football-italia.net/calabro-and-giampaolo-among-lecce-targets/",
+  "fee": null,
+  "published": "2026-12-20T11:55:00+00:00"
+ },
+ {
   "id": "87f937ed3cca",
   "title": "Juventus eye move for Atalanta left-back Bernasconi",
   "player": "Lorenzo Bernasconi",
@@ -1285,18 +1298,5 @@
   "url": "https://football-italia.net/report-newcastle-want-to-sell-woltemade/",
   "fee": null,
   "published": "2026-12-08T11:44:25+00:00"
- },
- {
-  "id": "1863ae7da844",
-  "title": "Declan Rice commits long-term future to Arsenal by signing contract to 2031",
-  "player": "Declan Rice",
-  "title_ko": "데클런 라이스, 2031년까지 계약을 체결하며 아스널과의 장기적인 미래를 약속하다",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 3,
-  "src": "Guardian Football",
-  "url": "https://www.theguardian.com/football/2026/dec/08/declan-rice-contract-arsenal-champions-league-real-madrid",
-  "fee": null,
-  "published": "2026-12-08T10:25:43+00:00"
  }
 ]
