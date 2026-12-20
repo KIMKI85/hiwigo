@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T21:28:51.954656+00:00",
+ "updated": "2026-12-20T05:17:32.062422+00:00",
  "competitions": {
   "EPL": {
    "name": "프리미어리그",
@@ -227,6 +227,41 @@
    ],
    "results": [
     {
+     "date": "2026-12-19",
+     "home": "Liverpool",
+     "away": "Tottenham",
+     "hs": 2,
+     "as": 1
+    },
+    {
+     "date": "2026-12-19",
+     "home": "Bournemouth",
+     "away": "Coventry City",
+     "hs": 1,
+     "as": 1
+    },
+    {
+     "date": "2026-12-19",
+     "home": "Man City",
+     "away": "Hull City",
+     "hs": 2,
+     "as": 1
+    },
+    {
+     "date": "2026-12-19",
+     "home": "Leeds United",
+     "away": "Fulham",
+     "hs": 3,
+     "as": 0
+    },
+    {
+     "date": "2026-12-19",
+     "home": "Brentford",
+     "away": "Newcastle",
+     "hs": 1,
+     "as": 4
+    },
+    {
      "date": "2026-12-14",
      "home": "Hull City",
      "away": "Tottenham",
@@ -246,41 +281,6 @@
      "away": "Aston Villa",
      "hs": 0,
      "as": 6
-    },
-    {
-     "date": "2026-12-13",
-     "home": "Arsenal",
-     "away": "Bournemouth",
-     "hs": 4,
-     "as": 1
-    },
-    {
-     "date": "2026-12-13",
-     "home": "Brighton Hove",
-     "away": "Everton",
-     "hs": 2,
-     "as": 1
-    },
-    {
-     "date": "2026-12-13",
-     "home": "Sunderland",
-     "away": "Nottingham",
-     "hs": 2,
-     "as": 2
-    },
-    {
-     "date": "2026-12-12",
-     "home": "Man City",
-     "away": "Chelsea",
-     "hs": 3,
-     "as": 3
-    },
-    {
-     "date": "2026-12-12",
-     "home": "Fulham",
-     "away": "Brentford",
-     "hs": 0,
-     "as": 2
     }
    ],
    "scorers": [
@@ -572,27 +572,6 @@
    ],
    "results": [
     {
-     "date": "2026-12-19",
-     "home": "Osasuna",
-     "away": "Villarreal",
-     "hs": 1,
-     "as": 3
-    },
-    {
-     "date": "2026-12-19",
-     "home": "Valencia",
-     "away": "Espanyol",
-     "hs": 0,
-     "as": 2
-    },
-    {
-     "date": "2026-12-19",
-     "home": "Sevilla FC",
-     "away": "Santander",
-     "hs": 4,
-     "as": 0
-    },
-    {
      "date": "2026-12-14",
      "home": "Espanyol",
      "away": "Celta",
@@ -626,6 +605,27 @@
      "away": "Valencia",
      "hs": 2,
      "as": 2
+    },
+    {
+     "date": "2026-12-12",
+     "home": "Real Betis",
+     "away": "Santander",
+     "hs": 1,
+     "as": 1
+    },
+    {
+     "date": "2026-12-12",
+     "home": "Málaga",
+     "away": "Barça",
+     "hs": 0,
+     "as": 6
+    },
+    {
+     "date": "2026-12-12",
+     "home": "Villarreal",
+     "away": "Rayo Vallecano",
+     "hs": 2,
+     "as": 0
     }
    ],
    "scorers": [
@@ -735,7 +735,7 @@
      "won": 10,
      "draw": 3,
      "lost": 3,
-     "gd": 25,
+     "gd": 24,
      "pts": 33
     },
     {
@@ -757,7 +757,7 @@
      "won": 8,
      "draw": 3,
      "lost": 5,
-     "gd": 9,
+     "gd": 10,
      "pts": 27
     },
     {
@@ -918,6 +918,13 @@
    "results": [
     {
      "date": "2026-12-19",
+     "home": "Roma",
+     "away": "Juventus",
+     "hs": 0,
+     "as": 3
+    },
+    {
+     "date": "2026-12-19",
      "home": "Milan",
      "away": "Como 1907",
      "hs": 1,
@@ -964,13 +971,6 @@
      "away": "Milan",
      "hs": 1,
      "as": 1
-    },
-    {
-     "date": "2026-12-13",
-     "home": "Parma",
-     "away": "Fiorentina",
-     "hs": 1,
-     "as": 0
     }
    ],
    "scorers": [
