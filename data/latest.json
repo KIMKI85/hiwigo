@@ -1,5 +1,18 @@
 [
  {
+  "id": "57627b15896a",
+  "title": "Arsenal eye winger Nusa as Arteta bids to boost attack",
+  "player": "Antonio Nusa",
+  "title_ko": "아르테타 감독이 공격력을 강화하기 위해 윙어 누사를 주시하는 아스널",
+  "league": "EPL",
+  "status": "nego",
+  "lv": 4,
+  "src": "BBC Sport Football",
+  "url": "https://www.bbc.co.uk/sport/football/articles/c65yylgk5jn7o?at_medium=RSS&at_campaign=rss",
+  "fee": null,
+  "published": "2026-12-20T21:30:14+00:00"
+ },
+ {
   "id": "d64bbad4482d",
   "title": "Bayern confident of Ngumoha deal - Monday's gossip",
   "player": "Rio Ngumoha",
@@ -1285,18 +1298,5 @@
   "url": "https://www.skysports.com/football/news/12040/13622558/arsenal-end-pursuit-of-vinicius-jr-and-will-look-elsewhere-for-left-winger-in-january-paper-talk",
   "fee": null,
   "published": "2026-12-09T23:22:00+00:00"
- },
- {
-  "id": "49824942e7e3",
-  "title": "DIRECT. Arsenal-Real Madrid: le Real Madrid remporte un choc de haute-volée et signe un 6e succès en autant de journée, Mbappé double buteur",
-  "player": null,
-  "title_ko": "생중계. 아스널-레알 마드리드: 레알 마드리드가 치열한 접전을 펼친 끝에 승리하며 6경기 연속 승리를 거뒀고, 음바페는 멀티골을 기록했습니다.",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 3,
-  "src": "RMC Sport (FR)",
-  "url": "https://rmcsport.bfmtv.com/football/ligue-des-champions/direct-arsenal-real-madrid-suivez-le-match-de-la-6e-journee-de-ligue-des-champions-en-live_LS-202612090446.html",
-  "fee": null,
-  "published": "2026-12-09T21:57:21+00:00"
  }
 ]
