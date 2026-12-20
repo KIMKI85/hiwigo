@@ -1,5 +1,18 @@
 [
  {
+  "id": "966de3bf245e",
+  "title": "Official: Lecce and Di Francesco end contract by mutual consent",
+  "player": "Di Francesco",
+  "title_ko": "공식 발표: 레체와 디프란체스코 감독이 상호 합의에 따라 계약을 해지합니다",
+  "league": "SERIEA",
+  "status": "official",
+  "lv": 4,
+  "src": "Football Italia",
+  "url": "https://football-italia.net/official-lecce-and-di-francesco-end-contract/",
+  "fee": null,
+  "published": "2026-12-20T13:44:37+00:00"
+ },
+ {
   "id": "3b06b9321289",
   "title": "Calabro and Giampaolo among Lecce targets to replace Di Francesco",
   "player": "Di Francesco",
@@ -1285,18 +1298,5 @@
   "url": "https://rmcsport.bfmtv.com/football/transferts/mercato-le-barca-et-rien-d-autre-les-consignes-precises-d-erling-haaland-a-son-clan-pour-l-apres-manchester-city_AV-202612080441.html",
   "fee": null,
   "published": "2026-12-08T11:58:05+00:00"
- },
- {
-  "id": "e2be9c2f3303",
-  "title": "Report: Newcastle want to sell Woltemade despite lack of buy option in Juventus deal",
-  "player": "Nick Woltemade",
-  "title_ko": "보도: 뉴캐슬, 유벤투스와의 계약에 매수 옵션이 없음에도 불구하고 볼테마데를 매각하고자 함",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 2,
-  "src": "Football Italia",
-  "url": "https://football-italia.net/report-newcastle-want-to-sell-woltemade/",
-  "fee": null,
-  "published": "2026-12-08T11:44:25+00:00"
  }
 ]
