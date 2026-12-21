@@ -1,5 +1,18 @@
 [
  {
+  "id": "3556ffaef4b1",
+  "title": "Newspaper names Milan’s three top targets to replace Gila",
+  "player": "Tiago Gabriel",
+  "title_ko": "신문이 보도한 질라르디노를 대체할 밀란의 3대 영입 대상",
+  "league": "SERIEA",
+  "status": "rumor",
+  "lv": 2,
+  "src": "Football Italia",
+  "url": "https://football-italia.net/newspaper-milan-top-3-targets-replace-gila/",
+  "fee": null,
+  "published": "2026-12-21T10:33:38+00:00"
+ },
+ {
   "id": "f3d6b6248663",
   "title": "Mercato: \"Nous n'avons besoin que de personnes qui se consacrent à 100% à notre projet\", De Bruyne sur le départ à Naples",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://www.bbc.co.uk/sport/football/articles/c6g7l42881vvo?at_medium=RSS&at_campaign=rss",
   "fee": null,
   "published": "2026-12-10T13:00:11+00:00"
- },
- {
-  "id": "69ef18e594fb",
-  "title": "Five forgotten Premier League players who should make a move in January",
-  "player": "Emile Smith Rowe",
-  "title_ko": "1월 이적 시장에서 이적해야 할 잊힌 프리미어리그 선수 5명",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 3,
-  "src": "Guardian Football",
-  "url": "https://www.theguardian.com/football/who-scored-blog/2026/dec/10/forgotten-premier-league-players-move-january-transfer-window",
-  "fee": null,
-  "published": "2026-12-10T12:00:27+00:00"
  }
 ]
