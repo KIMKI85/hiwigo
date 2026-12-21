@@ -1,5 +1,18 @@
 [
  {
+  "id": "e0c3a58e3051",
+  "title": "Commission decides Lazio and Monza unable to spend in January transfer window",
+  "player": null,
+  "title_ko": "위원회, 라치오와 몬차의 1월 이적 시장 지출 불가 결정",
+  "league": "SERIEA",
+  "status": "rumor",
+  "lv": 2,
+  "src": "Football Italia",
+  "url": "https://football-italia.net/commission-lazio-and-monza-unable-to-spend-jan/",
+  "fee": null,
+  "published": "2026-12-21T13:46:50+00:00"
+ },
+ {
   "id": "a2e0982d083a",
   "title": "WSL latest: Buurman signs new deal at Chelsea",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://football-italia.net/agent-gabriel-jesus-final-club-serie-a-barca/",
   "fee": null,
   "published": "2026-12-11T14:22:47+00:00"
- },
- {
-  "id": "913033e21683",
-  "title": "Cardinale: I work ‘every day’ on Milan transfer market, ‘fantastic’ to see Camarda score",
-  "player": "Jerry Cardinale",
-  "title_ko": "카르디날레: 저는 '매일' 밀란의 이적 시장에서 일합니다. 카마르다가 골을 넣는 것을 보는 것은 '환상적'입니다.",
-  "league": "SERIEA",
-  "status": "rumor",
-  "lv": 2,
-  "src": "Football Italia",
-  "url": "https://football-italia.net/cardinale-work-day-transfer-camarda-milan/",
-  "fee": null,
-  "published": "2026-12-11T13:20:32+00:00"
  }
 ]
