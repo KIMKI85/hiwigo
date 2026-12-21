@@ -1,5 +1,18 @@
 [
  {
+  "id": "f3d6b6248663",
+  "title": "Mercato: \"Nous n'avons besoin que de personnes qui se consacrent à 100% à notre projet\", De Bruyne sur le départ à Naples",
+  "player": null,
+  "title_ko": null,
+  "league": "LIGUE1",
+  "status": "rumor",
+  "lv": 3,
+  "src": "RMC Sport (FR)",
+  "url": "https://rmcsport.bfmtv.com/football/transferts/mercato-nous-avons-besoin-que-de-personnes-qui-se-consacrent-a-100-a-notre-projet-de-bruyne-sur-le-depart-a-naples_AP-202612210276.html",
+  "fee": null,
+  "published": "2026-12-21T10:00:29+00:00"
+ },
+ {
   "id": "f382d23d386e",
   "title": "Mercato: Jules Ahoka, la pépite congolaise déjà dans le viseur des plus grands clubs de Premier League",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://www.skysports.com/football/news/12040/13608449/aston-villa-manager-unai-emery-commits-long-term-future-to-club-by-signing-new-contract-until-2031",
   "fee": null,
   "published": "2026-12-10T10:41:00+00:00"
- },
- {
-  "id": "c1b401b0c905",
-  "title": "Unai Emery hands Aston Villa major boost by signing new contract to 2031",
-  "player": "Unai Emery",
-  "title_ko": "우나이 에메리 감독, 2031년까지 새 계약 체결로 아스톤 빌라에 큰 힘 실어줘",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 3,
-  "src": "Guardian Football",
-  "url": "https://www.theguardian.com/football/2026/dec/10/unai-emery-hands-aston-villa-major-boost-by-signing-new-contract-to-2031",
-  "fee": null,
-  "published": "2026-12-10T10:32:00+00:00"
  }
 ]
