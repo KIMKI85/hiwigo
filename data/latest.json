@@ -1,5 +1,18 @@
 [
  {
+  "id": "f7952ddf33dc",
+  "title": "Mercato: pourquoi un retour de Benzema à l'OL est très improbable",
+  "player": null,
+  "title_ko": "이적 시장: 벤제마가 올랭피크 리옹으로 복귀할 가능성이 매우 낮은 이유",
+  "league": "LIGUE1",
+  "status": "rumor",
+  "lv": 3,
+  "src": "RMC Sport (FR)",
+  "url": "https://rmcsport.bfmtv.com/football/transferts/mercato-pourquoi-un-retour-de-benzema-a-l-ol-est-tres-improbable_AV-202612210421.html",
+  "fee": null,
+  "published": "2026-12-21T13:21:17+00:00"
+ },
+ {
   "id": "82122a46bec8",
   "title": "Tottenham agree €10m deal with Trabzonspor for sale of Richarlison",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://www.skysports.com/football/news/12040/13622310/mauricio-pochettino-how-man-utd-boss-is-embracing-chaos-and-showing-signs-of-progress-amid-fan-unrest",
   "fee": null,
   "published": "2026-12-11T12:00:00+00:00"
- },
- {
-  "id": "2448e2372d08",
-  "title": "\"Très, très bizarre\": Andy Delort raconte son transfert avorté à l'OM à cause des \"magouilles\" de Longoria",
-  "player": null,
-  "title_ko": "\"매우, 매우 이상한 일\": 앙디 들로르(Andy Delort), 롱고리아(Longoria)의 \"음모\"로 인해 무산된 OM(올랭피크 드 마르세유) 이적에 대해 이야기하다",
-  "league": "LIGUE1",
-  "status": "rumor",
-  "lv": 3,
-  "src": "RMC Sport (FR)",
-  "url": "https://rmcsport.bfmtv.com/football/clubs/olympique-marseille/tres-tres-bizarre-andy-delort-raconte-son-transfert-avorte-a-l-om-a-cause-des-magouilles-de-longoria_AV-202612100786.html",
-  "fee": null,
-  "published": "2026-12-10T18:30:00+00:00"
  }
 ]
