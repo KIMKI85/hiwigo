@@ -1,5 +1,18 @@
 [
  {
+  "id": "e8420a6ca31e",
+  "title": "Mercato: le Barça sur les traces du petit frère ultra-talentueux de Khvicha Kvaratskhelia",
+  "player": null,
+  "title_ko": "이적 시장: 바르셀로나, 흐비차 크바라츠헬리아의 재능 넘치는 동생을 주시하다",
+  "league": "LALIGA",
+  "status": "rumor",
+  "lv": 3,
+  "src": "RMC Sport (FR)",
+  "url": "https://rmcsport.bfmtv.com/football/transferts/mercato-le-barca-sur-les-traces-du-petit-frere-ultra-talentueux-de-khvicha-kvaratskhelia_AV-202612210673.html",
+  "fee": null,
+  "published": "2026-12-21T21:00:11+00:00"
+ },
+ {
   "id": "824e82604fbb",
   "title": "Udinese favourites for Dovbyk after failure of Bologna loan spell",
   "player": "Gianluca Nani",
@@ -1285,18 +1298,5 @@
   "url": "https://www.bbc.co.uk/sport/football/videos/c3n0lwzrze90o?at_medium=RSS&at_campaign=rss",
   "fee": null,
   "published": "2026-12-12T19:59:28+00:00"
- },
- {
-  "id": "75e25fffda6c",
-  "title": "Newspaper names seven Juventus left-back targets as Roma emerge as rivals for Barça man",
-  "player": "Alejandro Balde",
-  "title_ko": "바르셀로나 소속 선수를 영입하려는 로마와 경쟁하는 유벤투스의 왼쪽 수비수 영입 후보 7명을 신문이 보도했습니다.",
-  "league": "SERIEA",
-  "status": "rumor",
-  "lv": 2,
-  "src": "Football Italia",
-  "url": "https://football-italia.net/juventus-7-left-back-targets-roma-barcelona/",
-  "fee": null,
-  "published": "2026-12-12T12:13:50+00:00"
  }
 ]
