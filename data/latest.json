@@ -1,5 +1,31 @@
 [
  {
+  "id": "824e82604fbb",
+  "title": "Udinese favourites for Dovbyk after failure of Bologna loan spell",
+  "player": "Gianluca Nani",
+  "title_ko": null,
+  "league": "SERIEA",
+  "status": "rumor",
+  "lv": 2,
+  "src": "Football Italia",
+  "url": "https://football-italia.net/udinese-favourites-for-dovbyk-bologna-loan/",
+  "fee": null,
+  "published": "2026-12-21T19:14:06+00:00"
+ },
+ {
+  "id": "8532470455f8",
+  "title": "Burnley under transfer embargo for late accounts",
+  "player": null,
+  "title_ko": null,
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "BBC Sport Football",
+  "url": "https://www.bbc.co.uk/sport/football/articles/c9m22n6kzz5do?at_medium=RSS&at_campaign=rss",
+  "fee": null,
+  "published": "2026-12-21T19:03:41+00:00"
+ },
+ {
   "id": "d13211218570",
   "title": "Milan abandon Tomori sale plans, but contract expires in June 2027",
   "player": "Mario Gila",
@@ -1272,31 +1298,5 @@
   "url": "https://football-italia.net/juventus-7-left-back-targets-roma-barcelona/",
   "fee": null,
   "published": "2026-12-12T12:13:50+00:00"
- },
- {
-  "id": "1c04a9551d76",
-  "title": "Arsenal only club to approach Pio Esposito as Inter make transfer decision",
-  "player": "Pio Esposito",
-  "title_ko": "인터밀란이 이적 결정을 내리면서 피오 에스포지토에게 접근한 유일한 클럽은 아스널",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 2,
-  "src": "Football Italia",
-  "url": "https://football-italia.net/arsenal-only-club-approach-esposito-inter/",
-  "fee": null,
-  "published": "2026-12-12T10:15:23+00:00"
- },
- {
-  "id": "ec5cd47ed965",
-  "title": "Mercato: plus d'obligation de vendre, un renfort souhaité en attaque... les priorités de l'OL pour cet hiver",
-  "player": null,
-  "title_ko": "이적 시장: 더 이상 선수 매각 의무 없음, 공격진 보강 희망... 올림피크 리옹의 올겨울 우선순위",
-  "league": "LIGUE1",
-  "status": "rumor",
-  "lv": 3,
-  "src": "RMC Sport (FR)",
-  "url": "https://rmcsport.bfmtv.com/football/clubs/olympique-lyon/mercato-plus-d-obligation-de-vendre-un-renfort-souhaite-en-attaque-les-priorites-de-l-ol-pour-cet-hiver_AV-202612120134.html",
-  "fee": null,
-  "published": "2026-12-12T08:00:44+00:00"
  }
 ]
