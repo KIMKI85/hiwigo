@@ -1,5 +1,18 @@
 [
  {
+  "id": "eea8dc50661a",
+  "title": "Today’s Papers – De Laurentiis’ fury, Milan ready to sign Gila’s replacement",
+  "player": "De Laurentiis",
+  "title_ko": null,
+  "league": "SERIEA",
+  "status": "rumor",
+  "lv": 2,
+  "src": "Football Italia",
+  "url": "https://football-italia.net/todays-papers-fury-de-laurentiis-gila-milan/",
+  "fee": null,
+  "published": "2026-12-21T08:39:15+00:00"
+ },
+ {
   "id": "57627b15896a",
   "title": "Arsenal eye winger Nusa as Arteta bids to boost attack",
   "player": "Antonio Nusa",
@@ -1285,18 +1298,5 @@
   "url": "https://rmcsport.bfmtv.com/football/transferts/direct-mercato-suivez-en-live-les-infos-et-rumeurs-du-10-decembre-2026_LN-202612100328.html",
   "fee": null,
   "published": "2026-12-10T08:49:39+00:00"
- },
- {
-  "id": "9eec13ef118f",
-  "title": "Papers: Arsenal drop Vini Jr move",
-  "player": "Vini Jr",
-  "title_ko": "기사: 아스널, 비니시우스 주니어 영입 포기",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 3,
-  "src": "Sky Sports Football",
-  "url": "https://www.skysports.com/football/news/12040/13622558/arsenal-end-pursuit-of-vinicius-jr-and-will-look-elsewhere-for-left-winger-in-january-paper-talk",
-  "fee": null,
-  "published": "2026-12-09T23:22:00+00:00"
  }
 ]
