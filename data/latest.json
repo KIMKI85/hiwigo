@@ -1,5 +1,18 @@
 [
  {
+  "id": "a2e0982d083a",
+  "title": "WSL latest: Buurman signs new deal at Chelsea",
+  "player": null,
+  "title_ko": "WSL 최신 소식: 부어만, 첼시와 새 계약 체결",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "Sky Sports Football",
+  "url": "https://www.skysports.com/football/live-blog/12040/13208899/wsl-news-transfers-rumours-gossip-and-womens-football-latest",
+  "fee": null,
+  "published": "2026-12-21T13:30:00+00:00"
+ },
+ {
   "id": "f7952ddf33dc",
   "title": "Mercato: pourquoi un retour de Benzema à l'OL est très improbable",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://football-italia.net/cardinale-work-day-transfer-camarda-milan/",
   "fee": null,
   "published": "2026-12-11T13:20:32+00:00"
- },
- {
-  "id": "0ae6a5f243f1",
-  "title": "Pochettino embracing Man Utd chaos as signs of progress emerge",
-  "player": "Mauricio Pochettino",
-  "title_ko": "포체티노, 맨유의 혼란을 받아들이며 진전의 조짐이 나타나다",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 3,
-  "src": "Sky Sports Football",
-  "url": "https://www.skysports.com/football/news/12040/13622310/mauricio-pochettino-how-man-utd-boss-is-embracing-chaos-and-showing-signs-of-progress-amid-fan-unrest",
-  "fee": null,
-  "published": "2026-12-11T12:00:00+00:00"
  }
 ]
