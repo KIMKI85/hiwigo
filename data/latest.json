@@ -1,5 +1,18 @@
 [
  {
+  "id": "c7002c064aad",
+  "title": "Chelsea exploring possible re-signing of Sam Kerr from Gotham FC in January",
+  "player": "Sam Kerr",
+  "title_ko": "첼시, 1월에 고담 FC의 샘 커와 재계약 가능성 타진 중",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "Guardian Football",
+  "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-exploring-re-signing-sam-kerr-gotham-fc",
+  "fee": null,
+  "published": "2026-12-21T11:08:29+00:00"
+ },
+ {
   "id": "3556ffaef4b1",
   "title": "Newspaper names Milan’s three top targets to replace Gila",
   "player": "Tiago Gabriel",
@@ -1285,18 +1298,5 @@
   "url": "https://football-italia.net/napoli-indicted-over-alleged-false-accounting/",
   "fee": null,
   "published": "2026-12-10T13:36:06+00:00"
- },
- {
-  "id": "30352a61d7e8",
-  "title": "Man Utd unlikely to get Wilcox replacement before transfer window shuts",
-  "player": "Jason Wilcox's",
-  "title_ko": "맨유, 이적 시장이 닫히기 전에 윌콕스 대체 선수를 영입할 가능성은 낮음",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 3,
-  "src": "BBC Sport Football",
-  "url": "https://www.bbc.co.uk/sport/football/articles/c6g7l42881vvo?at_medium=RSS&at_campaign=rss",
-  "fee": null,
-  "published": "2026-12-10T13:00:11+00:00"
  }
 ]
