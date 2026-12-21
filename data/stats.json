@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T12:36:58.045290+00:00",
+ "updated": "2026-12-21T05:53:43.646993+00:00",
  "competitions": {
   "EPL": {
    "name": "프리미어리그",
@@ -8,12 +8,12 @@
      "pos": 1,
      "team": "Arsenal",
      "crest": "https://crests.football-data.org/57.png",
-     "played": 15,
-     "won": 10,
+     "played": 16,
+     "won": 11,
      "draw": 4,
      "lost": 1,
-     "gd": 13,
-     "pts": 34
+     "gd": 14,
+     "pts": 37
     },
     {
      "pos": 2,
@@ -28,6 +28,17 @@
     },
     {
      "pos": 3,
+     "team": "Brighton Hove",
+     "crest": "https://crests.football-data.org/397.png",
+     "played": 16,
+     "won": 9,
+     "draw": 3,
+     "lost": 4,
+     "gd": 21,
+     "pts": 30
+    },
+    {
+     "pos": 4,
      "team": "Liverpool",
      "crest": "https://crests.football-data.org/64.png",
      "played": 16,
@@ -36,17 +47,6 @@
      "lost": 3,
      "gd": 7,
      "pts": 29
-    },
-    {
-     "pos": 4,
-     "team": "Brighton Hove",
-     "crest": "https://crests.football-data.org/397.png",
-     "played": 15,
-     "won": 8,
-     "draw": 3,
-     "lost": 4,
-     "gd": 17,
-     "pts": 27
     },
     {
      "pos": 5,
@@ -138,17 +138,28 @@
     },
     {
      "pos": 13,
-     "team": "Everton",
-     "crest": "https://crests.football-data.org/62.png",
-     "played": 15,
+     "team": "Nottingham",
+     "crest": "https://crests.football-data.org/351.png",
+     "played": 16,
      "won": 4,
      "draw": 6,
-     "lost": 5,
+     "lost": 6,
      "gd": -4,
      "pts": 18
     },
     {
      "pos": 14,
+     "team": "Everton",
+     "crest": "https://crests.football-data.org/62.png",
+     "played": 16,
+     "won": 4,
+     "draw": 6,
+     "lost": 6,
+     "gd": -5,
+     "pts": 18
+    },
+    {
+     "pos": 15,
      "team": "Coventry City",
      "crest": "https://crests.football-data.org/1076.png",
      "played": 16,
@@ -159,18 +170,18 @@
      "pts": 16
     },
     {
-     "pos": 15,
-     "team": "Nottingham",
-     "crest": "https://crests.football-data.org/351.png",
-     "played": 15,
+     "pos": 16,
+     "team": "Sunderland",
+     "crest": "https://crests.football-data.org/71.png",
+     "played": 16,
      "won": 3,
-     "draw": 6,
-     "lost": 6,
-     "gd": -5,
-     "pts": 15
+     "draw": 5,
+     "lost": 8,
+     "gd": -11,
+     "pts": 14
     },
     {
-     "pos": 16,
+     "pos": 17,
      "team": "Fulham",
      "crest": "https://crests.football-data.org/63.png",
      "played": 16,
@@ -181,51 +192,68 @@
      "pts": 13
     },
     {
-     "pos": 17,
-     "team": "Sunderland",
-     "crest": "https://crests.football-data.org/71.png",
-     "played": 15,
-     "won": 3,
-     "draw": 4,
-     "lost": 8,
-     "gd": -11,
-     "pts": 13
-    },
-    {
      "pos": 18,
-     "team": "Ipswich Town",
-     "crest": "https://crests.football-data.org/349.png",
-     "played": 15,
+     "team": "Crystal Palace",
+     "crest": "https://crests.football-data.org/354.png",
+     "played": 16,
      "won": 3,
      "draw": 3,
-     "lost": 9,
-     "gd": -13,
+     "lost": 10,
+     "gd": -16,
      "pts": 12
     },
     {
      "pos": 19,
-     "team": "Man United",
-     "crest": "https://crests.football-data.org/66.png",
-     "played": 15,
-     "won": 2,
-     "draw": 5,
-     "lost": 8,
-     "gd": -13,
-     "pts": 11
+     "team": "Ipswich Town",
+     "crest": "https://crests.football-data.org/349.png",
+     "played": 16,
+     "won": 3,
+     "draw": 3,
+     "lost": 10,
+     "gd": -17,
+     "pts": 12
     },
     {
      "pos": 20,
-     "team": "Crystal Palace",
-     "crest": "https://crests.football-data.org/354.png",
-     "played": 15,
-     "won": 3,
-     "draw": 2,
-     "lost": 10,
-     "gd": -16,
+     "team": "Man United",
+     "crest": "https://crests.football-data.org/66.png",
+     "played": 16,
+     "won": 2,
+     "draw": 5,
+     "lost": 9,
+     "gd": -14,
      "pts": 11
     }
    ],
    "results": [
+    {
+     "date": "2026-12-20",
+     "home": "Arsenal",
+     "away": "Man United",
+     "hs": 3,
+     "as": 2
+    },
+    {
+     "date": "2026-12-20",
+     "home": "Sunderland",
+     "away": "Crystal Palace",
+     "hs": 2,
+     "as": 2
+    },
+    {
+     "date": "2026-12-20",
+     "home": "Nottingham",
+     "away": "Everton",
+     "hs": 2,
+     "as": 1
+    },
+    {
+     "date": "2026-12-20",
+     "home": "Brighton Hove",
+     "away": "Ipswich Town",
+     "hs": 4,
+     "as": 0
+    },
     {
      "date": "2026-12-19",
      "home": "Liverpool",
@@ -253,34 +281,6 @@
      "away": "Fulham",
      "hs": 3,
      "as": 0
-    },
-    {
-     "date": "2026-12-19",
-     "home": "Brentford",
-     "away": "Newcastle",
-     "hs": 1,
-     "as": 4
-    },
-    {
-     "date": "2026-12-14",
-     "home": "Hull City",
-     "away": "Tottenham",
-     "hs": 2,
-     "as": 0
-    },
-    {
-     "date": "2026-12-13",
-     "home": "Crystal Palace",
-     "away": "Man United",
-     "hs": 2,
-     "as": 1
-    },
-    {
-     "date": "2026-12-13",
-     "home": "Coventry City",
-     "away": "Aston Villa",
-     "hs": 0,
-     "as": 6
     }
    ],
    "scorers": [
@@ -321,28 +321,28 @@
      "assists": 0
     },
     {
+     "name": "Bruno Fernandes",
+     "team": "Man United",
+     "goals": 7,
+     "assists": 4
+    },
+    {
      "name": "Oliver McBurnie",
      "team": "Hull City",
      "goals": 7,
      "assists": 3
     },
     {
-     "name": "Marcus Tavernier",
-     "team": "Bournemouth",
+     "name": "Kai Havertz",
+     "team": "Arsenal",
      "goals": 6,
      "assists": 1
     },
     {
-     "name": "Morgan Rogers",
-     "team": "Chelsea",
+     "name": "Marcus Tavernier",
+     "team": "Bournemouth",
      "goals": 6,
-     "assists": 2
-    },
-    {
-     "name": "Alysson",
-     "team": "Aston Villa",
-     "goals": 6,
-     "assists": 0
+     "assists": 1
     }
    ]
   },
@@ -364,23 +364,23 @@
      "pos": 2,
      "team": "Real Madrid",
      "crest": "https://crests.football-data.org/86.png",
-     "played": 17,
-     "won": 13,
+     "played": 18,
+     "won": 14,
      "draw": 1,
      "lost": 3,
-     "gd": 30,
-     "pts": 40
+     "gd": 33,
+     "pts": 43
     },
     {
      "pos": 3,
      "team": "Atleti",
      "crest": "https://crests.football-data.org/78.png",
-     "played": 17,
-     "won": 11,
+     "played": 18,
+     "won": 12,
      "draw": 2,
      "lost": 4,
-     "gd": 15,
-     "pts": 35
+     "gd": 17,
+     "pts": 38
     },
     {
      "pos": 4,
@@ -439,6 +439,17 @@
     },
     {
      "pos": 9,
+     "team": "Alavés",
+     "crest": "https://crests.football-data.org/263.png",
+     "played": 17,
+     "won": 6,
+     "draw": 6,
+     "lost": 5,
+     "gd": 3,
+     "pts": 24
+    },
+    {
+     "pos": 10,
      "team": "Espanyol",
      "crest": "https://crests.football-data.org/80.png",
      "played": 17,
@@ -449,18 +460,18 @@
      "pts": 21
     },
     {
-     "pos": 10,
-     "team": "Alavés",
-     "crest": "https://crests.football-data.org/263.png",
-     "played": 16,
-     "won": 5,
-     "draw": 6,
-     "lost": 5,
-     "gd": 1,
+     "pos": 11,
+     "team": "Rayo Vallecano",
+     "crest": "https://crests.football-data.org/87.png",
+     "played": 17,
+     "won": 6,
+     "draw": 3,
+     "lost": 8,
+     "gd": -11,
      "pts": 21
     },
     {
-     "pos": 11,
+     "pos": 12,
      "team": "Santander",
      "crest": "https://crests.football-data.org/5335.png",
      "played": 17,
@@ -471,18 +482,18 @@
      "pts": 21
     },
     {
-     "pos": 12,
+     "pos": 13,
      "team": "Deportivo",
      "crest": "https://crests.football-data.org/560.png",
-     "played": 16,
+     "played": 17,
      "won": 4,
      "draw": 7,
-     "lost": 5,
-     "gd": -4,
+     "lost": 6,
+     "gd": -7,
      "pts": 19
     },
     {
-     "pos": 13,
+     "pos": 14,
      "team": "Osasuna",
      "crest": "https://crests.football-data.org/79.png",
      "played": 17,
@@ -491,17 +502,6 @@
      "lost": 8,
      "gd": -15,
      "pts": 19
-    },
-    {
-     "pos": 14,
-     "team": "Rayo Vallecano",
-     "crest": "https://crests.football-data.org/87.png",
-     "played": 16,
-     "won": 5,
-     "draw": 3,
-     "lost": 8,
-     "gd": -12,
-     "pts": 18
     },
     {
      "pos": 15,
@@ -516,61 +516,96 @@
     },
     {
      "pos": 16,
-     "team": "Celta",
-     "crest": "https://crests.football-data.org/558.png",
-     "played": 16,
-     "won": 2,
-     "draw": 8,
-     "lost": 6,
-     "gd": -5,
-     "pts": 14
+     "team": "Getafe",
+     "crest": "https://crests.football-data.org/82.png",
+     "played": 17,
+     "won": 4,
+     "draw": 4,
+     "lost": 9,
+     "gd": -17,
+     "pts": 16
     },
     {
      "pos": 17,
-     "team": "Levante",
-     "crest": "https://crests.football-data.org/88.png",
-     "played": 16,
+     "team": "Celta",
+     "crest": "https://crests.football-data.org/558.png",
+     "played": 17,
      "won": 2,
-     "draw": 7,
+     "draw": 8,
      "lost": 7,
-     "gd": -8,
-     "pts": 13
+     "gd": -7,
+     "pts": 14
     },
     {
      "pos": 18,
-     "team": "Getafe",
-     "crest": "https://crests.football-data.org/82.png",
-     "played": 16,
-     "won": 3,
-     "draw": 4,
-     "lost": 9,
-     "gd": -18,
+     "team": "Levante",
+     "crest": "https://crests.football-data.org/88.png",
+     "played": 17,
+     "won": 2,
+     "draw": 7,
+     "lost": 8,
+     "gd": -9,
      "pts": 13
     },
     {
      "pos": 19,
      "team": "Elche",
      "crest": "https://crests.football-data.org/285.png",
-     "played": 16,
+     "played": 17,
      "won": 2,
      "draw": 6,
-     "lost": 8,
-     "gd": -9,
+     "lost": 9,
+     "gd": -11,
      "pts": 12
     },
     {
      "pos": 20,
      "team": "Málaga",
      "crest": "https://crests.football-data.org/84.png",
-     "played": 16,
+     "played": 17,
      "won": 0,
      "draw": 5,
-     "lost": 11,
-     "gd": -27,
+     "lost": 12,
+     "gd": -28,
      "pts": 5
     }
    ],
    "results": [
+    {
+     "date": "2026-12-20",
+     "home": "Deportivo",
+     "away": "Real Madrid",
+     "hs": 0,
+     "as": 3
+    },
+    {
+     "date": "2026-12-20",
+     "home": "Alavés",
+     "away": "Elche",
+     "hs": 2,
+     "as": 0
+    },
+    {
+     "date": "2026-12-20",
+     "home": "Getafe",
+     "away": "Levante",
+     "hs": 1,
+     "as": 0
+    },
+    {
+     "date": "2026-12-20",
+     "home": "Celta",
+     "away": "Atleti",
+     "hs": 0,
+     "as": 2
+    },
+    {
+     "date": "2026-12-20",
+     "home": "Rayo Vallecano",
+     "away": "Málaga",
+     "hs": 3,
+     "as": 2
+    },
     {
      "date": "2026-12-19",
      "home": "Barça",
@@ -591,41 +626,6 @@
      "away": "Espanyol",
      "hs": 0,
      "as": 2
-    },
-    {
-     "date": "2026-12-19",
-     "home": "Sevilla FC",
-     "away": "Santander",
-     "hs": 4,
-     "as": 0
-    },
-    {
-     "date": "2026-12-14",
-     "home": "Espanyol",
-     "away": "Celta",
-     "hs": 1,
-     "as": 1
-    },
-    {
-     "date": "2026-12-13",
-     "home": "Real Madrid",
-     "away": "Osasuna",
-     "hs": 5,
-     "as": 0
-    },
-    {
-     "date": "2026-12-13",
-     "home": "Real Sociedad",
-     "away": "Getafe",
-     "hs": 2,
-     "as": 0
-    },
-    {
-     "date": "2026-12-13",
-     "home": "Deportivo",
-     "away": "Athletic",
-     "hs": 1,
-     "as": 1
     }
    ],
    "scorers": [
@@ -638,8 +638,8 @@
     {
      "name": "Kylian Mbappé",
      "team": "Real Madrid",
-     "goals": 15,
-     "assists": 3
+     "goals": 17,
+     "assists": 4
     },
     {
      "name": "Yassir Zabiri",
@@ -672,22 +672,22 @@
      "assists": 1
     },
     {
+     "name": "Adrián",
+     "team": "Málaga",
+     "goals": 9,
+     "assists": 1
+    },
+    {
      "name": "Georges Mikautadze",
      "team": "Villarreal",
      "goals": 8,
      "assists": 1
     },
     {
-     "name": "Alejandro Grimaldo",
-     "team": "Atleti",
+     "name": "Lucas Boyé",
+     "team": "Alavés",
      "goals": 8,
-     "assists": 2
-    },
-    {
-     "name": "Pierre-Emerick Aubameyang",
-     "team": "Deportivo",
-     "goals": 7,
-     "assists": 2
+     "assists": 1
     }
    ]
   },
@@ -773,94 +773,83 @@
     },
     {
      "pos": 8,
-     "team": "Atalanta",
-     "crest": "https://crests.football-data.org/102.png",
-     "played": 15,
-     "won": 6,
-     "draw": 4,
-     "lost": 5,
-     "gd": 1,
-     "pts": 22
-    },
-    {
-     "pos": 9,
      "team": "Bologna",
      "crest": "https://crests.football-data.org/103.png",
      "played": 16,
-     "won": 6,
+     "won": 7,
      "draw": 4,
-     "lost": 6,
+     "lost": 5,
+     "gd": 4,
+     "pts": 25
+    },
+    {
+     "pos": 9,
+     "team": "Atalanta",
+     "crest": "https://crests.football-data.org/102.png",
+     "played": 16,
+     "won": 6,
+     "draw": 5,
+     "lost": 5,
      "gd": 1,
-     "pts": 22
+     "pts": 23
     },
     {
      "pos": 10,
      "team": "Napoli",
      "crest": "https://crests.football-data.org/113.png",
-     "played": 15,
+     "played": 16,
      "won": 5,
-     "draw": 5,
+     "draw": 6,
      "lost": 5,
      "gd": 4,
-     "pts": 20
+     "pts": 21
     },
     {
      "pos": 11,
-     "team": "Genoa",
-     "crest": "https://crests.football-data.org/107.png",
-     "played": 15,
+     "team": "Torino",
+     "crest": "https://crests.football-data.org/586.png",
+     "played": 16,
      "won": 5,
-     "draw": 2,
-     "lost": 8,
-     "gd": -10,
-     "pts": 17
+     "draw": 4,
+     "lost": 7,
+     "gd": -3,
+     "pts": 19
     },
     {
      "pos": 12,
-     "team": "Cagliari",
-     "crest": "https://crests.football-data.org/104.png",
-     "played": 15,
-     "won": 5,
-     "draw": 2,
-     "lost": 8,
-     "gd": -10,
-     "pts": 17
+     "team": "Monza",
+     "crest": "https://crests.football-data.org/5911.png",
+     "played": 16,
+     "won": 6,
+     "draw": 1,
+     "lost": 9,
+     "gd": -5,
+     "pts": 19
     },
     {
      "pos": 13,
-     "team": "Torino",
-     "crest": "https://crests.football-data.org/586.png",
-     "played": 15,
-     "won": 4,
-     "draw": 4,
-     "lost": 7,
-     "gd": -4,
-     "pts": 16
+     "team": "Cagliari",
+     "crest": "https://crests.football-data.org/104.png",
+     "played": 16,
+     "won": 5,
+     "draw": 2,
+     "lost": 9,
+     "gd": -11,
+     "pts": 17
     },
     {
      "pos": 14,
-     "team": "Monza",
-     "crest": "https://crests.football-data.org/5911.png",
-     "played": 15,
+     "team": "Genoa",
+     "crest": "https://crests.football-data.org/107.png",
+     "played": 16,
      "won": 5,
-     "draw": 1,
+     "draw": 2,
      "lost": 9,
-     "gd": -6,
-     "pts": 16
+     "gd": -12,
+     "pts": 17
     },
     {
      "pos": 15,
-     "team": "Fiorentina",
-     "crest": "https://crests.football-data.org/99.png",
-     "played": 16,
-     "won": 4,
-     "draw": 3,
-     "lost": 9,
-     "gd": -10,
-     "pts": 15
-    },
-    {
-     "pos": 16,
      "team": "Sassuolo",
      "crest": "https://crests.football-data.org/471.png",
      "played": 16,
@@ -871,7 +860,7 @@
      "pts": 15
     },
     {
-     "pos": 17,
+     "pos": 16,
      "team": "Lecce",
      "crest": "https://crests.football-data.org/5890.png",
      "played": 16,
@@ -882,18 +871,40 @@
      "pts": 13
     },
     {
-     "pos": 18,
-     "team": "Venezia FC",
-     "crest": "https://crests.football-data.org/454.png",
-     "played": 15,
+     "pos": 17,
+     "team": "Fiorentina",
+     "crest": "https://crests.football-data.org/99.png",
+     "played": 16,
      "won": 3,
-     "draw": 2,
+     "draw": 3,
      "lost": 10,
-     "gd": -16,
-     "pts": 11
+     "gd": -13,
+     "pts": 12
+    },
+    {
+     "pos": 18,
+     "team": "Udinese",
+     "crest": "https://crests.football-data.org/115.png",
+     "played": 16,
+     "won": 3,
+     "draw": 3,
+     "lost": 10,
+     "gd": -15,
+     "pts": 12
     },
     {
      "pos": 19,
+     "team": "Venezia FC",
+     "crest": "https://crests.football-data.org/454.png",
+     "played": 16,
+     "won": 3,
+     "draw": 2,
+     "lost": 11,
+     "gd": -17,
+     "pts": 11
+    },
+    {
+     "pos": 20,
      "team": "Parma",
      "crest": "https://crests.football-data.org/112.png",
      "played": 16,
@@ -902,20 +913,44 @@
      "lost": 11,
      "gd": -18,
      "pts": 11
-    },
-    {
-     "pos": 20,
-     "team": "Udinese",
-     "crest": "https://crests.football-data.org/115.png",
-     "played": 15,
-     "won": 2,
-     "draw": 3,
-     "lost": 10,
-     "gd": -17,
-     "pts": 9
     }
    ],
    "results": [
+    {
+     "date": "2026-12-20",
+     "home": "Atalanta",
+     "away": "Napoli",
+     "hs": 2,
+     "as": 2
+    },
+    {
+     "date": "2026-12-20",
+     "home": "Genoa",
+     "away": "Udinese",
+     "hs": 0,
+     "as": 2
+    },
+    {
+     "date": "2026-12-20",
+     "home": "Venezia FC",
+     "away": "Monza",
+     "hs": 1,
+     "as": 2
+    },
+    {
+     "date": "2026-12-20",
+     "home": "Torino",
+     "away": "Cagliari",
+     "hs": 1,
+     "as": 0
+    },
+    {
+     "date": "2026-12-20",
+     "home": "Fiorentina",
+     "away": "Bologna",
+     "hs": 1,
+     "as": 3
+    },
     {
      "date": "2026-12-19",
      "home": "Roma",
@@ -936,41 +971,6 @@
      "away": "Parma",
      "hs": 4,
      "as": 1
-    },
-    {
-     "date": "2026-12-18",
-     "home": "Lecce",
-     "away": "Inter",
-     "hs": 1,
-     "as": 5
-    },
-    {
-     "date": "2026-12-18",
-     "home": "Frosinone",
-     "away": "Lazio",
-     "hs": 2,
-     "as": 6
-    },
-    {
-     "date": "2026-12-14",
-     "home": "Juventus",
-     "away": "Monza",
-     "hs": 1,
-     "as": 2
-    },
-    {
-     "date": "2026-12-14",
-     "home": "Atalanta",
-     "away": "Genoa",
-     "hs": 3,
-     "as": 0
-    },
-    {
-     "date": "2026-12-13",
-     "home": "Napoli",
-     "away": "Milan",
-     "hs": 1,
-     "as": 1
     }
    ],
    "scorers": [
@@ -983,13 +983,13 @@
     {
      "name": "Gustavo Varela",
      "team": "Monza",
-     "goals": 12,
+     "goals": 13,
      "assists": 1
     },
     {
      "name": "Nikola Krstović",
      "team": "Atalanta",
-     "goals": 10,
+     "goals": 11,
      "assists": 2
     },
     {
@@ -1052,6 +1052,17 @@
     },
     {
      "pos": 2,
+     "team": "Freiburg",
+     "crest": "https://crests.football-data.org/17.png",
+     "played": 14,
+     "won": 9,
+     "draw": 3,
+     "lost": 2,
+     "gd": 15,
+     "pts": 30
+    },
+    {
+     "pos": 3,
      "team": "Dortmund",
      "crest": "https://crests.football-data.org/4.png",
      "played": 14,
@@ -1062,7 +1073,7 @@
      "pts": 30
     },
     {
-     "pos": 3,
+     "pos": 4,
      "team": "Bayern",
      "crest": "https://crests.football-data.org/5.png",
      "played": 14,
@@ -1071,17 +1082,6 @@
      "lost": 1,
      "gd": 21,
      "pts": 29
-    },
-    {
-     "pos": 4,
-     "team": "Freiburg",
-     "crest": "https://crests.football-data.org/17.png",
-     "played": 13,
-     "won": 8,
-     "draw": 3,
-     "lost": 2,
-     "gd": 14,
-     "pts": 27
     },
     {
      "pos": 5,
@@ -1129,6 +1129,17 @@
     },
     {
      "pos": 9,
+     "team": "Hoffenheim",
+     "crest": "https://crests.football-data.org/2.png",
+     "played": 14,
+     "won": 6,
+     "draw": 1,
+     "lost": 7,
+     "gd": 0,
+     "pts": 19
+    },
+    {
+     "pos": 9,
      "team": "Bremen",
      "crest": "https://crests.football-data.org/12.png",
      "played": 14,
@@ -1139,7 +1150,7 @@
      "pts": 19
     },
     {
-     "pos": 10,
+     "pos": 11,
      "team": "1. FC Köln",
      "crest": "https://crests.football-data.org/1.png",
      "played": 14,
@@ -1147,17 +1158,6 @@
      "draw": 5,
      "lost": 5,
      "gd": 2,
-     "pts": 17
-    },
-    {
-     "pos": 11,
-     "team": "Stuttgart",
-     "crest": "https://crests.football-data.org/10.png",
-     "played": 13,
-     "won": 5,
-     "draw": 2,
-     "lost": 6,
-     "gd": -2,
      "pts": 17
     },
     {
@@ -1173,6 +1173,17 @@
     },
     {
      "pos": 13,
+     "team": "Stuttgart",
+     "crest": "https://crests.football-data.org/10.png",
+     "played": 14,
+     "won": 5,
+     "draw": 2,
+     "lost": 7,
+     "gd": -3,
+     "pts": 17
+    },
+    {
+     "pos": 14,
      "team": "HSV",
      "crest": "https://crests.football-data.org/7.png",
      "played": 14,
@@ -1181,17 +1192,6 @@
      "lost": 7,
      "gd": -15,
      "pts": 17
-    },
-    {
-     "pos": 14,
-     "team": "Hoffenheim",
-     "crest": "https://crests.football-data.org/2.png",
-     "played": 13,
-     "won": 5,
-     "draw": 1,
-     "lost": 7,
-     "gd": -4,
-     "pts": 16
     },
     {
      "pos": 15,
@@ -1208,37 +1208,58 @@
      "pos": 16,
      "team": "Schalke",
      "crest": "https://crests.football-data.org/6.png",
-     "played": 13,
-     "won": 2,
+     "played": 14,
+     "won": 3,
      "draw": 4,
      "lost": 7,
-     "gd": -12,
-     "pts": 10
+     "gd": -11,
+     "pts": 13
     },
     {
      "pos": 17,
      "team": "Union Berlin",
      "crest": "https://crests.football-data.org/28.png",
-     "played": 13,
+     "played": 14,
      "won": 1,
      "draw": 4,
-     "lost": 8,
-     "gd": -21,
+     "lost": 9,
+     "gd": -25,
      "pts": 7
     },
     {
      "pos": 18,
      "team": "M'gladbach",
      "crest": "https://crests.football-data.org/18.png",
-     "played": 13,
+     "played": 14,
      "won": 1,
      "draw": 3,
-     "lost": 9,
-     "gd": -16,
+     "lost": 10,
+     "gd": -17,
      "pts": 6
     }
    ],
    "results": [
+    {
+     "date": "2026-12-20",
+     "home": "Schalke",
+     "away": "M'gladbach",
+     "hs": 2,
+     "as": 1
+    },
+    {
+     "date": "2026-12-20",
+     "home": "Union Berlin",
+     "away": "Hoffenheim",
+     "hs": 1,
+     "as": 5
+    },
+    {
+     "date": "2026-12-20",
+     "home": "Freiburg",
+     "away": "Stuttgart",
+     "hs": 2,
+     "as": 1
+    },
     {
      "date": "2026-12-19",
      "home": "RB Leipzig",
@@ -1272,27 +1293,6 @@
      "home": "Elversberg",
      "away": "HSV",
      "hs": 1,
-     "as": 1
-    },
-    {
-     "date": "2026-12-18",
-     "home": "Bayern",
-     "away": "Bremen",
-     "hs": 2,
-     "as": 0
-    },
-    {
-     "date": "2026-12-13",
-     "home": "Bremen",
-     "away": "Leverkusen",
-     "hs": 0,
-     "as": 3
-    },
-    {
-     "date": "2026-12-13",
-     "home": "Hoffenheim",
-     "away": "Bayern",
-     "hs": 3,
      "as": 1
     }
    ],
@@ -1352,8 +1352,8 @@
      "assists": 4
     },
     {
-     "name": "Felix Kalu Nmecha",
-     "team": "Dortmund",
+     "name": "Yuito Suzuki",
+     "team": "Freiburg",
      "goals": 7,
      "assists": 0
     }
