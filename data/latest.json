@@ -1,5 +1,18 @@
 [
  {
+  "id": "201743d0374f",
+  "title": "Striker, centre-back and left-back - rock bottom Man Utd's January transfer plan",
+  "player": null,
+  "title_ko": null,
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "BBC Sport Football",
+  "url": "https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo?at_medium=RSS&at_campaign=rss",
+  "fee": null,
+  "published": "2026-12-21T14:14:15+00:00"
+ },
+ {
   "id": "e0c3a58e3051",
   "title": "Commission decides Lazio and Monza unable to spend in January transfer window",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://football-italia.net/estupinan-premier-league-blocked-villa-move/",
   "fee": null,
   "published": "2026-12-11T15:08:36+00:00"
- },
- {
-  "id": "a66556d4c8d2",
-  "title": "Agent reveals Gabriel Jesus’ final club after Barcelona, rules out Serie A move",
-  "player": "Gabriel Jesus",
-  "title_ko": "에이전트, 가브리엘 제수스의 바르셀로나 이후 최종 클럽 공개 및 세리에 A 이적 가능성 배제",
-  "league": "LALIGA",
-  "status": "rumor",
-  "lv": 2,
-  "src": "Football Italia",
-  "url": "https://football-italia.net/agent-gabriel-jesus-final-club-serie-a-barca/",
-  "fee": null,
-  "published": "2026-12-11T14:22:47+00:00"
  }
 ]
