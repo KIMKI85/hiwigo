@@ -1,5 +1,18 @@
 [
  {
+  "id": "82122a46bec8",
+  "title": "Tottenham agree €10m deal with Trabzonspor for sale of Richarlison",
+  "player": null,
+  "title_ko": null,
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "Guardian Football",
+  "url": "https://www.theguardian.com/football/2026/dec/21/tottenham-agree-deal-richarlison-trabzonspor",
+  "fee": "€10M",
+  "published": "2026-12-21T11:23:21+00:00"
+ },
+ {
   "id": "c7002c064aad",
   "title": "Chelsea exploring possible re-signing of Sam Kerr from Gotham FC in January",
   "player": "Sam Kerr",
@@ -1285,18 +1298,5 @@
   "url": "https://rmcsport.bfmtv.com/football/clubs/olympique-marseille/tres-tres-bizarre-andy-delort-raconte-son-transfert-avorte-a-l-om-a-cause-des-magouilles-de-longoria_AV-202612100786.html",
   "fee": null,
   "published": "2026-12-10T18:30:00+00:00"
- },
- {
-  "id": "2bec6e1f99e3",
-  "title": "Napoli indicted over alleged false accounting in Osimhen and Manolas deals",
-  "player": null,
-  "title_ko": "나폴리, 오심헨과 마놀라스 영입 관련 회계 부정 혐의로 기소",
-  "league": "SERIEA",
-  "status": "rumor",
-  "lv": 2,
-  "src": "Football Italia",
-  "url": "https://football-italia.net/napoli-indicted-over-alleged-false-accounting/",
-  "fee": null,
-  "published": "2026-12-10T13:36:06+00:00"
  }
 ]
