@@ -3,7 +3,7 @@
   "id": "f3d6b6248663",
   "title": "Mercato: \"Nous n'avons besoin que de personnes qui se consacrent à 100% à notre projet\", De Bruyne sur le départ à Naples",
   "player": null,
-  "title_ko": null,
+  "title_ko": "이적 시장: \"우리는 우리 프로젝트에 100% 헌신하는 사람들만 필요합니다.\" 나폴리 이적에 대한 더 브뤼네의 발언",
   "league": "LIGUE1",
   "status": "rumor",
   "lv": 3,
@@ -24,6 +24,19 @@
   "url": "https://rmcsport.bfmtv.com/football/premier-league/mercato-jules-ahoka-la-pepite-congolaise-deja-dans-le-viseur-des-plus-grands-clubs-de-premier-league_AV-202612210273.html",
   "fee": null,
   "published": "2026-12-21T09:57:39+00:00"
+ },
+ {
+  "id": "9e05e3dcb4e4",
+  "title": "Spurs latest: Trabzonspor agree £10m Richarlison fee",
+  "player": null,
+  "title_ko": "토트넘 최신 소식: 트라브존스포르, 히샤를리송 이적료 1,000만 파운드에 합의",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "Sky Sports Football",
+  "url": "https://www.skysports.com/football/live-blog/12040/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+  "fee": "£10M",
+  "published": "2026-12-21T09:00:00+00:00"
  },
  {
   "id": "eea8dc50661a",
