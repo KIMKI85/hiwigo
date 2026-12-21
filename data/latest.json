@@ -1,5 +1,18 @@
 [
  {
+  "id": "f382d23d386e",
+  "title": "Mercato: Jules Ahoka, la pépite congolaise déjà dans le viseur des plus grands clubs de Premier League",
+  "player": null,
+  "title_ko": "이적 시장: 쥘 아오카, 이미 프리미어리그 빅클럽들의 관심을 받고 있는 콩고의 보석",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "RMC Sport (FR)",
+  "url": "https://rmcsport.bfmtv.com/football/premier-league/mercato-jules-ahoka-la-pepite-congolaise-deja-dans-le-viseur-des-plus-grands-clubs-de-premier-league_AV-202612210273.html",
+  "fee": null,
+  "published": "2026-12-21T09:57:39+00:00"
+ },
+ {
   "id": "eea8dc50661a",
   "title": "Today’s Papers – De Laurentiis’ fury, Milan ready to sign Gila’s replacement",
   "player": "De Laurentiis",
@@ -1285,18 +1298,5 @@
   "url": "https://www.theguardian.com/football/2026/dec/10/unai-emery-hands-aston-villa-major-boost-by-signing-new-contract-to-2031",
   "fee": null,
   "published": "2026-12-10T10:32:00+00:00"
- },
- {
-  "id": "276522f0601f",
-  "title": "DIRECT. Mercato: Arnaud Pouille aurait été averti de son éviction du Stade Rennais",
-  "player": null,
-  "title_ko": "라이브. 이적 시장: 아르노 푸이에, 스타드 렌에서 방출될 것이라는 통보를 받음",
-  "league": "LIGUE1",
-  "status": "rumor",
-  "lv": 3,
-  "src": "RMC Sport (FR)",
-  "url": "https://rmcsport.bfmtv.com/football/transferts/direct-mercato-suivez-en-live-les-infos-et-rumeurs-du-10-decembre-2026_LN-202612100328.html",
-  "fee": null,
-  "published": "2026-12-10T08:49:39+00:00"
  }
 ]
