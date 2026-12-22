@@ -1,5 +1,18 @@
 [
  {
+  "id": "acf36751f082",
+  "title": "Report: Juventus reach decision on Vicario transfer – Costs revealed",
+  "player": null,
+  "title_ko": "보도: 유벤투스, 비카리오 영입에 대한 결정 도달 – 비용 공개",
+  "league": "SERIEA",
+  "status": "rumor",
+  "lv": 2,
+  "src": "Football Italia",
+  "url": "https://football-italia.net/report-juventus-reach-decision-on-vicario/",
+  "fee": null,
+  "published": "2026-12-22T14:43:54+00:00"
+ },
+ {
   "id": "8a18db35abbe",
   "title": "Scotland forward Davidson to join Tottenham",
   "player": "Lauren Davidson",
@@ -1285,18 +1298,5 @@
   "url": "https://www.kicker.de/verstaerkung-fuer-die-abwehr-oermann-deal-nach-wolfsburg-auf-der-zielgeraden-1281348/artikel#omrss",
   "fee": null,
   "published": "2026-12-15T14:59:40+00:00"
- },
- {
-  "id": "bf43fd13b53b",
-  "title": "Two main Serie A candidates emerge for Chiesa’s January move from Liverpool",
-  "player": "Federico Chiesa",
-  "title_ko": "키에사가 1월에 리버풀을 떠나 이적할 가능성이 있는 세리에 A 구단 두 곳이 부상",
-  "league": "SERIEA",
-  "status": "rumor",
-  "lv": 2,
-  "src": "Football Italia",
-  "url": "https://football-italia.net/two-main-serie-a-candidates-chiesa-january/",
-  "fee": null,
-  "published": "2026-12-15T12:04:08+00:00"
  }
 ]
