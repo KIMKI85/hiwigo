@@ -1,5 +1,18 @@
 [
  {
+  "id": "7de8e62f82a1",
+  "title": "Every Premier League club's January transfer plans revealed",
+  "player": null,
+  "title_ko": "모든 프리미어리그 구단의 1월 이적 계획 공개",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "Sky Sports Football",
+  "url": "https://www.skysports.com/football/news/12040/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
+  "fee": null,
+  "published": "2026-12-22T13:51:00+00:00"
+ },
+ {
   "id": "068e56dca005",
   "title": "Richarlison agrees to join Trabzonspor from Tottenham",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://football-italia.net/chelsea-scout-ramon-real-madrid-buy-back-fee/",
   "fee": null,
   "published": "2026-12-15T10:09:04+00:00"
- },
- {
-  "id": "69bc5b6d7bd0",
-  "title": "Transfer Centre LIVE! Nusa, Stones, Man Utd latest ahead of January window",
-  "player": null,
-  "title_ko": "이적 센터 라이브! 1월 이적 시장을 앞둔 누사, 스톤스, 맨유의 최신 소식",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 3,
-  "src": "Sky Sports Football",
-  "url": "https://www.skysports.com/football/live-blog/12040/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-  "fee": null,
-  "published": "2026-12-15T08:25:00+00:00"
  }
 ]
