@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:46:42.000887+00:00",
+ "updated": "2026-12-22T00:47:35.219449+00:00",
  "competitions": {
   "EPL": {
    "name": "프리미어리그",
@@ -72,6 +72,17 @@
     },
     {
      "pos": 7,
+     "team": "Aston Villa",
+     "crest": "https://crests.football-data.org/58.png",
+     "played": 16,
+     "won": 6,
+     "draw": 7,
+     "lost": 3,
+     "gd": 6,
+     "pts": 25
+    },
+    {
+     "pos": 8,
      "team": "Newcastle",
      "crest": "https://crests.football-data.org/67.png",
      "played": 16,
@@ -82,7 +93,7 @@
      "pts": 25
     },
     {
-     "pos": 8,
+     "pos": 9,
      "team": "Hull City",
      "crest": "https://crests.football-data.org/322.png",
      "played": 16,
@@ -93,18 +104,18 @@
      "pts": 24
     },
     {
-     "pos": 9,
+     "pos": 10,
      "team": "Chelsea",
      "crest": "https://crests.football-data.org/61.png",
-     "played": 15,
+     "played": 16,
      "won": 7,
      "draw": 2,
-     "lost": 6,
-     "gd": 3,
+     "lost": 7,
+     "gd": 1,
      "pts": 23
     },
     {
-     "pos": 10,
+     "pos": 11,
      "team": "Bournemouth",
      "crest": "https://crests.football-data.org/bournemouth.png",
      "played": 16,
@@ -113,17 +124,6 @@
      "lost": 5,
      "gd": 0,
      "pts": 23
-    },
-    {
-     "pos": 11,
-     "team": "Aston Villa",
-     "crest": "https://crests.football-data.org/58.png",
-     "played": 15,
-     "won": 5,
-     "draw": 7,
-     "lost": 3,
-     "gd": 4,
-     "pts": 22
     },
     {
      "pos": 12,
@@ -227,6 +227,13 @@
    ],
    "results": [
     {
+     "date": "2026-12-21",
+     "home": "Chelsea",
+     "away": "Aston Villa",
+     "hs": 0,
+     "as": 2
+    },
+    {
      "date": "2026-12-20",
      "home": "Arsenal",
      "away": "Man United",
@@ -274,13 +281,6 @@
      "away": "Hull City",
      "hs": 2,
      "as": 1
-    },
-    {
-     "date": "2026-12-19",
-     "home": "Leeds United",
-     "away": "Fulham",
-     "hs": 3,
-     "as": 0
     }
    ],
    "scorers": [
@@ -309,6 +309,12 @@
      "assists": 3
     },
     {
+     "name": "Alysson",
+     "team": "Aston Villa",
+     "goals": 8,
+     "assists": 0
+    },
+    {
      "name": "Thierno Barry",
      "team": "Everton",
      "goals": 7,
@@ -335,12 +341,6 @@
     {
      "name": "Kai Havertz",
      "team": "Arsenal",
-     "goals": 6,
-     "assists": 1
-    },
-    {
-     "name": "Marcus Tavernier",
-     "team": "Bournemouth",
      "goals": 6,
      "assists": 1
     }
@@ -386,11 +386,11 @@
      "pos": 4,
      "team": "Real Betis",
      "crest": "https://crests.football-data.org/90.png",
-     "played": 16,
+     "played": 17,
      "won": 9,
      "draw": 4,
-     "lost": 3,
-     "gd": 5,
+     "lost": 4,
+     "gd": 4,
      "pts": 31
     },
     {
@@ -406,6 +406,17 @@
     },
     {
      "pos": 6,
+     "team": "Athletic",
+     "crest": "https://crests.football-data.org/77.png",
+     "played": 17,
+     "won": 7,
+     "draw": 6,
+     "lost": 4,
+     "gd": 10,
+     "pts": 27
+    },
+    {
+     "pos": 7,
      "team": "Villarreal",
      "crest": "https://crests.football-data.org/94.png",
      "played": 17,
@@ -416,7 +427,7 @@
      "pts": 27
     },
     {
-     "pos": 7,
+     "pos": 8,
      "team": "Real Sociedad",
      "crest": "https://crests.football-data.org/92.png",
      "played": 18,
@@ -425,17 +436,6 @@
      "lost": 9,
      "gd": -9,
      "pts": 25
-    },
-    {
-     "pos": 8,
-     "team": "Athletic",
-     "crest": "https://crests.football-data.org/77.png",
-     "played": 16,
-     "won": 6,
-     "draw": 6,
-     "lost": 4,
-     "gd": 9,
-     "pts": 24
     },
     {
      "pos": 9,
@@ -572,6 +572,13 @@
    ],
    "results": [
     {
+     "date": "2026-12-21",
+     "home": "Athletic",
+     "away": "Real Betis",
+     "hs": 2,
+     "as": 1
+    },
+    {
      "date": "2026-12-20",
      "home": "Deportivo",
      "away": "Real Madrid",
@@ -619,13 +626,6 @@
      "away": "Villarreal",
      "hs": 1,
      "as": 3
-    },
-    {
-     "date": "2026-12-19",
-     "home": "Valencia",
-     "away": "Espanyol",
-     "hs": 0,
-     "as": 2
     }
    ],
    "scorers": [
@@ -1497,7 +1497,7 @@
     {
      "pos": 13,
      "team": "Le Mans",
-     "crest": "https://upload.wikimedia.org/wikipedia/en/5/57/Le_Mans_FC_logo.svg",
+     "crest": "https://crests.football-data.org/535.png",
      "played": 14,
      "won": 3,
      "draw": 6,
