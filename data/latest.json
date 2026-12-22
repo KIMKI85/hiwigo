@@ -1,5 +1,31 @@
 [
  {
+  "id": "3e2cd41d5300",
+  "title": "Video: Milan target Endrick storms off pitch, fuelling Real Madrid exit speculation",
+  "player": null,
+  "title_ko": "동영상: AC 밀란의 영입 대상인 엔드릭이 그라운드를 박차고 나가면서 레알 마드리드 이적설에 불을 붙였습니다.",
+  "league": "SERIEA",
+  "status": "rumor",
+  "lv": 2,
+  "src": "Football Italia",
+  "url": "https://football-italia.net/video-milan-endrick-off-pitch-real-madrid-exit/",
+  "fee": null,
+  "published": "2026-12-22T09:42:21+00:00"
+ },
+ {
+  "id": "81172555a9e0",
+  "title": "Mercato: l'énorme somme que le Barça devrait débourser pour recruter Haaland",
+  "player": null,
+  "title_ko": "이적 시장: 바르셀로나가 홀란드를 영입하기 위해 지불해야 할 엄청난 금액",
+  "league": "LALIGA",
+  "status": "rumor",
+  "lv": 3,
+  "src": "RMC Sport (FR)",
+  "url": "https://rmcsport.bfmtv.com/football/transferts/mercato-l-enorme-somme-que-le-barca-devrait-debourser-pour-recruter-haaland_AV-202612220265.html",
+  "fee": null,
+  "published": "2026-12-22T09:38:28+00:00"
+ },
+ {
   "id": "17ed29fac352",
   "title": "Juventus and Napoli consider defender swap deal in January",
   "player": "Mathias Olivera",
@@ -1272,31 +1298,5 @@
   "url": "https://rmcsport.bfmtv.com/football/transferts/direct-mercato-suivez-en-live-toutes-les-infos-et-rumeurs-du-14-decembre-2026_LN-202612140130.html",
   "fee": null,
   "published": "2026-12-14T06:18:10+00:00"
- },
- {
-  "id": "e130e9e961c8",
-  "title": "Passage devant la DNCG, éventuels départs, profils recherchés: Genesio en dit plus sur les objectifs du mercato de l'OM",
-  "player": null,
-  "title_ko": "DNCG 심사, 예상되는 이적, 필요한 선수 프로필: 제네시오 감독이 OM의 이적 시장 목표에 대해 더 자세히 이야기합니다",
-  "league": "LIGUE1",
-  "status": "rumor",
-  "lv": 3,
-  "src": "RMC Sport (FR)",
-  "url": "https://rmcsport.bfmtv.com/football/clubs/olympique-marseille/passage-devant-la-dncg-eventuels-departs-profils-recherches-genesio-en-dit-plus-sur-les-objectifs-du-mercato-de-l-om_AV-202612130474.html",
-  "fee": null,
-  "published": "2026-12-13T22:47:13+00:00"
- },
- {
-  "id": "b5164881d01c",
-  "title": "Milan schedule new meeting with Endrick agents ahead of January transfer window",
-  "player": null,
-  "title_ko": "AC 밀란, 1월 이적 시장을 앞두고 엔드릭의 에이전트와 새로운 회동을 계획하다",
-  "league": "SERIEA",
-  "status": "rumor",
-  "lv": 2,
-  "src": "Football Italia",
-  "url": "https://football-italia.net/milan-schedule-new-meeting-with-endrick-agents/",
-  "fee": null,
-  "published": "2026-12-13T19:55:55+00:00"
  }
 ]
