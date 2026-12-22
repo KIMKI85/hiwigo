@@ -1,5 +1,31 @@
 [
  {
+  "id": "8a18db35abbe",
+  "title": "Scotland forward Davidson to join Tottenham",
+  "player": "Lauren Davidson",
+  "title_ko": "스코틀랜드 공격수 데이비드슨, 토트넘 입단",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "BBC Sport Football",
+  "url": "https://www.bbc.co.uk/sport/football/articles/c9333v514ynyo?at_medium=RSS&at_campaign=rss",
+  "fee": null,
+  "published": "2026-12-22T14:43:21+00:00"
+ },
+ {
+  "id": "f3df5ee2b511",
+  "title": "Mercato: le PSG penserait à Kobel pour succéder à Chevalier et concurrencer Safonov",
+  "player": null,
+  "title_ko": "이적 시장: PSG, 슈발리에의 후계자이자 사포노프의 경쟁자로 코벨 영입 고려 중",
+  "league": "LIGUE1",
+  "status": "rumor",
+  "lv": 3,
+  "src": "RMC Sport (FR)",
+  "url": "https://rmcsport.bfmtv.com/football/transferts/mercato-le-psg-penserait-a-kobel-pour-succeder-a-chevalier-et-concurrencer-safonov_AV-202612220445.html",
+  "fee": null,
+  "published": "2026-12-22T14:34:13+00:00"
+ },
+ {
   "id": "7de8e62f82a1",
   "title": "Every Premier League club's January transfer plans revealed",
   "player": null,
