@@ -1,5 +1,18 @@
 [
  {
+  "id": "ce10cb2594b8",
+  "title": "Papers: Espanyol striker Fernandez a leading target for Man Utd in January",
+  "player": null,
+  "title_ko": "기사: 에스파뇰의 스트라이커 페르난데스, 1월 이적 시장에서 맨유의 주요 영입 대상",
+  "league": "LALIGA",
+  "status": "rumor",
+  "lv": 3,
+  "src": "Sky Sports Football",
+  "url": "https://www.skysports.com/football/news/12040/13626922/man-utd-make-espanyol-striker-roberto-fernandez-a-leading-transfer-target-in-january-window-paper-talk",
+  "fee": null,
+  "published": "2026-12-22T22:51:00+00:00"
+ },
+ {
   "id": "4f158a29073f",
   "title": "Man Utd consider move for England striker Toney",
   "player": "Ivan Toney",
@@ -1285,18 +1298,5 @@
   "url": "https://www.skysports.com/football/news/12040/13624416/man-utd-transfer-news-january-window-plans-bruno-fernandes-future-and-potential-outgoings-analysed",
   "fee": null,
   "published": "2026-12-16T11:00:00+00:00"
- },
- {
-  "id": "29853aa075fd",
-  "title": "'It still feels like the beginning' - Timber extends Arsenal deal",
-  "player": "Defender Jurrien Timber",
-  "title_ko": "'아직도 시작 같네요' - 팀버, 아스널과 계약 연장",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 3,
-  "src": "BBC Sport Football",
-  "url": "https://www.bbc.co.uk/sport/football/articles/c3dx1w7djjk2o?at_medium=RSS&at_campaign=rss",
-  "fee": null,
-  "published": "2026-12-16T10:54:17+00:00"
  }
 ]
