@@ -1,5 +1,18 @@
 [
  {
+  "id": "479c04397e40",
+  "title": "Man Utd target Watkins has 'no interest' in Premier League return",
+  "player": "Ollie Watkins",
+  "title_ko": "맨유의 영입 대상인 왓킨스, 프리미어리그 복귀에 '관심 없다'",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "BBC Sport Football",
+  "url": "https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o?at_medium=RSS&at_campaign=rss",
+  "fee": null,
+  "published": "2026-12-22T10:12:36+00:00"
+ },
+ {
   "id": "fe8c131c617e",
   "title": "PSV submit fresh De Bruyne bid as Napoli duo’s future emerges after De Laurentiis outburst",
   "player": "De Bruyne",
@@ -1285,18 +1298,5 @@
   "url": "https://www.skysports.com/football/hull-city-vs-tottenham-hotspur/report/559589",
   "fee": null,
   "published": "2026-12-14T22:00:00+00:00"
- },
- {
-  "id": "467cc9f7509a",
-  "title": "Papers: PSG join race for Arsenal target Nusa",
-  "player": null,
-  "title_ko": "기사: PSG, 아스널의 영입 대상인 누사 영입 경쟁에 합류",
-  "league": "LIGUE1",
-  "status": "rumor",
-  "lv": 3,
-  "src": "Sky Sports Football",
-  "url": "https://www.skysports.com/football/news/12040/13623854/arsenal-transfer-news-psg-join-race-for-gunners-target-rb-leipzig-winger-antonio-nusa-paper-talk",
-  "fee": null,
-  "published": "2026-12-14T17:18:00+00:00"
  }
 ]
