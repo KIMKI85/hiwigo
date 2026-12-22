@@ -1,5 +1,18 @@
 [
  {
+  "id": "17ed29fac352",
+  "title": "Juventus and Napoli consider defender swap deal in January",
+  "player": "Mathias Olivera",
+  "title_ko": "유벤투스와 나폴리, 1월에 수비수 맞교환 거래를 고려 중",
+  "league": "SERIEA",
+  "status": "rumor",
+  "lv": 2,
+  "src": "Football Italia",
+  "url": "https://football-italia.net/juventus-and-napoli-defender-swap-deal-january/",
+  "fee": null,
+  "published": "2026-12-22T09:19:47+00:00"
+ },
+ {
   "id": "049a20cb0337",
   "title": "Today’s Papers – Lazio challenge Inter, potential Juventus-Napoli swap deal",
   "player": "Sport Endrick",
@@ -1285,18 +1298,5 @@
   "url": "https://football-italia.net/milan-schedule-new-meeting-with-endrick-agents/",
   "fee": null,
   "published": "2026-12-13T19:55:55+00:00"
- },
- {
-  "id": "9bcf48219aec",
-  "title": "Sunderland move out of drop zone after lively draw with Forest",
-  "player": null,
-  "title_ko": "선덜랜드, 노팅엄 포레스트와의 치열한 무승부로 강등권 탈출",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 3,
-  "src": "Sky Sports Football",
-  "url": "https://www.skysports.com/football/sunderland-vs-nottingham-forest/report/559593",
-  "fee": null,
-  "published": "2026-12-13T16:00:00+00:00"
  }
 ]
