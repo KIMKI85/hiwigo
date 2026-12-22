@@ -1,5 +1,18 @@
 [
  {
+  "id": "73607f7d6934",
+  "title": "Hoffenheims Moerstedt vor Leihe zu Hertha",
+  "player": null,
+  "title_ko": "호펜하임의 모어슈테트, 헤르타로 임대 이적",
+  "league": "BUND",
+  "status": "rumor",
+  "lv": 3,
+  "src": "kicker Fussball (DE)",
+  "url": "https://www.kicker.de/hoffenheims-moerstedt-vor-leihe-zu-hertha-1283586/artikel#omrss",
+  "fee": null,
+  "published": "2026-12-22T12:16:35+00:00"
+ },
+ {
   "id": "479c04397e40",
   "title": "Man Utd target Watkins has 'no interest' in Premier League return",
   "player": "Ollie Watkins",
@@ -1285,18 +1298,5 @@
   "url": "https://www.skysports.com/watch/video/13623935/hull-city-2-0-spurs-premier-league-highlights",
   "fee": null,
   "published": "2026-12-14T22:09:00+00:00"
- },
- {
-  "id": "4a850c7e4785",
-  "title": "Toothless Tottenham gift Hull win as Tigers move up to sixth",
-  "player": null,
-  "title_ko": "힘없는 토트넘, 헐에게 승리를 선물하며 타이거스가 6위로 올라섬",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 3,
-  "src": "Sky Sports Football",
-  "url": "https://www.skysports.com/football/hull-city-vs-tottenham-hotspur/report/559589",
-  "fee": null,
-  "published": "2026-12-14T22:00:00+00:00"
  }
 ]
