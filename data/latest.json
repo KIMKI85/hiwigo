@@ -1,5 +1,18 @@
 [
  {
+  "id": "a36fc8468c18",
+  "title": "Report Lucca ready for Genoa loan move after Napoli failure",
+  "player": "Lorenzo Lucca",
+  "title_ko": "나폴리 이적 실패 후 제노아 임대 이적을 준비 중인 루카에 대한 보도",
+  "league": "SERIEA",
+  "status": "rumor",
+  "lv": 2,
+  "src": "Football Italia",
+  "url": "https://football-italia.net/report-lucca-ready-for-genoa-loan-napoli/",
+  "fee": null,
+  "published": "2026-12-22T18:48:12+00:00"
+ },
+ {
   "id": "058769c58c1f",
   "title": "Maradona medical team found criminally liable for Napoli legend’s death in 2020",
   "player": "Diego Armando Maradona",
@@ -1285,18 +1298,5 @@
   "url": "https://www.skysports.com/football/news/12040/13624377/arsenals-jurrien-timber-signs-new-contract-as-defender-commits-to-deal-until-2031-with-gunners",
   "fee": null,
   "published": "2026-12-16T10:00:00+00:00"
- },
- {
-  "id": "d0fd4ac13f0e",
-  "title": "Chivu jokes about Inter transfers: ‘I should send a WhatsApp message’",
-  "player": "Cristian Chivu",
-  "title_ko": "키부, 인터밀란 이적에 대해 농담: '왓츠앱 메시지를 보내야겠어요'",
-  "league": "SERIEA",
-  "status": "rumor",
-  "lv": 2,
-  "src": "Football Italia",
-  "url": "https://football-italia.net/chivu-jokes-inter-transfers-send-whatsapp-text/",
-  "fee": null,
-  "published": "2026-12-16T09:41:06+00:00"
  }
 ]
