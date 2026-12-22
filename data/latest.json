@@ -1,5 +1,18 @@
 [
  {
+  "id": "72ab7f5139d2",
+  "title": "Club legend Kerr returns to sign for Chelsea",
+  "player": "Sam Kerr",
+  "title_ko": "클럽의 전설 커가 첼시와 계약을 맺고 복귀합니다",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "Sky Sports Football",
+  "url": "https://www.skysports.com/football/news/12040/13626862/sam-kerr-chelseas-joint-record-womens-goalscorer-rejoins-on-three-and-a-half-year-deal",
+  "fee": null,
+  "published": "2026-12-22T16:30:00+00:00"
+ },
+ {
   "id": "c43346c662a7",
   "title": "Man Utd consider Toney move as January striker search intensifies",
   "player": "Ivan Toney",
@@ -1285,18 +1298,5 @@
   "url": "https://www.skysports.com/football/news/12040/13624147/man-utd-transfer-news-middlesbrough-striker-will-lankshear-monitored-ahead-of-70m-january-move-paper-talk",
   "fee": "£70M",
   "published": "2026-12-15T16:13:00+00:00"
- },
- {
-  "id": "eca49ff981d2",
-  "title": "Ekitiké’s Liverpool return delayed as Iraola rules out January stopgap signing",
-  "player": "Van Dijk",
-  "title_ko": "이라올라 감독이 1월 임시 영입을 배제하면서 에키티케의 리버풀 복귀가 지연됨",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 3,
-  "src": "Guardian Football",
-  "url": "https://www.theguardian.com/football/2026/dec/15/hugo-ekitike-achilles-injury-rehab-liverpool-andoni-iraola",
-  "fee": null,
-  "published": "2026-12-15T15:03:39+00:00"
  }
 ]
