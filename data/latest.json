@@ -1,5 +1,18 @@
 [
  {
+  "id": "2538761d67bb",
+  "title": "Roma eye Tottenham and Man Utd defenders as Chelsea attacker remains top target",
+  "player": "Il Corriere",
+  "title_ko": "첼시 공격수가 여전히 최우선 영입 대상인 가운데, AS로마가 토트넘과 맨유의 수비수를 주시하고 있습니다.",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 2,
+  "src": "Football Italia",
+  "url": "https://football-italia.net/roma-tottenham-man-utd-chelsea-top-target/",
+  "fee": null,
+  "published": "2026-12-22T12:40:26+00:00"
+ },
+ {
   "id": "73607f7d6934",
   "title": "Hoffenheims Moerstedt vor Leihe zu Hertha",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://football-italia.net/report-oosterwolde-juventus-failed-roma-move/",
   "fee": null,
   "published": "2026-12-14T22:51:17+00:00"
- },
- {
-  "id": "ac95be37148d",
-  "title": "Hull move sixth with big win over wasteful Spurs",
-  "player": null,
-  "title_ko": "헐시티, 낭비가 심한 토트넘을 상대로 대승을 거두며 6위로 올라서다",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 3,
-  "src": "Sky Sports Football",
-  "url": "https://www.skysports.com/watch/video/13623935/hull-city-2-0-spurs-premier-league-highlights",
-  "fee": null,
-  "published": "2026-12-14T22:09:00+00:00"
  }
 ]
