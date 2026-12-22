@@ -1,5 +1,18 @@
 [
  {
+  "id": "4f64b93ced8b",
+  "title": "Report André ready for Napoli, while Rao recalled from Pisa loan",
+  "player": null,
+  "title_ko": "안드레, 나폴리전 출전 준비 완료. 라오, 피사 임대에서 복귀",
+  "league": "SERIEA",
+  "status": "rumor",
+  "lv": 2,
+  "src": "Football Italia",
+  "url": "https://football-italia.net/report-andre-ready-for-napoli-rao-recalled/",
+  "fee": null,
+  "published": "2026-12-22T17:42:25+00:00"
+ },
+ {
   "id": "3164a31c09cc",
   "title": "Winterwechsel für Top-Torjäger Otto? Berater \"meldet sich nur, wenn ernsthaftes Interesse da ist\"",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://www.skysports.com/football/live-blog/12040/13375102/sunderland-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
   "fee": null,
   "published": "2026-12-15T22:00:00+00:00"
- },
- {
-  "id": "f4932a00d34b",
-  "title": "'What a goal!' - Cherki scores stunner to move Man City out of sight",
-  "player": "Rayan Cherki",
-  "title_ko": "'멋진 골!' - 셰르키, 놀라운 골로 맨시티를 따돌리다",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 3,
-  "src": "Sky Sports Football",
-  "url": "https://www.skysports.com/watch/video/13624230/rayan-cherki-scores-stunner-to-move-man-city-out-of-sight",
-  "fee": null,
-  "published": "2026-12-15T21:17:00+00:00"
  }
 ]
