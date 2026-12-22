@@ -1,5 +1,18 @@
 [
  {
+  "id": "b8b2efeec209",
+  "title": "Sam Kerr rejoins Chelsea from Gotham FC in shock transfer deal",
+  "player": "Sam Kerr",
+  "title_ko": "샘 커, 고담 FC에서 첼시로 이적하며 깜짝 이적 계약 체결",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "Guardian Football",
+  "url": "https://www.theguardian.com/football/2026/dec/22/sam-kerr-rejoins-chelsea-from-gotham-fc-in-shock-transfer-deal",
+  "fee": null,
+  "published": "2026-12-22T16:32:04+00:00"
+ },
+ {
   "id": "72ab7f5139d2",
   "title": "Club legend Kerr returns to sign for Chelsea",
   "player": "Sam Kerr",
@@ -1285,18 +1298,5 @@
   "url": "https://www.skysports.com/football/live-blog/12040/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
   "fee": null,
   "published": "2026-12-15T21:00:00+00:00"
- },
- {
-  "id": "c4597c2d07d1",
-  "title": "Papers: Man Utd ponder £70m move for Championship striker",
-  "player": null,
-  "title_ko": "기사: 맨유, 챔피언십 스트라이커 영입을 위해 7천만 파운드 지출 고려",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 3,
-  "src": "Sky Sports Football",
-  "url": "https://www.skysports.com/football/news/12040/13624147/man-utd-transfer-news-middlesbrough-striker-will-lankshear-monitored-ahead-of-70m-january-move-paper-talk",
-  "fee": "£70M",
-  "published": "2026-12-15T16:13:00+00:00"
  }
 ]
