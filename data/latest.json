@@ -1,5 +1,18 @@
 [
  {
+  "id": "068e56dca005",
+  "title": "Richarlison agrees to join Trabzonspor from Tottenham",
+  "player": null,
+  "title_ko": "히샤를리송, 토트넘에서 트라브존스포르로 이적에 동의",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "BBC Sport Football",
+  "url": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o?at_medium=RSS&at_campaign=rss",
+  "fee": null,
+  "published": "2026-12-22T13:27:14+00:00"
+ },
+ {
   "id": "2538761d67bb",
   "title": "Roma eye Tottenham and Man Utd defenders as Chelsea attacker remains top target",
   "player": "Il Corriere",
@@ -1285,18 +1298,5 @@
   "url": "https://www.skysports.com/football/live-blog/12040/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
   "fee": null,
   "published": "2026-12-15T08:25:00+00:00"
- },
- {
-  "id": "819a58f3357c",
-  "title": "Report Oosterwolde targeted by Juventus after failed Roma move",
-  "player": "Jayden Oosterwolde",
-  "title_ko": "유벤투스가 로마 이적 실패 후 오스터볼더 영입을 노린다는 보도",
-  "league": "SERIEA",
-  "status": "rumor",
-  "lv": 2,
-  "src": "Football Italia",
-  "url": "https://football-italia.net/report-oosterwolde-juventus-failed-roma-move/",
-  "fee": null,
-  "published": "2026-12-14T22:51:17+00:00"
  }
 ]
