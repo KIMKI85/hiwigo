@@ -1,5 +1,18 @@
 [
  {
+  "id": "cd4495fa378a",
+  "title": "Thuram, Hojbjerg, Osimhen... Quelles sont les rumeurs du mercato de ce 23 décembre ?",
+  "player": null,
+  "title_ko": "튀랑, 호이비에르, 오심헨... 12월 23일 이적 시장의 소문은 무엇인가요?",
+  "league": "LIGUE1",
+  "status": "rumor",
+  "lv": 3,
+  "src": "RMC Sport (FR)",
+  "url": "https://rmcsport.bfmtv.com/football/transferts/video-thuram-hojbjerg-osimhen-quelles-sont-les-rumeurs-du-mercato-de-ce-23-decembre_VN-202612230370.html",
+  "fee": null,
+  "published": "2026-12-23T12:10:43+00:00"
+ },
+ {
   "id": "5c5495db9a26",
   "title": "Malen could become Roma’s highest-paid player with new contract to fend off Man United",
   "player": "Donyell Malen",
@@ -1285,18 +1298,5 @@
   "url": "https://football-italia.net/report-napoli-secure-thorstvedt-could-january/",
   "fee": null,
   "published": "2026-12-16T14:19:26+00:00"
- },
- {
-  "id": "c3bc4b747995",
-  "title": "Strasbourg : \"Nous n'avions pas d'autre choix\", Weir justifie le mercato animé du Racing",
-  "player": null,
-  "title_ko": "스트라스부르: \"우리에게는 다른 선택지가 없었습니다.\" 바이어(Weir)가 스트라스부르의 활발한 이적 시장 활동을 설명하다",
-  "league": "LIGUE1",
-  "status": "rumor",
-  "lv": 3,
-  "src": "RMC Sport (FR)",
-  "url": "https://rmcsport.bfmtv.com/football/ligue-1/video-strasbourg-nous-n-avions-pas-d-autre-choix-weir-justifie-le-mercato-anime-du-racing_VN-202612160517.html",
-  "fee": null,
-  "published": "2026-12-16T14:14:26+00:00"
  }
 ]
