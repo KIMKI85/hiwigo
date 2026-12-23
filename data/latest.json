@@ -1,5 +1,18 @@
 [
  {
+  "id": "98d5cdc12fb5",
+  "title": "Abraham has Frosinone medical in €4m deal, as Bologna ready to recall Raimondo",
+  "player": "Paulos Abraham",
+  "title_ko": "아브라함, 400만 유로 이적을 앞두고 프로시노네 메디컬 테스트 진행. 볼로냐는 라이몬도를 복귀시킬 준비 완료",
+  "league": "SERIEA",
+  "status": "rumor",
+  "lv": 2,
+  "src": "Football Italia",
+  "url": "https://football-italia.net/abraham-frosinone-medical-4m-raimondo-bologna/",
+  "fee": "€4M",
+  "published": "2026-12-23T15:27:45+00:00"
+ },
+ {
   "id": "cd4495fa378a",
   "title": "Thuram, Hojbjerg, Osimhen... Quelles sont les rumeurs du mercato de ce 23 décembre ?",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://www.skysports.com/football/news/12040/13624476/man-utd-transfer-news-lewis-hall-and-antonee-robinson-among-january-targets-but-not-florin-balogun",
   "fee": null,
   "published": "2026-12-16T14:45:00+00:00"
- },
- {
-  "id": "484bb3a3cdca",
-  "title": "Report: Napoli secure Thorstvedt but could bring transfer forward to January",
-  "player": "Kristian Thorstvedt",
-  "title_ko": "보도: 나폴리, 토르스베트 영입을 확정했지만 1월로 이적 시기를 앞당길 수 있음",
-  "league": "SERIEA",
-  "status": "rumor",
-  "lv": 2,
-  "src": "Football Italia",
-  "url": "https://football-italia.net/report-napoli-secure-thorstvedt-could-january/",
-  "fee": null,
-  "published": "2026-12-16T14:19:26+00:00"
  }
 ]
