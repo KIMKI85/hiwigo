@@ -1,5 +1,18 @@
 [
  {
+  "id": "780d0ce0fb7b",
+  "title": "Premier League clubs want Thuram, but Inter discussing new contract",
+  "player": "Sky Sports",
+  "title_ko": "프리미어리그 구단들이 튀랑을 원하지만, 인터밀란은 새로운 계약을 논의 중입니다.",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 2,
+  "src": "Football Italia",
+  "url": "https://football-italia.net/premier-league-clubs-want-thuram-inter-deal/",
+  "fee": null,
+  "published": "2026-12-23T17:06:59+00:00"
+ },
+ {
   "id": "98d5cdc12fb5",
   "title": "Abraham has Frosinone medical in €4m deal, as Bologna ready to recall Raimondo",
   "player": "Paulos Abraham",
@@ -1285,18 +1298,5 @@
   "url": "https://www.skysports.com/football/news/12040/13624533/arsenal-women-agree-deal-to-appoint-nick-cushing-as-head-coach",
   "fee": null,
   "published": "2026-12-16T16:41:00+00:00"
- },
- {
-  "id": "39a2d95ebe23",
-  "title": "Großes Leistungsgefälle in der Eintracht-Abwehr: Winter-Transfers als Chance und Verpflichtung",
-  "player": null,
-  "title_ko": "아인트라흐트 수비진의 큰 경기력 격차: 겨울 이적 시장이 기회이자 의무",
-  "league": "SERIEA",
-  "status": "rumor",
-  "lv": 3,
-  "src": "kicker Bundesliga (DE)",
-  "url": "https://www.kicker.de/grosses-leistungsgefaelle-in-der-eintracht-abwehr-winter-transfers-als-chance-und-verpflichtung-1281587/artikel#omrss",
-  "fee": null,
-  "published": "2026-12-16T15:02:46+00:00"
  }
 ]
