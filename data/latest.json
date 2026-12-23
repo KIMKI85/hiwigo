@@ -1,5 +1,18 @@
 [
  {
+  "id": "5273e3c2972f",
+  "title": "Mercato: la Juventus a deux joueurs de l'OM dans le viseur",
+  "player": null,
+  "title_ko": "이적 시장: 유벤투스가 마르세유의 선수 2명을 눈여겨보고 있습니다.",
+  "league": "SERIEA",
+  "status": "rumor",
+  "lv": 3,
+  "src": "RMC Sport (FR)",
+  "url": "https://rmcsport.bfmtv.com/football/transferts/mercato-la-juventus-a-deux-joueurs-de-l-om-dans-le-viseur_AV-202612230160.html",
+  "fee": null,
+  "published": "2026-12-23T07:20:46+00:00"
+ },
+ {
   "id": "ce10cb2594b8",
   "title": "Papers: Espanyol striker Fernandez a leading target for Man Utd in January",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://www.bbc.co.uk/sport/football/articles/ck792pyq3z9po?at_medium=RSS&at_campaign=rss",
   "fee": null,
   "published": "2026-12-16T11:31:58+00:00"
- },
- {
-  "id": "824793f336aa",
-  "title": "Man Utd transfer Q&A: January ins, outs and Fernandes' future analysed",
-  "player": null,
-  "title_ko": "맨유 이적 Q&A: 1월 이적 시장의 영입 및 방출, 그리고 페르난데스의 미래 분석",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 3,
-  "src": "Sky Sports Football",
-  "url": "https://www.skysports.com/football/news/12040/13624416/man-utd-transfer-news-january-window-plans-bruno-fernandes-future-and-potential-outgoings-analysed",
-  "fee": null,
-  "published": "2026-12-16T11:00:00+00:00"
  }
 ]
