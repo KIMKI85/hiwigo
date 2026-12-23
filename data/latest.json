@@ -13,6 +13,19 @@
   "published": "2026-12-23T15:27:45+00:00"
  },
  {
+  "id": "1b5633560302",
+  "title": "Northampton sign son of former Arsenal midfielder Edu",
+  "player": "Luigi Gaspar",
+  "title_ko": "노샘프턴, 전 아스널 미드필더 에두의 아들 영입",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "BBC Sport Football",
+  "url": "https://www.bbc.co.uk/sport/football/articles/cw5yy01nvrp3o?at_medium=RSS&at_campaign=rss",
+  "fee": null,
+  "published": "2026-12-23T15:02:17+00:00"
+ },
+ {
   "id": "cd4495fa378a",
   "title": "Thuram, Hojbjerg, Osimhen... Quelles sont les rumeurs du mercato de ce 23 décembre ?",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://www.kicker.de/grosses-leistungsgefaelle-in-der-eintracht-abwehr-winter-transfers-als-chance-und-verpflichtung-1281587/artikel#omrss",
   "fee": null,
   "published": "2026-12-16T15:02:46+00:00"
- },
- {
-  "id": "2dc0139205c5",
-  "title": "Hall and Robinson among Man Utd January targets but not Balogun",
-  "player": "Lewis Hall",
-  "title_ko": "맨유의 1월 이적 시장 영입 대상에는 홀과 로빈슨이 포함되어 있지만, 발로군은 포함되지 않았습니다.",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 3,
-  "src": "Sky Sports Football",
-  "url": "https://www.skysports.com/football/news/12040/13624476/man-utd-transfer-news-lewis-hall-and-antonee-robinson-among-january-targets-but-not-florin-balogun",
-  "fee": null,
-  "published": "2026-12-16T14:45:00+00:00"
  }
 ]
