@@ -1,9 +1,22 @@
 [
  {
+  "id": "25a5b8b79397",
+  "title": "Scot Prem latest: Gassama signs new long-term Rangers deal",
+  "player": "Scot Prem",
+  "title_ko": "스코틀랜드 프리미어십 최신 소식: 가사마, 레인저스와 새로운 장기 계약 체결",
+  "league": "LIGUE1",
+  "status": "rumor",
+  "lv": 3,
+  "src": "Sky Sports Football",
+  "url": "https://www.skysports.com/football/live-blog/12040/13176154/scottish-premiership-news-transfers-rumours-gossip-and-more",
+  "fee": null,
+  "published": "2026-12-24T10:00:00+00:00"
+ },
+ {
   "id": "618a7502ae80",
   "title": "Olise au Real en 2027, le PSG sur une nouvelle piste en Serie A... Les 10 rumeurs mercato du 24 décembre 2026",
   "player": null,
-  "title_ko": null,
+  "title_ko": "2027년 레알 마드리드로 이적하는 올리세, 세리에 A의 새로운 타깃을 노리는 PSG... 2026년 12월 24일 이적시장 소식 10가지",
   "league": "LIGUE1",
   "status": "rumor",
   "lv": 3,
@@ -16,7 +29,7 @@
   "id": "f61cc86367b9",
   "title": "Fiorentina and Real Madrid weigh up early end to Mastantuono loan",
   "player": "Franco Mastantuono",
-  "title_ko": null,
+  "title_ko": "피오렌티나와 레알 마드리드, 마스탄투오노 임대 조기 종료 검토",
   "league": "LALIGA",
   "status": "rumor",
   "lv": 2,
