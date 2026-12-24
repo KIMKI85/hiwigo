@@ -1,5 +1,18 @@
 [
  {
+  "id": "cef1fa3c5e0e",
+  "title": "Mercato: Pochettino demande des \"guerriers\" pour sauver Manchester United",
+  "player": null,
+  "title_ko": "이적 시장: 포체티노 감독, 맨체스터 유나이티드를 구하기 위해 '전사'를 요청하다",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "RMC Sport (FR)",
+  "url": "https://rmcsport.bfmtv.com/football/transferts/mercato-pochettino-demande-des-guerriers-pour-sauver-manchester-united_AV-202612240396.html",
+  "fee": null,
+  "published": "2026-12-24T14:35:28+00:00"
+ },
+ {
   "id": "19bc51d6f867",
   "title": "Inter target Simakan as Atletico Madrid open door to Le Normand exit",
   "player": "Mohamed Simakan",
@@ -1285,18 +1298,5 @@
   "url": "https://football-italia.net/report-andre-will-join-napoli-from-corinthians/",
   "fee": "€10M",
   "published": "2026-12-17T16:24:47+00:00"
- },
- {
-  "id": "442b0c163e4a",
-  "title": "Report: Manchester United express interest in €40m Provstgaard deal with Lazio",
-  "player": null,
-  "title_ko": "보도: 맨체스터 유나이티드, 라치오와의 4천만 유로 규모의 프로브스트가르드 영입에 관심을 표명",
-  "league": "SERIEA",
-  "status": "rumor",
-  "lv": 2,
-  "src": "Football Italia",
-  "url": "https://football-italia.net/report-man-united-express-interest-provstgaard/",
-  "fee": "€40M",
-  "published": "2026-12-17T12:12:58+00:00"
  }
 ]
