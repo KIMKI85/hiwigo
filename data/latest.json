@@ -1,5 +1,18 @@
 [
  {
+  "id": "4c2532596669",
+  "title": "Atalanta set asking price for Juventus target Bernasconi",
+  "player": "Lorenzo Bernasconi",
+  "title_ko": "아탈란타, 유벤투스의 영입 대상인 베르나스코니의 이적료 책정",
+  "league": "SERIEA",
+  "status": "rumor",
+  "lv": 2,
+  "src": "Football Italia",
+  "url": "https://football-italia.net/atalanta-ask-price-juventus-target-bernasconi/",
+  "fee": null,
+  "published": "2026-12-24T16:00:00+00:00"
+ },
+ {
   "id": "cef1fa3c5e0e",
   "title": "Mercato: Pochettino demande des \"guerriers\" pour sauver Manchester United",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://rmcsport.bfmtv.com/football/transferts/pourquoi-ne-pas-aider-lewandowski-pret-pour-un-retour-au-bayern_AV-202612170721.html",
   "fee": null,
   "published": "2026-12-17T17:12:54+00:00"
- },
- {
-  "id": "b869f3ce559c",
-  "title": "Report André will join Napoli from Corinthians for €10m plus bonus",
-  "player": null,
-  "title_ko": "안드레가 코린티안스를 떠나 1,000만 유로(약 146억 원)에 나폴리로 이적할 것이라는 보도",
-  "league": "SERIEA",
-  "status": "rumor",
-  "lv": 2,
-  "src": "Football Italia",
-  "url": "https://football-italia.net/report-andre-will-join-napoli-from-corinthians/",
-  "fee": "€10M",
-  "published": "2026-12-17T16:24:47+00:00"
  }
 ]
