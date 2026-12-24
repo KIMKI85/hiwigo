@@ -1,5 +1,18 @@
 [
  {
+  "id": "74c87a3c5968",
+  "title": "Mastantuono’s agents to meet Fiorentina as Real Madrid transfer stance revealed",
+  "player": "Franco Mastantuono",
+  "title_ko": "마스탄투오노의 에이전트, 피오렌티나와 회동 예정... 레알 마드리드의 이적 입장이 밝혀지다",
+  "league": "SERIEA",
+  "status": "rumor",
+  "lv": 2,
+  "src": "Football Italia",
+  "url": "https://football-italia.net/mastantuono-agents-fiorentina-madrid-stance/",
+  "fee": null,
+  "published": "2026-12-24T12:00:00+00:00"
+ },
+ {
   "id": "47e9267481bf",
   "title": "\"En 2027 ou 2028\": la prédiction d'un spécialiste allemand du mercato sur l'avenir de Michael Olise loin du Bayern Munich",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://www.skysports.com/football/live-blog/12040/13279298/crystal-palace-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
   "fee": null,
   "published": "2026-12-16T21:40:00+00:00"
- },
- {
-  "id": "cd91042b90f8",
-  "title": "Mercato: \"Luis Enrique l'adore\", pour Rothen, le PSG doit foncer sur Vinicius cet hiver",
-  "player": null,
-  "title_ko": "이적 시장: \"루이스 엔리케가 그를 좋아한다\" 로탱에 따르면, PSG는 올겨울 비니시우스를 영입하기 위해 전력 질주해야 한다고 합니다.",
-  "league": "LIGUE1",
-  "status": "rumor",
-  "lv": 3,
-  "src": "RMC Sport (FR)",
-  "url": "https://rmcsport.bfmtv.com/football/transferts/mercato-luis-enrique-l-adore-pour-rothen-le-psg-doit-foncer-sur-vinicius-cet-hiver_AV-202612160850.html",
-  "fee": null,
-  "published": "2026-12-16T20:55:52+00:00"
  }
 ]
