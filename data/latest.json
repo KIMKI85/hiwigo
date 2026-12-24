@@ -1,5 +1,18 @@
 [
  {
+  "id": "19bc51d6f867",
+  "title": "Inter target Simakan as Atletico Madrid open door to Le Normand exit",
+  "player": "Mohamed Simakan",
+  "title_ko": "아틀레티코 마드리드가 르 노르망의 이적 가능성을 시사하며, 인터밀란이 시마캉을 영입 대상으로 고려",
+  "league": "LALIGA",
+  "status": "rumor",
+  "lv": 2,
+  "src": "Football Italia",
+  "url": "https://football-italia.net/inter-simakan-atletico-madrid-le-normand-2027/",
+  "fee": null,
+  "published": "2026-12-24T14:00:00+00:00"
+ },
+ {
   "id": "0d8800fd7b54",
   "title": "Richarlison departs Spurs to join Trabzonspor in £10m deal",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://football-italia.net/report-man-united-express-interest-provstgaard/",
   "fee": "€40M",
   "published": "2026-12-17T12:12:58+00:00"
- },
- {
-  "id": "861b26637046",
-  "title": "Manchester United target Al-Nassr’s £45m centre-back Mohamed Simakan",
-  "player": "Mohamed Simakan",
-  "title_ko": "맨체스터 유나이티드, 알나스르의 센터백 모하메드 시마캉 영입 목표(이적료 4,500만 파운드)",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 3,
-  "src": "Guardian Football",
-  "url": "https://www.theguardian.com/football/2026/dec/17/manchester-united-target-al-nassr-mohamed-simakan-transfer",
-  "fee": "£45M",
-  "published": "2026-12-17T10:25:31+00:00"
  }
 ]
