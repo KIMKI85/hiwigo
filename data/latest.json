@@ -1,5 +1,31 @@
 [
  {
+  "id": "a55d57441d4d",
+  "title": "Report Inter plot Donnarumma move as Man City exit expected in 2027",
+  "player": "Gianluigi Donnarumma",
+  "title_ko": "인터밀란, 돈나룸마 영입 계획 보도... 맨시티는 2027년 이적 예상",
+  "league": "SERIEA",
+  "status": "rumor",
+  "lv": 2,
+  "src": "Football Italia",
+  "url": "https://football-italia.net/report-inter-donnarumma-man-city-exit-2027/",
+  "fee": null,
+  "published": "2026-12-24T12:36:22+00:00"
+ },
+ {
+  "id": "b913f59d593d",
+  "title": "Olise, Baldé, Camara...Quelles sont les rumeurs du mercato de ce 24 décembre ?",
+  "player": null,
+  "title_ko": "올리세, 발데, 카마라... 12월 24일 이적 시장의 소문은 무엇인가요?",
+  "league": "LIGUE1",
+  "status": "rumor",
+  "lv": 3,
+  "src": "RMC Sport (FR)",
+  "url": "https://rmcsport.bfmtv.com/football/transferts/video-olise-balde-camara-quelles-sont-les-rumeurs-du-mercato-de-ce-24-decembre_VN-202612240345.html",
+  "fee": null,
+  "published": "2026-12-24T12:26:12+00:00"
+ },
+ {
   "id": "74c87a3c5968",
   "title": "Mastantuono’s agents to meet Fiorentina as Real Madrid transfer stance revealed",
   "player": "Franco Mastantuono",
@@ -1272,31 +1298,5 @@
   "url": "https://www.skysports.com/football/news/12040/13624651/xxxx-paper-talk",
   "fee": null,
   "published": "2026-12-16T23:00:00+00:00"
- },
- {
-  "id": "a9d0bacc5d33",
-  "title": "Mercato: \"Nous n'avons pas besoin de lui mais il s'intégrerait parfaitement\", Cubarsi ouvre la porte à un transfert de Haaland au Barça",
-  "player": null,
-  "title_ko": "이적 시장: \"우리는 그가 필요하지 않지만, 그는 완벽하게 적응할 것입니다.\" 쿠바르시, 홀란드의 바르사 이적 가능성에 대해 언급",
-  "league": "LALIGA",
-  "status": "rumor",
-  "lv": 3,
-  "src": "RMC Sport (FR)",
-  "url": "https://rmcsport.bfmtv.com/football/transferts/mercato-nous-n-avons-pas-besoin-de-lui-mais-il-s-integrerait-parfaitement-cubarsi-ouvre-la-porte-a-un-transfert-de-haaland-au-barca_AV-202612160893.html",
-  "fee": null,
-  "published": "2026-12-16T22:08:09+00:00"
- },
- {
-  "id": "f4a62e2706f6",
-  "title": "Palace latest: 'Mateta keen on Man Utd move' but Frank adamant he will stay",
-  "player": null,
-  "title_ko": "팰리스 최신 소식: '마테타, 맨유 이적에 관심'이지만 프랭크 감독은 그가 잔류할 것이라고 단언",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 3,
-  "src": "Sky Sports Football",
-  "url": "https://www.skysports.com/football/live-blog/12040/13279298/crystal-palace-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-  "fee": null,
-  "published": "2026-12-16T21:40:00+00:00"
  }
 ]

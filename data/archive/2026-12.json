@@ -1,5 +1,31 @@
 [
  {
+  "id": "a55d57441d4d",
+  "title": "Report Inter plot Donnarumma move as Man City exit expected in 2027",
+  "player": "Gianluigi Donnarumma",
+  "title_ko": "인터밀란, 돈나룸마 영입 계획 보도... 맨시티는 2027년 이적 예상",
+  "league": "SERIEA",
+  "status": "rumor",
+  "lv": 2,
+  "src": "Football Italia",
+  "url": "https://football-italia.net/report-inter-donnarumma-man-city-exit-2027/",
+  "fee": null,
+  "published": "2026-12-24T12:36:22+00:00"
+ },
+ {
+  "id": "b913f59d593d",
+  "title": "Olise, Baldé, Camara...Quelles sont les rumeurs du mercato de ce 24 décembre ?",
+  "player": null,
+  "title_ko": "올리세, 발데, 카마라... 12월 24일 이적 시장의 소문은 무엇인가요?",
+  "league": "LIGUE1",
+  "status": "rumor",
+  "lv": 3,
+  "src": "RMC Sport (FR)",
+  "url": "https://rmcsport.bfmtv.com/football/transferts/video-olise-balde-camara-quelles-sont-les-rumeurs-du-mercato-de-ce-24-decembre_VN-202612240345.html",
+  "fee": null,
+  "published": "2026-12-24T12:26:12+00:00"
+ },
+ {
   "id": "74c87a3c5968",
   "title": "Mastantuono’s agents to meet Fiorentina as Real Madrid transfer stance revealed",
   "player": "Franco Mastantuono",
