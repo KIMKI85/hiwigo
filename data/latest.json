@@ -1,5 +1,18 @@
 [
  {
+  "id": "ec8c5c917707",
+  "title": "Aston Villa latest: Buendia pens new Villa deal",
+  "player": null,
+  "title_ko": "애스턴 빌라 최신 소식: 부엔디아, 새로운 빌라 계약 체결",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "Sky Sports Football",
+  "url": "https://www.skysports.com/football/live-blog/12040/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+  "fee": null,
+  "published": "2026-12-25T10:03:00+00:00"
+ },
+ {
   "id": "9539878a5ebd",
   "title": "The Christmas transfer gifts needed in Serie A’s title and European races",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://www.theguardian.com/football/2026/dec/17/rb-leipzig-ready-block-january-move-arsenal-antonio-nusa",
   "fee": null,
   "published": "2026-12-17T20:14:44+00:00"
- },
- {
-  "id": "cf53ae82a218",
-  "title": "Mercato: \"Je m’occuperai de vous\", Osimhen s'en prend aux journalistes",
-  "player": null,
-  "title_ko": "이적 시장: \"제가 알아서 할게요.\" 오심헨, 기자들에게 불만을 토로하다",
-  "league": "LIGUE1",
-  "status": "rumor",
-  "lv": 3,
-  "src": "RMC Sport (FR)",
-  "url": "https://rmcsport.bfmtv.com/football/transferts/mercato-je-m-occuperai-de-vous-osimhen-s-en-prend-aux-journalistes_AN-202612170802.html",
-  "fee": null,
-  "published": "2026-12-17T18:10:02+00:00"
  }
 ]
