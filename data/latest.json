@@ -1,5 +1,18 @@
 [
  {
+  "id": "fc8fcb415d9c",
+  "title": "Serie A stars out of contract in 2027: From Çalhanoğlu to De Bruyne",
+  "player": "De Bruyne",
+  "title_ko": "2027년에 계약이 만료되는 세리에 A 스타: 찰하노을루부터 드 브루인까지",
+  "league": "SERIEA",
+  "status": "rumor",
+  "lv": 2,
+  "src": "Football Italia",
+  "url": "https://football-italia.net/serie-a-stars-out-of-contract-in-2027/",
+  "fee": null,
+  "published": "2026-12-25T19:00:00+00:00"
+ },
+ {
   "id": "0e27514875d5",
   "title": "Papers: Man Utd eye Balogun deal with Palace's Mateta 'very open' to joining",
   "player": "Palace's Mateta",
@@ -1285,18 +1298,5 @@
   "url": "https://www.bbc.co.uk/sport/football/articles/c804www9gqpwo?at_medium=RSS&at_campaign=rss",
   "fee": null,
   "published": "2026-12-18T12:29:26+00:00"
- },
- {
-  "id": "f5587e5640c6",
-  "title": "Mercato: \"Je veux quitter le Real\", la grande annonce d’Endrick",
-  "player": null,
-  "title_ko": "이적 시장: \"레알을 떠나고 싶습니다.\" 엔드릭의 깜짝 발표",
-  "league": "LIGUE1",
-  "status": "rumor",
-  "lv": 3,
-  "src": "RMC Sport (FR)",
-  "url": "https://rmcsport.bfmtv.com/football/transferts/mercato-je-veux-quitter-le-real-la-grande-annonce-d-endrick_AN-202612171063.html",
-  "fee": null,
-  "published": "2026-12-17T22:58:32+00:00"
  }
 ]
