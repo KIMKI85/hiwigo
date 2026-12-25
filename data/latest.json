@@ -1,5 +1,18 @@
 [
  {
+  "id": "9539878a5ebd",
+  "title": "The Christmas transfer gifts needed in Serie A’s title and European races",
+  "player": null,
+  "title_ko": "세리에 A 우승 및 유럽 대항전 진출을 위해 필요한 크리스마스 이적 선물",
+  "league": "SERIEA",
+  "status": "rumor",
+  "lv": 2,
+  "src": "Football Italia",
+  "url": "https://football-italia.net/christmas-transfer-gifts-serie-a-title-race/",
+  "fee": null,
+  "published": "2026-12-25T10:00:00+00:00"
+ },
+ {
   "id": "55eb2a49c6e9",
   "title": "Mercato: Arsenal pourrait revenir à la charge cet hiver pour Vinicius",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://rmcsport.bfmtv.com/football/transferts/mercato-je-m-occuperai-de-vous-osimhen-s-en-prend-aux-journalistes_AN-202612170802.html",
   "fee": null,
   "published": "2026-12-17T18:10:02+00:00"
- },
- {
-  "id": "02af528e7ab3",
-  "title": "\"Pour moi, j’allais mourir\": l'incroyable destin d'un joueur de Milizac, prêt à défier le PSG un mois après avoir été opéré d'un cancer des testicules",
-  "player": null,
-  "title_ko": "\"나는 죽을 줄 알았다\": 고환암 수술을 받은 지 한 달 만에 PSG에 맞설 준비가 된 밀리자크 선수, 그의 놀라운 운명",
-  "league": "LIGUE1",
-  "status": "rumor",
-  "lv": 3,
-  "src": "RMC Sport (FR)",
-  "url": "https://rmcsport.bfmtv.com/football/coupe-de-france/pour-moi-j-allais-mourir-l-incroyable-destin-d-un-joueur-de-milizac-pret-a-defier-le-psg-un-mois-apres-avoir-ete-opere-d-un-cancer-des-testicules_AV-202612170753.html",
-  "fee": null,
-  "published": "2026-12-17T17:40:08+00:00"
  }
 ]
