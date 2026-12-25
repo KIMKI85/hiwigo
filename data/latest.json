@@ -1,5 +1,18 @@
 [
  {
+  "id": "063c5b1e5a41",
+  "title": "Vinicius, Endrick, Rodrygo...Quelles sont les rumeurs du mercato de ce 25 décembre ?",
+  "player": null,
+  "title_ko": "비니시우스, 엔드릭, 호드리구... 12월 25일 이적 시장 소식은 무엇인가요?",
+  "league": "LIGUE1",
+  "status": "rumor",
+  "lv": 3,
+  "src": "RMC Sport (FR)",
+  "url": "https://rmcsport.bfmtv.com/football/transferts/video-vinicius-endrick-rodrygo-quelles-sont-les-rumeurs-du-mercato-de-ce-25-decembre_VN-202612250214.html",
+  "fee": null,
+  "published": "2026-12-25T13:55:14+00:00"
+ },
+ {
   "id": "2894166e2d95",
   "title": "Arsenal fonce sur Vinicius, Fonseca pioche en Ligue 1, Endrick tient tête au Real... les 10 rumeurs mercato du 25 décembre 2026",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://football-italia.net/milan-target-endrick-want-to-leave-real-madrid/",
   "fee": null,
   "published": "2026-12-17T22:53:43+00:00"
- },
- {
-  "id": "fc3950ac8f62",
-  "title": "Mercato: Leipzig ferme la porte à un départ d'Antonio Nusa, évoqué au PSG",
-  "player": null,
-  "title_ko": "이적 시장: 라이프치히, PSG 이적설이 돌고 있는 안토니오 누사(Antonio Nusa)의 이적 가능성을 일축",
-  "league": "BUND",
-  "status": "rumor",
-  "lv": 3,
-  "src": "RMC Sport (FR)",
-  "url": "https://rmcsport.bfmtv.com/football/transferts/mercato-leipzig-ferme-la-porte-a-un-depart-d-antonio-nusa-evoque-au-psg_AV-202612171040.html",
-  "fee": null,
-  "published": "2026-12-17T21:57:03+00:00"
  }
 ]
