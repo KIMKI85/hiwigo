@@ -1,5 +1,18 @@
 [
  {
+  "id": "2894166e2d95",
+  "title": "Arsenal fonce sur Vinicius, Fonseca pioche en Ligue 1, Endrick tient tête au Real... les 10 rumeurs mercato du 25 décembre 2026",
+  "player": null,
+  "title_ko": "아스널, 비니시우스 영입에 박차를 가하다. 폰세카, 리그 1에서 선수 영입. 엔드릭, 레알에 맞서다... 2026년 12월 25일 이적 시장 소문 10가지",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "RMC Sport (FR)",
+  "url": "https://rmcsport.bfmtv.com/football/transferts/arsenal-fonce-sur-vinicius-fonseca-pioche-en-ligue-1-endrick-tient-tete-au-real-les-10-rumeurs-mercato-du-25-decembre-2026_AV-202612250202.html",
+  "fee": null,
+  "published": "2026-12-25T13:04:21+00:00"
+ },
+ {
   "id": "fad1eacbefbb",
   "title": "Top at Christmas: An encouraging sign for Lazio but not a guaranteed Scudetto",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://rmcsport.bfmtv.com/football/transferts/mercato-leipzig-ferme-la-porte-a-un-depart-d-antonio-nusa-evoque-au-psg_AV-202612171040.html",
   "fee": null,
   "published": "2026-12-17T21:57:03+00:00"
- },
- {
-  "id": "54100bb58431",
-  "title": "Man Utd target defender Simakan - Friday's gossip",
-  "player": "Mohamed Simakan",
-  "title_ko": "맨유, 수비수 시마캉 영입 목표 - 금요일 가십",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 3,
-  "src": "BBC Sport Football",
-  "url": "https://www.bbc.co.uk/sport/football/articles/cm9d77xzz644o?at_medium=RSS&at_campaign=rss",
-  "fee": null,
-  "published": "2026-12-17T21:24:52+00:00"
  }
 ]
