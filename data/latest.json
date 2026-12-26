@@ -1,5 +1,18 @@
 [
  {
+  "id": "7c5220f2a544",
+  "title": "Mercato: Marcus Rashford dans le viseur du Bayern? Manchester United pose ses conditions",
+  "player": null,
+  "title_ko": "이적 시장: 바이에른이 마커스 래시포드를 노리고 있나? 맨체스터 유나이티드가 조건을 제시하다",
+  "league": "BUND",
+  "status": "rumor",
+  "lv": 3,
+  "src": "RMC Sport (FR)",
+  "url": "https://rmcsport.bfmtv.com/football/transferts/mercato-marcus-rashford-dans-le-viseur-du-bayern-manchester-united-pose-ses-conditions_AV-202612260237.html",
+  "fee": null,
+  "published": "2026-12-26T21:04:40+00:00"
+ },
+ {
   "id": "68ed5be5cc7d",
   "title": "Bristol move top of Prem with win over Newcastle",
   "player": "Gallagher Prem",
@@ -1285,18 +1298,5 @@
   "url": "https://football-italia.net/mario-gila-injury-force-milan-january-strategy/",
   "fee": null,
   "published": "2026-12-19T22:56:37+00:00"
- },
- {
-  "id": "90635ca9fa1f",
-  "title": "Papers: Man Utd and Arsenal in race to sign Watkins",
-  "player": null,
-  "title_ko": "기사: 맨유와 아스널, 왓킨스 영입 경쟁",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 3,
-  "src": "Sky Sports Football",
-  "url": "https://www.skysports.com/football/news/12040/13625963/paper-talkman-utd-and-arsenal-transfer-news-premier-league-rivals-in-race-to-sign-ollie-watkins-paper-talk",
-  "fee": null,
-  "published": "2026-12-19T22:30:00+00:00"
  }
 ]
