@@ -1,5 +1,18 @@
 [
  {
+  "id": "8d71ceea9328",
+  "title": "'We are working on it' - Pochettino gives Man Utd January transfer plans update",
+  "player": "Mauricio Pochettino",
+  "title_ko": "'저희는 그 문제를 해결하기 위해 노력하고 있습니다' - 포체티노 감독, 맨유의 1월 이적 시장 계획에 대한 업데이트 발표",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "Sky Sports Football",
+  "url": "https://www.skysports.com/watch/video/13627503/mauricio-pochettino-gives-manchester-united-january-transfer-plans-update-we-are-working-on-it",
+  "fee": null,
+  "published": "2026-12-26T14:18:00+00:00"
+ },
+ {
   "id": "2e105df82b58",
   "title": "Alexander-Arnold linked with Bayern move - Saturday's gossip",
   "player": "Trent Alexander-Arnold",
@@ -1285,18 +1298,5 @@
   "url": "https://www.kicker.de/leihe-mit-luft-nach-oben-alfa-ruprecht-klickt-bei-hertha-noch-nicht-1281728/artikel#omrss",
   "fee": null,
   "published": "2026-12-18T18:14:21+00:00"
- },
- {
-  "id": "46e80b9cfd13",
-  "title": "Curtis' new Rangers deal 'means everything'",
-  "player": "Findlay Curtis",
-  "title_ko": "커티스의 새로운 레인저스 계약은 '모든 것을 의미합니다'",
-  "league": "LIGUE1",
-  "status": "rumor",
-  "lv": 3,
-  "src": "BBC Sport Football",
-  "url": "https://www.bbc.co.uk/sport/football/articles/cq3dgdvd9002o?at_medium=RSS&at_campaign=rss",
-  "fee": null,
-  "published": "2026-12-18T17:13:49+00:00"
  }
 ]
