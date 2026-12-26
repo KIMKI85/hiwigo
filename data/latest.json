@@ -1,5 +1,18 @@
 [
  {
+  "id": "796bcb83e94f",
+  "title": "Boxing Day buildup, Roberto Fernández hints at Premier League move – matchday live",
+  "player": "Roberto Fernández",
+  "title_ko": "박싱 데이 준비, 로베르토 페르난데스가 프리미어리그 이적을 암시 – 경기 당일 라이브",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "Guardian Football",
+  "url": "https://www.theguardian.com/football/live/2026/dec/26/boxing-day-buildup-to-premier-league-championship-and-more-matchday-live",
+  "fee": null,
+  "published": "2026-12-26T09:52:27+00:00"
+ },
+ {
   "id": "fc8fcb415d9c",
   "title": "Serie A stars out of contract in 2027: From Çalhanoğlu to De Bruyne",
   "player": "De Bruyne",
@@ -1285,18 +1298,5 @@
   "url": "https://www.skysports.com/football/live-blog/12040/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
   "fee": null,
   "published": "2026-12-18T13:55:00+00:00"
- },
- {
-  "id": "7da2b7639ecf",
-  "title": "Players will be happy to join Man City - Maresca",
-  "player": "Enzo Maresca",
-  "title_ko": "선수들은 맨체스터 시티에 합류하게 되어 기뻐할 것입니다 - 마레스카",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 3,
-  "src": "BBC Sport Football",
-  "url": "https://www.bbc.co.uk/sport/football/articles/c804www9gqpwo?at_medium=RSS&at_campaign=rss",
-  "fee": null,
-  "published": "2026-12-18T12:29:26+00:00"
  }
 ]
