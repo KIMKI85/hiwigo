@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T13:26:32.798507+00:00",
+ "updated": "2026-12-26T22:02:31.469887+00:00",
  "competitions": {
   "EPL": {
    "name": "프리미어리그",
@@ -19,34 +19,34 @@
      "pos": 2,
      "team": "Man City",
      "crest": "https://crests.football-data.org/65.png",
-     "played": 16,
-     "won": 9,
+     "played": 17,
+     "won": 10,
      "draw": 4,
      "lost": 3,
-     "gd": 11,
-     "pts": 31
+     "gd": 12,
+     "pts": 34
     },
     {
      "pos": 3,
      "team": "Brighton Hove",
      "crest": "https://crests.football-data.org/397.png",
-     "played": 16,
-     "won": 9,
+     "played": 17,
+     "won": 10,
      "draw": 3,
      "lost": 4,
-     "gd": 21,
-     "pts": 30
+     "gd": 25,
+     "pts": 33
     },
     {
      "pos": 4,
      "team": "Liverpool",
      "crest": "https://crests.football-data.org/64.png",
-     "played": 16,
+     "played": 17,
      "won": 8,
-     "draw": 5,
+     "draw": 6,
      "lost": 3,
      "gd": 7,
-     "pts": 29
+     "pts": 30
     },
     {
      "pos": 5,
@@ -74,34 +74,34 @@
      "pos": 7,
      "team": "Brentford",
      "crest": "https://crests.football-data.org/402.png",
-     "played": 16,
+     "played": 17,
      "won": 6,
-     "draw": 7,
+     "draw": 8,
      "lost": 3,
      "gd": 12,
-     "pts": 25
+     "pts": 26
     },
     {
      "pos": 8,
-     "team": "Newcastle",
-     "crest": "https://crests.football-data.org/67.png",
-     "played": 16,
-     "won": 7,
-     "draw": 4,
-     "lost": 5,
-     "gd": 4,
+     "team": "Hull City",
+     "crest": "https://crests.football-data.org/322.png",
+     "played": 17,
+     "won": 6,
+     "draw": 7,
+     "lost": 4,
+     "gd": 6,
      "pts": 25
     },
     {
      "pos": 9,
-     "team": "Hull City",
-     "crest": "https://crests.football-data.org/322.png",
-     "played": 16,
-     "won": 6,
-     "draw": 6,
-     "lost": 4,
-     "gd": 6,
-     "pts": 24
+     "team": "Newcastle",
+     "crest": "https://crests.football-data.org/67.png",
+     "played": 17,
+     "won": 7,
+     "draw": 4,
+     "lost": 6,
+     "gd": 3,
+     "pts": 25
     },
     {
      "pos": 10,
@@ -116,25 +116,25 @@
     },
     {
      "pos": 11,
-     "team": "Bournemouth",
-     "crest": "https://crests.football-data.org/bournemouth.png",
-     "played": 16,
+     "team": "Tottenham",
+     "crest": "https://crests.football-data.org/73.png",
+     "played": 17,
      "won": 6,
      "draw": 5,
-     "lost": 5,
-     "gd": 0,
+     "lost": 6,
+     "gd": 1,
      "pts": 23
     },
     {
      "pos": 12,
-     "team": "Tottenham",
-     "crest": "https://crests.football-data.org/73.png",
-     "played": 16,
-     "won": 5,
+     "team": "Bournemouth",
+     "crest": "https://crests.football-data.org/bournemouth.png",
+     "played": 17,
+     "won": 6,
      "draw": 5,
      "lost": 6,
-     "gd": 0,
-     "pts": 20
+     "gd": -1,
+     "pts": 23
     },
     {
      "pos": 13,
@@ -151,15 +151,26 @@
      "pos": 14,
      "team": "Everton",
      "crest": "https://crests.football-data.org/62.png",
-     "played": 16,
+     "played": 17,
      "won": 4,
      "draw": 6,
-     "lost": 6,
-     "gd": -5,
+     "lost": 7,
+     "gd": -7,
      "pts": 18
     },
     {
      "pos": 15,
+     "team": "Sunderland",
+     "crest": "https://crests.football-data.org/71.png",
+     "played": 17,
+     "won": 4,
+     "draw": 5,
+     "lost": 8,
+     "gd": -9,
+     "pts": 17
+    },
+    {
+     "pos": 16,
      "team": "Coventry City",
      "crest": "https://crests.football-data.org/1076.png",
      "played": 16,
@@ -170,29 +181,29 @@
      "pts": 16
     },
     {
-     "pos": 16,
-     "team": "Sunderland",
-     "crest": "https://crests.football-data.org/71.png",
-     "played": 16,
-     "won": 3,
-     "draw": 5,
-     "lost": 8,
-     "gd": -11,
-     "pts": 14
-    },
-    {
      "pos": 17,
      "team": "Fulham",
      "crest": "https://crests.football-data.org/63.png",
-     "played": 16,
+     "played": 17,
      "won": 2,
      "draw": 7,
-     "lost": 7,
-     "gd": -8,
+     "lost": 8,
+     "gd": -12,
      "pts": 13
     },
     {
      "pos": 18,
+     "team": "Ipswich Town",
+     "crest": "https://crests.football-data.org/349.png",
+     "played": 17,
+     "won": 3,
+     "draw": 4,
+     "lost": 10,
+     "gd": -17,
+     "pts": 13
+    },
+    {
+     "pos": 19,
      "team": "Crystal Palace",
      "crest": "https://crests.football-data.org/354.png",
      "played": 16,
@@ -200,17 +211,6 @@
      "draw": 3,
      "lost": 10,
      "gd": -16,
-     "pts": 12
-    },
-    {
-     "pos": 19,
-     "team": "Ipswich Town",
-     "crest": "https://crests.football-data.org/349.png",
-     "played": 16,
-     "won": 3,
-     "draw": 3,
-     "lost": 10,
-     "gd": -17,
      "pts": 12
     },
     {
@@ -287,8 +287,8 @@
     {
      "name": "Erling Haaland",
      "team": "Man City",
-     "goals": 15,
-     "assists": 0
+     "goals": 16,
+     "assists": 1
     },
     {
      "name": "Nicolas Jackson",
