@@ -1,5 +1,18 @@
 [
  {
+  "id": "6f48255d0c80",
+  "title": "Ipswich show signs of life in draw with Brentford",
+  "player": "Sone Aluko",
+  "title_ko": "입스위치, 브렌트퍼드와의 경기에서 무승부를 거두며 생명력의 징후를 보임",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "Sky Sports Football",
+  "url": "https://www.skysports.com/football/ipswich-town-vs-brentford/report/559610",
+  "fee": null,
+  "published": "2026-12-26T17:05:00+00:00"
+ },
+ {
   "id": "8cfbdebb86e9",
   "title": "Vinicius, Olise, Mateta… les 5 infos mercato du 26 décembre",
   "player": null,
@@ -42,7 +55,7 @@
   "id": "d55cee07cd47",
   "title": "Brighton taking Fulham apart to move second LIVE!",
   "player": null,
-  "title_ko": null,
+  "title_ko": "브라이턴이 풀럼을 압도하며 2위로 올라섭니다. 라이브 중계!",
   "league": "EPL",
   "status": "rumor",
   "lv": 3,
@@ -1285,18 +1298,5 @@
   "url": "https://football-italia.net/napoli-leave-out-rrahmani-de-bruyne-and-lucca/",
   "fee": null,
   "published": "2026-12-19T16:54:25+00:00"
- },
- {
-  "id": "370006cf64f3",
-  "title": "Report Endrick agreed personal terms with Milan, but Real Madrid resist €80m offer",
-  "player": null,
-  "title_ko": "엔드릭이 밀란과 개인 협상을 마쳤지만, 레알 마드리드가 8천만 유로의 제안을 거절했다는 보도",
-  "league": "LALIGA",
-  "status": "nego",
-  "lv": 3,
-  "src": "Football Italia",
-  "url": "https://football-italia.net/report-endrick-personal-term-milan-real-madrid/",
-  "fee": "€80M",
-  "published": "2026-12-19T16:19:34+00:00"
  }
 ]

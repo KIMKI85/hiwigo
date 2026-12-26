@@ -1,5 +1,18 @@
 [
  {
+  "id": "6f48255d0c80",
+  "title": "Ipswich show signs of life in draw with Brentford",
+  "player": "Sone Aluko",
+  "title_ko": "입스위치, 브렌트퍼드와의 경기에서 무승부를 거두며 생명력의 징후를 보임",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "Sky Sports Football",
+  "url": "https://www.skysports.com/football/ipswich-town-vs-brentford/report/559610",
+  "fee": null,
+  "published": "2026-12-26T17:05:00+00:00"
+ },
+ {
   "id": "8cfbdebb86e9",
   "title": "Vinicius, Olise, Mateta… les 5 infos mercato du 26 décembre",
   "player": null,
@@ -42,7 +55,7 @@
   "id": "d55cee07cd47",
   "title": "Brighton taking Fulham apart to move second LIVE!",
   "player": null,
-  "title_ko": null,
+  "title_ko": "브라이턴이 풀럼을 압도하며 2위로 올라섭니다. 라이브 중계!",
   "league": "EPL",
   "status": "rumor",
   "lv": 3,
