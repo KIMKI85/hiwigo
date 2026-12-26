@@ -1,5 +1,18 @@
 [
  {
+  "id": "8cfbdebb86e9",
+  "title": "Vinicius, Olise, Mateta… les 5 infos mercato du 26 décembre",
+  "player": null,
+  "title_ko": "비니시우스, 올리세, 마테타… 12월 26일 이적 시장 소식 5가지",
+  "league": "LIGUE1",
+  "status": "rumor",
+  "lv": 3,
+  "src": "RMC Sport (FR)",
+  "url": "https://rmcsport.bfmtv.com/football/transferts/video-vinicius-olise-mateta-les-5-infos-mercato-du-26-decembre_VN-202612260180.html",
+  "fee": null,
+  "published": "2026-12-26T16:08:02+00:00"
+ },
+ {
   "id": "cc09cc18350a",
   "title": "Pochettino wants Man Utd players to ignore transfer rumours",
   "player": "Mauricio Pochettino",
@@ -1285,18 +1298,5 @@
   "url": "https://football-italia.net/mourinho-endrick-transfer-hint-2-pics-milan/",
   "fee": null,
   "published": "2026-12-19T09:02:00+00:00"
- },
- {
-  "id": "cfd11b22d2b9",
-  "title": "Papers: Man Utd expected to bank seven-figure transfer fee for JJ Gabriel",
-  "player": null,
-  "title_ko": "기사: 맨유, JJ 가브리엘 이적료로 7자리 수의 금액을 기대",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 3,
-  "src": "Sky Sports Football",
-  "url": "https://www.skysports.com/football/news/12040/13625513/man-utd-transfer-news-united-expected-to-bank-seven-figure-transfer-fee-for-jj-gabriel-from-real-madrid",
-  "fee": null,
-  "published": "2026-12-18T23:18:00+00:00"
  }
 ]
