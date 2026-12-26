@@ -1,5 +1,31 @@
 [
  {
+  "id": "68ed5be5cc7d",
+  "title": "Bristol move top of Prem with win over Newcastle",
+  "player": "Gallagher Prem",
+  "title_ko": null,
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "Sky Sports Football",
+  "url": "https://www.skysports.com/rugby-union/bristol-vs-newcastle/report/113866",
+  "fee": null,
+  "published": "2026-12-26T19:40:00+00:00"
+ },
+ {
+  "id": "8c811db1084a",
+  "title": "Ruthless Rangers move four clear in Scottish Premiership title race",
+  "player": "Ruthless Rangers",
+  "title_ko": null,
+  "league": "LIGUE1",
+  "status": "rumor",
+  "lv": 3,
+  "src": "Sky Sports Football",
+  "url": "https://www.skysports.com/football/kilmarnock-vs-rangers/report/558451",
+  "fee": null,
+  "published": "2026-12-26T19:25:00+00:00"
+ },
+ {
   "id": "1c37ff7647f5",
   "title": "La meilleure recrue de Premier League? Les belles stats de Manzambi, meilleur passeur du championnat avec Aston Villa",
   "player": null,
@@ -1272,31 +1298,5 @@
   "url": "https://www.skysports.com/football/news/12040/13625963/paper-talkman-utd-and-arsenal-transfer-news-premier-league-rivals-in-race-to-sign-ollie-watkins-paper-talk",
   "fee": null,
   "published": "2026-12-19T22:30:00+00:00"
- },
- {
-  "id": "18a53a56aef7",
-  "title": "Fenerbahçe make first move for Arsenal defender on Inter’s Christmas list",
-  "player": "Cristhian Mosquera",
-  "title_ko": "페네르바체가 인터밀란의 크리스마스 위시리스트에 있는 아스널 수비수에 대한 첫 번째 영입 시도를 했습니다.",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 2,
-  "src": "Football Italia",
-  "url": "https://football-italia.net/fenerbahce-inter-for-arsenal-mosquera/",
-  "fee": null,
-  "published": "2026-12-19T18:43:52+00:00"
- },
- {
-  "id": "fc1024a8c8c6",
-  "title": "Report: Man Utd and Everton target Inter’s Stones in January swoop",
-  "player": "John Stones",
-  "title_ko": "보도: 맨유와 에버턴, 1월 이적 시장에서 인터밀란의 스톤스를 영입 목표로 삼다",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 2,
-  "src": "Football Italia",
-  "url": "https://football-italia.net/report-man-utd-and-everton-target-inter-stones/",
-  "fee": null,
-  "published": "2026-12-19T17:59:59+00:00"
  }
 ]
