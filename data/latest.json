@@ -1,5 +1,18 @@
 [
  {
+  "id": "cc09cc18350a",
+  "title": "Pochettino wants Man Utd players to ignore transfer rumours",
+  "player": "Mauricio Pochettino",
+  "title_ko": "포체티노 감독, 맨유 선수들에게 이적설 무시하라고 당부",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "BBC Sport Football",
+  "url": "https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o?at_medium=RSS&at_campaign=rss",
+  "fee": null,
+  "published": "2026-12-26T15:56:53+00:00"
+ },
+ {
   "id": "8d71ceea9328",
   "title": "'We are working on it' - Pochettino gives Man Utd January transfer plans update",
   "player": "Mauricio Pochettino",
@@ -1285,18 +1298,5 @@
   "url": "https://www.skysports.com/football/news/12040/13625513/man-utd-transfer-news-united-expected-to-bank-seven-figure-transfer-fee-for-jj-gabriel-from-real-madrid",
   "fee": null,
   "published": "2026-12-18T23:18:00+00:00"
- },
- {
-  "id": "e4d1296c9d38",
-  "title": "Leihe mit Luft nach oben: Alfa-Ruprecht klickt bei Hertha noch nicht",
-  "player": null,
-  "title_ko": "아직은 더 발전할 여지가 있는 임대: 헤르타 베를린에서 아직 빛을 발하지 못하는 알프레드 루프레히트",
-  "league": "BUND",
-  "status": "rumor",
-  "lv": 3,
-  "src": "kicker Fussball (DE)",
-  "url": "https://www.kicker.de/leihe-mit-luft-nach-oben-alfa-ruprecht-klickt-bei-hertha-noch-nicht-1281728/artikel#omrss",
-  "fee": null,
-  "published": "2026-12-18T18:14:21+00:00"
  }
 ]
