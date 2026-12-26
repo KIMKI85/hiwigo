@@ -1,5 +1,18 @@
 [
  {
+  "id": "1c37ff7647f5",
+  "title": "La meilleure recrue de Premier League? Les belles stats de Manzambi, meilleur passeur du championnat avec Aston Villa",
+  "player": null,
+  "title_ko": "프리미어리그 최고의 영입 선수? 아스톤 빌라 소속으로 리그 최다 도움을 기록한 만잠비의 뛰어난 기록",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "RMC Sport (FR)",
+  "url": "https://rmcsport.bfmtv.com/football/premier-league/la-meilleure-recrue-de-premier-league-les-belles-stats-de-manzambi-meilleur-passeur-du-championnat-avec-aston-villa_AV-202612260208.html",
+  "fee": null,
+  "published": "2026-12-26T18:04:04+00:00"
+ },
+ {
   "id": "9d048872ee6e",
   "title": "Bournemouth latest: Rose ready to move on from Evanilson incident",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://football-italia.net/report-man-utd-and-everton-target-inter-stones/",
   "fee": null,
   "published": "2026-12-19T17:59:59+00:00"
- },
- {
-  "id": "4c354a586a8f",
-  "title": "Mercato: quel avenir pour Lucas Chevalier au PSG?",
-  "player": null,
-  "title_ko": "이적 시장: PSG의 루카 슈발리에에게는 어떤 미래가 기다리고 있을까요?",
-  "league": "LIGUE1",
-  "status": "rumor",
-  "lv": 3,
-  "src": "RMC Sport (FR)",
-  "url": "https://rmcsport.bfmtv.com/football/clubs/paris-saint-germain/mercato-quel-avenir-pour-lucas-chevalier-au-psg_AV-202612190302.html",
-  "fee": null,
-  "published": "2026-12-19T17:12:04+00:00"
  }
 ]
