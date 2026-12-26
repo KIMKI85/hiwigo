@@ -1,5 +1,18 @@
 [
  {
+  "id": "9d048872ee6e",
+  "title": "Bournemouth latest: Rose ready to move on from Evanilson incident",
+  "player": null,
+  "title_ko": "본머스 최신 소식: 로즈, 에바닐송 사건을 뒤로하고 다음 단계로 나아갈 준비 완료",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "Sky Sports Football",
+  "url": "https://www.skysports.com/football/live-blog/12040/13279286/bournemouth-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+  "fee": null,
+  "published": "2026-12-26T17:30:00+00:00"
+ },
+ {
   "id": "6f48255d0c80",
   "title": "Ipswich show signs of life in draw with Brentford",
   "player": "Sone Aluko",
@@ -1285,18 +1298,5 @@
   "url": "https://rmcsport.bfmtv.com/football/clubs/paris-saint-germain/mercato-quel-avenir-pour-lucas-chevalier-au-psg_AV-202612190302.html",
   "fee": null,
   "published": "2026-12-19T17:12:04+00:00"
- },
- {
-  "id": "50586f69a3ad",
-  "title": "Napoli leave out Rrahmani, De Bruyne and Lucca amid transfer reports",
-  "player": "De Bruyne",
-  "title_ko": "나폴리, 이적설 속 라흐마니, 드 브루인, 루카 제외",
-  "league": "SERIEA",
-  "status": "rumor",
-  "lv": 2,
-  "src": "Football Italia",
-  "url": "https://football-italia.net/napoli-leave-out-rrahmani-de-bruyne-and-lucca/",
-  "fee": null,
-  "published": "2026-12-19T16:54:25+00:00"
  }
 ]
