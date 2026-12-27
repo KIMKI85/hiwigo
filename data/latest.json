@@ -1,5 +1,18 @@
 [
  {
+  "id": "440b06ced9a9",
+  "title": "Déjà un prétendant pour Donnarumma, porte fermée pour Baldé, vers un prêt de Ben Seghir... Les 10 rumeurs mercato du 27 décembre 2026",
+  "player": null,
+  "title_ko": "돈나룸마에게 이미 구애 중인 구단, 발데에게는 문이 닫혔고, 벤 세기르는 임대 이적 예정... 2026년 12월 27일 이적 시장 관련 소문 10가지",
+  "league": "LIGUE1",
+  "status": "rumor",
+  "lv": 3,
+  "src": "RMC Sport (FR)",
+  "url": "https://rmcsport.bfmtv.com/football/transferts/deja-un-pretendant-pour-donnarumma-porte-fermee-pour-balde-vers-un-pret-de-ben-seghir-les-10-rumeurs-mercato-du-27-decembre-2026_AV-202612270112.html",
+  "fee": null,
+  "published": "2026-12-27T10:55:17+00:00"
+ },
+ {
   "id": "d8f1301a0f91",
   "title": "United-Coach Pochettino über mögliche Winter-Transfers: \"Natürlich bemühen wir uns\"",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://www.theguardian.com/football/live/2026/dec/20/matchday-live-arsenal-manchester-united",
   "fee": null,
   "published": "2026-12-20T08:08:21+00:00"
- },
- {
-  "id": "23c4f39b803c",
-  "title": "Upamecanos cleverer Deal - und der Angriff nach vorne",
-  "player": null,
-  "title_ko": "우파메카노의 영리한 계약 - 그리고 공격진의 전진",
-  "league": "BUND",
-  "status": "rumor",
-  "lv": 3,
-  "src": "kicker Bundesliga (DE)",
-  "url": "https://www.kicker.de/upamecanos-cleverer-deal-und-der-angriff-nach-vorne-1282556/artikel#omrss",
-  "fee": null,
-  "published": "2026-12-20T07:22:13+00:00"
  }
 ]
