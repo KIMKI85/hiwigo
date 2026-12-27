@@ -1,5 +1,18 @@
 [
  {
+  "id": "5423dfad53bc",
+  "title": "Rashford scores as Man Utd win to move out of drop zone",
+  "player": "Marcus Rashford",
+  "title_ko": "맨유, 라슈포드의 득점으로 승리하며 강등권 탈출",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "Sky Sports Football",
+  "url": "https://www.skysports.com/football/manchester-united-vs-nottingham-forest/report/559611",
+  "fee": null,
+  "published": "2026-12-27T18:30:00+00:00"
+ },
+ {
   "id": "69490c9a5865",
   "title": "Report: Lazio and Napoli eye Newcastle winger Touré on loan",
   "player": "Bazoumana Touré",
@@ -1285,18 +1298,5 @@
   "url": "https://www.bbc.co.uk/sport/football/articles/c62eedw4x7r8o?at_medium=RSS&at_campaign=rss",
   "fee": null,
   "published": "2026-12-20T18:43:07+00:00"
- },
- {
-  "id": "a91ae67113f2",
-  "title": "Milan eyeing Napoli’s Rrahmani and three other targets after Gila injury",
-  "player": "Amir Rrahmani",
-  "title_ko": "밀란, 질라 부상 후 나폴리의 라흐마니와 다른 3명의 영입 대상에 관심을 보임",
-  "league": "SERIEA",
-  "status": "rumor",
-  "lv": 2,
-  "src": "Football Italia",
-  "url": "https://football-italia.net/milan-eyeing-napolis-rrahmani-and-three-others/",
-  "fee": null,
-  "published": "2026-12-20T17:43:33+00:00"
  }
 ]
