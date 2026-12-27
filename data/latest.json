@@ -1,5 +1,18 @@
 [
  {
+  "id": "7f7de8a8d322",
+  "title": "Marotta refuses to rule out January signing: ‘Inter can’t keep conceding so many goals’",
+  "player": "President Giuseppe",
+  "title_ko": "마로타 단장, 1월 이적 시장 영입 가능성을 배제하지 않음: '인터밀란은 이렇게 많은 실점을 계속할 수 없다'",
+  "league": "SERIEA",
+  "status": "rumor",
+  "lv": 2,
+  "src": "Football Italia",
+  "url": "https://football-italia.net/marotta-refuse-rule-out-january-signing-inter/",
+  "fee": null,
+  "published": "2026-12-27T12:40:45+00:00"
+ },
+ {
   "id": "a79aa40bed57",
   "title": "Mercato: le PSG serait prêt à faire une offre XXL à la Juve pour Yildiz selon la presse italienne",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://www.kicker.de/transferticker-953155/artikel#omrss",
   "fee": null,
   "published": "2026-12-20T15:20:34+00:00"
- },
- {
-  "id": "966de3bf245e",
-  "title": "Official: Lecce and Di Francesco end contract by mutual consent",
-  "player": "Di Francesco",
-  "title_ko": "공식 발표: 레체와 디프란체스코 감독이 상호 합의에 따라 계약을 해지합니다",
-  "league": "SERIEA",
-  "status": "official",
-  "lv": 4,
-  "src": "Football Italia",
-  "url": "https://football-italia.net/official-lecce-and-di-francesco-end-contract/",
-  "fee": null,
-  "published": "2026-12-20T13:44:37+00:00"
  }
 ]
