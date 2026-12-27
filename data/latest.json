@@ -1,9 +1,22 @@
 [
  {
+  "id": "a79aa40bed57",
+  "title": "Mercato: le PSG serait prêt à faire une offre XXL à la Juve pour Yildiz selon la presse italienne",
+  "player": null,
+  "title_ko": "이적 시장: 이탈리아 언론에 따르면, PSG가 유벤투스에 윌디즈 영입을 위한 초대형 제안을 할 준비가 되어 있다고 합니다.",
+  "league": "LIGUE1",
+  "status": "rumor",
+  "lv": 3,
+  "src": "RMC Sport (FR)",
+  "url": "https://rmcsport.bfmtv.com/football/transferts/mercato-le-psg-serait-pret-a-faire-une-offre-xxl-a-la-juve-pour-yildiz-selon-la-presse-italienne_AV-202612270127.html",
+  "fee": null,
+  "published": "2026-12-27T12:09:22+00:00"
+ },
+ {
   "id": "eb806d3144c9",
   "title": "Yildiz, Rashford... les info mercato du 27 décembre à midi",
   "player": null,
-  "title_ko": null,
+  "title_ko": "일디즈, 라슈포드... 12월 27일 정오 이적 시장 소식",
   "league": "LIGUE1",
   "status": "rumor",
   "lv": 3,
@@ -1285,18 +1298,5 @@
   "url": "https://football-italia.net/official-lecce-and-di-francesco-end-contract/",
   "fee": null,
   "published": "2026-12-20T13:44:37+00:00"
- },
- {
-  "id": "3b06b9321289",
-  "title": "Calabro and Giampaolo among Lecce targets to replace Di Francesco",
-  "player": "Di Francesco",
-  "title_ko": "디프란체스코 감독을 대체할 레체의 영입 대상에 칼라브로와 잠파올로 감독이 포함됨",
-  "league": "SERIEA",
-  "status": "rumor",
-  "lv": 2,
-  "src": "Football Italia",
-  "url": "https://football-italia.net/calabro-and-giampaolo-among-lecce-targets/",
-  "fee": null,
-  "published": "2026-12-20T11:55:00+00:00"
  }
 ]
