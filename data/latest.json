@@ -13,6 +13,19 @@
   "published": "2026-12-27T18:30:00+00:00"
  },
  {
+  "id": "2c69d1eb892b",
+  "title": "Rashford on target in vital Man Utd win - how they rated at Old Trafford",
+  "player": "Old Trafford",
+  "title_ko": "맨유의 중요한 승리에서 골을 넣은 라슈포드 - 올드 트래포드에서의 평점은?",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "BBC Sport Football",
+  "url": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo?at_medium=RSS&at_campaign=rss",
+  "fee": null,
+  "published": "2026-12-27T18:24:04+00:00"
+ },
+ {
   "id": "69490c9a5865",
   "title": "Report: Lazio and Napoli eye Newcastle winger Touré on loan",
   "player": "Bazoumana Touré",
@@ -1285,18 +1298,5 @@
   "url": "https://football-italia.net/sarri-atalanta-not-ready-set-specific-target/",
   "fee": null,
   "published": "2026-12-20T19:16:40+00:00"
- },
- {
-  "id": "b2e9ddf07760",
-  "title": "Top at Christmas - are McInnes' Rangers finally the real deal?",
-  "player": "Scottish Premiership",
-  "title_ko": "크리스마스에 선두 - 맥이네스의 레인저스가 드디어 진정한 강팀이 되었는가?",
-  "league": "LIGUE1",
-  "status": "rumor",
-  "lv": 3,
-  "src": "BBC Sport Football",
-  "url": "https://www.bbc.co.uk/sport/football/articles/c62eedw4x7r8o?at_medium=RSS&at_campaign=rss",
-  "fee": null,
-  "published": "2026-12-20T18:43:07+00:00"
  }
 ]
