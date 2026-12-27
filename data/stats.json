@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T22:02:31.469887+00:00",
+ "updated": "2026-12-27T05:59:33.759378+00:00",
  "competitions": {
   "EPL": {
    "name": "프리미어리그",
@@ -227,60 +227,60 @@
    ],
    "results": [
     {
+     "date": "2026-12-26",
+     "home": "Newcastle",
+     "away": "Man City",
+     "hs": 1,
+     "as": 2
+    },
+    {
+     "date": "2026-12-26",
+     "home": "Hull City",
+     "away": "Liverpool",
+     "hs": 1,
+     "as": 1
+    },
+    {
+     "date": "2026-12-26",
+     "home": "Ipswich Town",
+     "away": "Brentford",
+     "hs": 0,
+     "as": 0
+    },
+    {
+     "date": "2026-12-26",
+     "home": "Tottenham",
+     "away": "Bournemouth",
+     "hs": 1,
+     "as": 0
+    },
+    {
+     "date": "2026-12-26",
+     "home": "Fulham",
+     "away": "Brighton Hove",
+     "hs": 0,
+     "as": 4
+    },
+    {
+     "date": "2026-12-26",
+     "home": "Everton",
+     "away": "Sunderland",
+     "hs": 0,
+     "as": 2
+    },
+    {
+     "date": "2026-12-26",
+     "home": "Aston Villa",
+     "away": "Leeds United",
+     "hs": 2,
+     "as": 0
+    },
+    {
      "date": "2026-12-21",
      "home": "Chelsea",
      "away": "Aston Villa",
      "hs": 0,
      "as": 2
-    },
-    {
-     "date": "2026-12-20",
-     "home": "Arsenal",
-     "away": "Man United",
-     "hs": 3,
-     "as": 2
-    },
-    {
-     "date": "2026-12-20",
-     "home": "Sunderland",
-     "away": "Crystal Palace",
-     "hs": 2,
-     "as": 2
-    },
-    {
-     "date": "2026-12-20",
-     "home": "Nottingham",
-     "away": "Everton",
-     "hs": 2,
-     "as": 1
-    },
-    {
-     "date": "2026-12-20",
-     "home": "Brighton Hove",
-     "away": "Ipswich Town",
-     "hs": 4,
-     "as": 0
-    },
-    {
-     "date": "2026-12-19",
-     "home": "Liverpool",
-     "away": "Tottenham",
-     "hs": 2,
-     "as": 1
-    },
-    {
-     "date": "2026-12-19",
-     "home": "Bournemouth",
-     "away": "Coventry City",
-     "hs": 1,
-     "as": 1
-    },
-    {
-     "date": "2026-12-19",
-     "home": "Man City",
-     "away": "Hull City",
-     "hs": 2,
-     "as": 1
     }
    ],
    "scorers": [
