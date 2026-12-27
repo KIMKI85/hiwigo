@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T13:37:49.736440+00:00",
+ "updated": "2026-12-27T22:27:33.420421+00:00",
  "competitions": {
   "EPL": {
    "name": "프리미어리그",
@@ -8,12 +8,12 @@
      "pos": 1,
      "team": "Arsenal",
      "crest": "https://crests.football-data.org/57.png",
-     "played": 16,
+     "played": 17,
      "won": 11,
-     "draw": 4,
+     "draw": 5,
      "lost": 1,
      "gd": 14,
-     "pts": 37
+     "pts": 38
     },
     {
      "pos": 2,
@@ -83,6 +83,17 @@
     },
     {
      "pos": 8,
+     "team": "Chelsea",
+     "crest": "https://crests.football-data.org/61.png",
+     "played": 17,
+     "won": 8,
+     "draw": 2,
+     "lost": 7,
+     "gd": 3,
+     "pts": 26
+    },
+    {
+     "pos": 9,
      "team": "Hull City",
      "crest": "https://crests.football-data.org/322.png",
      "played": 17,
@@ -93,7 +104,7 @@
      "pts": 25
     },
     {
-     "pos": 9,
+     "pos": 10,
      "team": "Newcastle",
      "crest": "https://crests.football-data.org/67.png",
      "played": 17,
@@ -102,17 +113,6 @@
      "lost": 6,
      "gd": 3,
      "pts": 25
-    },
-    {
-     "pos": 10,
-     "team": "Chelsea",
-     "crest": "https://crests.football-data.org/61.png",
-     "played": 16,
-     "won": 7,
-     "draw": 2,
-     "lost": 7,
-     "gd": 1,
-     "pts": 23
     },
     {
      "pos": 11,
@@ -140,11 +140,11 @@
      "pos": 13,
      "team": "Nottingham",
      "crest": "https://crests.football-data.org/351.png",
-     "played": 16,
+     "played": 17,
      "won": 4,
      "draw": 6,
-     "lost": 6,
-     "gd": -4,
+     "lost": 7,
+     "gd": -6,
      "pts": 18
     },
     {
@@ -173,15 +173,26 @@
      "pos": 16,
      "team": "Coventry City",
      "crest": "https://crests.football-data.org/1076.png",
-     "played": 16,
+     "played": 17,
      "won": 5,
      "draw": 1,
-     "lost": 10,
-     "gd": -17,
+     "lost": 11,
+     "gd": -19,
      "pts": 16
     },
     {
      "pos": 17,
+     "team": "Man United",
+     "crest": "https://crests.football-data.org/66.png",
+     "played": 17,
+     "won": 3,
+     "draw": 5,
+     "lost": 9,
+     "gd": -12,
+     "pts": 14
+    },
+    {
+     "pos": 18,
      "team": "Fulham",
      "crest": "https://crests.football-data.org/63.png",
      "played": 17,
@@ -192,7 +203,18 @@
      "pts": 13
     },
     {
-     "pos": 18,
+     "pos": 19,
+     "team": "Crystal Palace",
+     "crest": "https://crests.football-data.org/354.png",
+     "played": 17,
+     "won": 3,
+     "draw": 4,
+     "lost": 10,
+     "gd": -16,
+     "pts": 13
+    },
+    {
+     "pos": 20,
      "team": "Ipswich Town",
      "crest": "https://crests.football-data.org/349.png",
      "played": 17,
@@ -201,31 +223,30 @@
      "lost": 10,
      "gd": -17,
      "pts": 13
-    },
-    {
-     "pos": 19,
-     "team": "Crystal Palace",
-     "crest": "https://crests.football-data.org/354.png",
-     "played": 16,
-     "won": 3,
-     "draw": 3,
-     "lost": 10,
-     "gd": -16,
-     "pts": 12
-    },
-    {
-     "pos": 20,
-     "team": "Man United",
-     "crest": "https://crests.football-data.org/66.png",
-     "played": 16,
-     "won": 2,
-     "draw": 5,
-     "lost": 9,
-     "gd": -14,
-     "pts": 11
     }
    ],
    "results": [
+    {
+     "date": "2026-12-27",
+     "home": "Crystal Palace",
+     "away": "Arsenal",
+     "hs": 1,
+     "as": 1
+    },
+    {
+     "date": "2026-12-27",
+     "home": "Man United",
+     "away": "Nottingham",
+     "hs": 2,
+     "as": 0
+    },
+    {
+     "date": "2026-12-27",
+     "home": "Coventry City",
+     "away": "Chelsea",
+     "hs": 1,
+     "as": 3
+    },
     {
      "date": "2026-12-26",
      "home": "Newcastle",
@@ -260,27 +281,6 @@
      "away": "Brighton Hove",
      "hs": 0,
      "as": 4
-    },
-    {
-     "date": "2026-12-26",
-     "home": "Everton",
-     "away": "Sunderland",
-     "hs": 0,
-     "as": 2
-    },
-    {
-     "date": "2026-12-26",
-     "home": "Aston Villa",
-     "away": "Leeds United",
-     "hs": 2,
-     "as": 0
-    },
-    {
-     "date": "2026-12-21",
-     "home": "Chelsea",
-     "away": "Aston Villa",
-     "hs": 0,
-     "as": 2
     }
    ],
    "scorers": [
@@ -303,6 +303,12 @@
      "assists": 2
     },
     {
+     "name": "João Pedro",
+     "team": "Chelsea",
+     "goals": 8,
+     "assists": 3
+    },
+    {
      "name": "Harvey Barnes",
      "team": "Newcastle",
      "goals": 8,
@@ -313,6 +319,12 @@
      "team": "Aston Villa",
      "goals": 8,
      "assists": 0
+    },
+    {
+     "name": "Kai Havertz",
+     "team": "Arsenal",
+     "goals": 7,
+     "assists": 1
     },
     {
      "name": "Thierno Barry",
@@ -330,19 +342,7 @@
      "name": "Bruno Fernandes",
      "team": "Man United",
      "goals": 7,
-     "assists": 4
-    },
-    {
-     "name": "Oliver McBurnie",
-     "team": "Hull City",
-     "goals": 7,
-     "assists": 3
-    },
-    {
-     "name": "Kai Havertz",
-     "team": "Arsenal",
-     "goals": 6,
-     "assists": 1
+     "assists": 5
     }
    ]
   },
