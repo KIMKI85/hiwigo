@@ -1,5 +1,18 @@
 [
  {
+  "id": "ed3318bce06a",
+  "title": "Inter weigh up Donnarumma move  - Monday's gossip",
+  "player": "Gianluigi Donnarumma",
+  "title_ko": "인테르, 돈나룸마 영입 검토 - 월요일 가십",
+  "league": "SERIEA",
+  "status": "rumor",
+  "lv": 3,
+  "src": "BBC Sport Football",
+  "url": "https://www.bbc.co.uk/sport/football/articles/c65yyd0nne8no?at_medium=RSS&at_campaign=rss",
+  "fee": null,
+  "published": "2026-12-27T20:48:13+00:00"
+ },
+ {
   "id": "5423dfad53bc",
   "title": "Rashford scores as Man Utd win to move out of drop zone",
   "player": "Marcus Rashford",
@@ -1285,18 +1298,5 @@
   "url": "https://www.bbc.co.uk/sport/football/articles/cm366new5y0jo?at_medium=RSS&at_campaign=rss",
   "fee": null,
   "published": "2026-12-20T20:46:36+00:00"
- },
- {
-  "id": "78752a96df00",
-  "title": "Sarri: ‘Atalanta not ready to set specific target for this season’",
-  "player": "Maurizio Sarri",
-  "title_ko": "사리 감독: '아탈란타는 이번 시즌에 구체적인 목표를 세울 준비가 되어 있지 않다'",
-  "league": "SERIEA",
-  "status": "rumor",
-  "lv": 2,
-  "src": "Football Italia",
-  "url": "https://football-italia.net/sarri-atalanta-not-ready-set-specific-target/",
-  "fee": null,
-  "published": "2026-12-20T19:16:40+00:00"
  }
 ]
