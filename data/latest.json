@@ -1,5 +1,18 @@
 [
  {
+  "id": "c62a6572c4d5",
+  "title": "Haaland plébiscité, Messi toujours désiré, Koundé pas retenu: les souhaits des fans du Barça au mercato",
+  "player": null,
+  "title_ko": "팬들이 열광하는 홀란드, 여전히 원하는 메시, 영입하지 않은 쿠데: 바르사 팬들의 이적 시장 바람",
+  "league": "LALIGA",
+  "status": "rumor",
+  "lv": 3,
+  "src": "RMC Sport (FR)",
+  "url": "https://rmcsport.bfmtv.com/football/transferts/haaland-plebiscite-messi-toujours-desire-kounde-pas-retenu-les-souhaits-des-fans-du-barca-au-mercato_AV-202612280239.html",
+  "fee": null,
+  "published": "2026-12-28T10:37:19+00:00"
+ },
+ {
   "id": "5c45f5280a5a",
   "title": "Mercato: la Juventus dément des contacts avec le PSG pour Kenan Yildiz",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://rmcsport.bfmtv.com/football/premier-league/mercato-jules-ahoka-la-pepite-congolaise-deja-dans-le-viseur-des-plus-grands-clubs-de-premier-league_AV-202612210273.html",
   "fee": null,
   "published": "2026-12-21T09:57:39+00:00"
- },
- {
-  "id": "9e05e3dcb4e4",
-  "title": "Spurs latest: Trabzonspor agree £10m Richarlison fee",
-  "player": null,
-  "title_ko": "토트넘 최신 소식: 트라브존스포르, 히샤를리송 이적료 1,000만 파운드에 합의",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 3,
-  "src": "Sky Sports Football",
-  "url": "https://www.skysports.com/football/live-blog/12040/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-  "fee": "£10M",
-  "published": "2026-12-21T09:00:00+00:00"
  }
 ]
