@@ -1,5 +1,18 @@
 [
  {
+  "id": "66eef7e13d02",
+  "title": "Mercato : Rashford convoité par le Bayern… un dossier \"pas sur la table\" insiste Pochettino",
+  "player": null,
+  "title_ko": "이적 시장: 바이에른이 라슈포드를 원하지만... 포체티노 감독은 \"협상 테이블에 올라 있지 않다\"고 강조",
+  "league": "BUND",
+  "status": "rumor",
+  "lv": 3,
+  "src": "RMC Sport (FR)",
+  "url": "https://rmcsport.bfmtv.com/football/transferts/video-mercato-rashford-convoite-par-le-bayern-un-dossier-pas-sur-la-table-insiste-pochettino_VN-202612280175.html",
+  "fee": null,
+  "published": "2026-12-28T08:36:17+00:00"
+ },
+ {
   "id": "ed3318bce06a",
   "title": "Inter weigh up Donnarumma move  - Monday's gossip",
   "player": "Gianluigi Donnarumma",
@@ -1285,18 +1298,5 @@
   "url": "https://www.bbc.co.uk/sport/football/articles/c65yylgk5jn7o?at_medium=RSS&at_campaign=rss",
   "fee": null,
   "published": "2026-12-20T21:30:14+00:00"
- },
- {
-  "id": "d64bbad4482d",
-  "title": "Bayern confident of Ngumoha deal - Monday's gossip",
-  "player": "Rio Ngumoha",
-  "title_ko": "바이에른, 응고모하 영입 확신 - 월요일 가십",
-  "league": "BUND",
-  "status": "rumor",
-  "lv": 3,
-  "src": "BBC Sport Football",
-  "url": "https://www.bbc.co.uk/sport/football/articles/cm366new5y0jo?at_medium=RSS&at_campaign=rss",
-  "fee": null,
-  "published": "2026-12-20T20:46:36+00:00"
  }
 ]
