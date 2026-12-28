@@ -1,5 +1,18 @@
 [
  {
+  "id": "606be3da2d73",
+  "title": "\"Vraiment une top recrue\": l’After Foot emballé par la perspective de voir Kenan Yildiz rejoindre le PSG",
+  "player": null,
+  "title_ko": "\"정말 최고의 영입\": 케난 윌디즈가 PSG에 합류할 가능성에 들뜬 '아프레 푸트(After Foot)'",
+  "league": "LIGUE1",
+  "status": "rumor",
+  "lv": 3,
+  "src": "RMC Sport (FR)",
+  "url": "https://rmcsport.bfmtv.com/football/transferts/vraiment-une-top-recrue-l-after-foot-emballe-par-la-perspective-de-voir-kenan-yildiz-rejoindre-le-psg_AV-202612280501.html",
+  "fee": null,
+  "published": "2026-12-28T21:25:36+00:00"
+ },
+ {
   "id": "86ff24f94c84",
   "title": "Mercato : Yildiz au PSG, serait-ce une bonne idée ?",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://www.theguardian.com/football/2026/dec/21/ollie-watkins-manchester-united-target-al-hilal-january-transfer-window",
   "fee": null,
   "published": "2026-12-21T15:44:46+00:00"
- },
- {
-  "id": "3b608e34b80a",
-  "title": "Lazio assure they will avoid transfer restrictions in January 2027 window",
-  "player": null,
-  "title_ko": "라치오, 2027년 1월 이적 시장에서 이적 제한을 피할 것이라고 확신",
-  "league": "SERIEA",
-  "status": "rumor",
-  "lv": 2,
-  "src": "Football Italia",
-  "url": "https://football-italia.net/lazio-assure-will-avoid-transfer-restrictions/",
-  "fee": null,
-  "published": "2026-12-21T15:26:50+00:00"
  }
 ]
