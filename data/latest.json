@@ -1,5 +1,18 @@
 [
  {
+  "id": "b5967427027f",
+  "title": "Man Utd transfer stance could open door to Amad exit",
+  "player": "Amad Diallo",
+  "title_ko": "맨유의 이적 입장이 아마드의 이적 가능성을 열어줄 수 있음",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "BBC Sport Football",
+  "url": "https://www.bbc.co.uk/sport/football/articles/cqzrrl5lxvlgo?at_medium=RSS&at_campaign=rss",
+  "fee": null,
+  "published": "2026-12-28T17:25:57+00:00"
+ },
+ {
   "id": "9a9dc197c81e",
   "title": "Napoli director Manna inviting Besiktas bids for Rrahmani and Politano",
   "player": "Giovanni Manna",
@@ -1285,18 +1298,5 @@
   "url": "https://www.skysports.com/football/news/12040/13626463/man-utd-transfers",
   "fee": null,
   "published": "2026-12-21T14:00:00+00:00"
- },
- {
-  "id": "e0c3a58e3051",
-  "title": "Commission decides Lazio and Monza unable to spend in January transfer window",
-  "player": null,
-  "title_ko": "위원회, 라치오와 몬차의 1월 이적 시장 지출 불가 결정",
-  "league": "SERIEA",
-  "status": "rumor",
-  "lv": 2,
-  "src": "Football Italia",
-  "url": "https://football-italia.net/commission-lazio-and-monza-unable-to-spend-jan/",
-  "fee": null,
-  "published": "2026-12-21T13:46:50+00:00"
  }
 ]
