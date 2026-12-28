@@ -1,5 +1,31 @@
 [
  {
+  "id": "3c072baa1b7d",
+  "title": "Lecce unveil emotional Calabro: ‘I don’t need a GPS’ to get here",
+  "player": "Antonio Calabro",
+  "title_ko": "레체, 감성적인 칼라브로 감독을 공개: '여기에 오기 위해 GPS가 필요하지 않다'",
+  "league": "SERIEA",
+  "status": "official",
+  "lv": 4,
+  "src": "Football Italia",
+  "url": "https://football-italia.net/lecce-unveil-emoational-calabro-no-gps-here/",
+  "fee": null,
+  "published": "2026-12-28T13:06:50+00:00"
+ },
+ {
+  "id": "9fad2533665c",
+  "title": "La Juve surveille Hojbjerg, nouvelle piste pour le PSG... les 10 rumeurs mercato du 28 décembre 2026",
+  "player": null,
+  "title_ko": "유벤투스가 회비에르를 주시하고, PSG의 새로운 영입 후보... 2026년 12월 28일 이적 시장 소식 10가지",
+  "league": "SERIEA",
+  "status": "rumor",
+  "lv": 3,
+  "src": "RMC Sport (FR)",
+  "url": "https://rmcsport.bfmtv.com/football/transferts/la-juve-surveille-hojbjerg-nouvelle-piste-pour-le-psg-les-10-rumeurs-mercato-du-28-decembre-2026_AV-202612280300.html",
+  "fee": null,
+  "published": "2026-12-28T13:06:46+00:00"
+ },
+ {
   "id": "91a52845ed9c",
   "title": "Pourquoi le mercato d'hiver ouvre ce lundi en Italie, plusieurs jours avant les autres championnats",
   "player": null,
@@ -1272,31 +1298,5 @@
   "url": "https://rmcsport.bfmtv.com/football/transferts/mercato-pourquoi-un-retour-de-benzema-a-l-ol-est-tres-improbable_AV-202612210421.html",
   "fee": null,
   "published": "2026-12-21T13:21:17+00:00"
- },
- {
-  "id": "82122a46bec8",
-  "title": "Tottenham agree €10m deal with Trabzonspor for sale of Richarlison",
-  "player": null,
-  "title_ko": "토트넘, 히샤를리송 이적을 위해 트라브존스포르와 1,000만 유로에 합의",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 3,
-  "src": "Guardian Football",
-  "url": "https://www.theguardian.com/football/2026/dec/21/tottenham-agree-deal-richarlison-trabzonspor",
-  "fee": "€10M",
-  "published": "2026-12-21T11:23:21+00:00"
- },
- {
-  "id": "c7002c064aad",
-  "title": "Chelsea exploring possible re-signing of Sam Kerr from Gotham FC in January",
-  "player": "Sam Kerr",
-  "title_ko": "첼시, 1월에 고담 FC의 샘 커와 재계약 가능성 타진 중",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 3,
-  "src": "Guardian Football",
-  "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-exploring-re-signing-sam-kerr-gotham-fc",
-  "fee": null,
-  "published": "2026-12-21T11:08:29+00:00"
  }
 ]
