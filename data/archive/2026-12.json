@@ -1,5 +1,31 @@
 [
  {
+  "id": "5c45f5280a5a",
+  "title": "Mercato: la Juventus dément des contacts avec le PSG pour Kenan Yildiz",
+  "player": null,
+  "title_ko": "이적 시장: 유벤투스가 케난 윌디즈와 관련해 PSG와의 접촉을 부인하다",
+  "league": "SERIEA",
+  "status": "rumor",
+  "lv": 3,
+  "src": "RMC Sport (FR)",
+  "url": "https://rmcsport.bfmtv.com/football/transferts/mercato-la-juventus-dement-des-contacts-avec-le-psg-pour-kenan-yildiz_AV-202612280190.html",
+  "fee": null,
+  "published": "2026-12-28T09:06:55+00:00"
+ },
+ {
+  "id": "6cd7fb1e1697",
+  "title": "De Bruyne misses Napoli training as PSV agreement nears",
+  "player": "De Bruyne",
+  "title_ko": "PSV와의 계약이 임박한 드 브라위너, 나폴리 훈련 불참",
+  "league": "SERIEA",
+  "status": "rumor",
+  "lv": 2,
+  "src": "Football Italia",
+  "url": "https://football-italia.net/de-bruyne-misses-napoli-training-psv-agreement/",
+  "fee": null,
+  "published": "2026-12-28T09:01:08+00:00"
+ },
+ {
   "id": "66eef7e13d02",
   "title": "Mercato : Rashford convoité par le Bayern… un dossier \"pas sur la table\" insiste Pochettino",
   "player": null,
