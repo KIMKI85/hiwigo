@@ -1,5 +1,18 @@
 [
  {
+  "id": "91a52845ed9c",
+  "title": "Pourquoi le mercato d'hiver ouvre ce lundi en Italie, plusieurs jours avant les autres championnats",
+  "player": null,
+  "title_ko": "이적 시장이 왜 이탈리아에서는 다른 리그보다 며칠 앞선 월요일에 열리는가?",
+  "league": "LIGUE1",
+  "status": "rumor",
+  "lv": 3,
+  "src": "RMC Sport (FR)",
+  "url": "https://rmcsport.bfmtv.com/football/transferts/pourquoi-le-mercato-d-hiver-ouvre-ce-lundi-en-italie-plusieurs-jours-avant-les-autres-championnats_AV-202612280290.html",
+  "fee": null,
+  "published": "2026-12-28T12:22:17+00:00"
+ },
+ {
   "id": "1fbea00e5309",
   "title": "Roma’s January transfer plans hinge on Chelsea decisions",
   "player": "Alejandro Garnacho",
@@ -1285,18 +1298,5 @@
   "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-exploring-re-signing-sam-kerr-gotham-fc",
   "fee": null,
   "published": "2026-12-21T11:08:29+00:00"
- },
- {
-  "id": "3556ffaef4b1",
-  "title": "Newspaper names Milan’s three top targets to replace Gila",
-  "player": "Tiago Gabriel",
-  "title_ko": "신문이 보도한 질라르디노를 대체할 밀란의 3대 영입 대상",
-  "league": "SERIEA",
-  "status": "rumor",
-  "lv": 2,
-  "src": "Football Italia",
-  "url": "https://football-italia.net/newspaper-milan-top-3-targets-replace-gila/",
-  "fee": null,
-  "published": "2026-12-21T10:33:38+00:00"
  }
 ]
