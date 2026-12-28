@@ -1,5 +1,18 @@
 [
  {
+  "id": "9a9dc197c81e",
+  "title": "Napoli director Manna inviting Besiktas bids for Rrahmani and Politano",
+  "player": "Giovanni Manna",
+  "title_ko": "나폴리 단장 마나, 베식타시에 라흐마니와 폴리타노 영입 제안",
+  "league": "SERIEA",
+  "status": "nego",
+  "lv": 3,
+  "src": "Football Italia",
+  "url": "https://football-italia.net/napoli-manna-invite-besiktas-rrahmani-politano/",
+  "fee": null,
+  "published": "2026-12-28T17:07:40+00:00"
+ },
+ {
   "id": "3db8ab1aa39b",
   "title": "Manchester United reject Dorgu and Zirkzee loan proposals from Juventus and Como",
   "player": "Patrick Dorgu",
@@ -1285,18 +1298,5 @@
   "url": "https://football-italia.net/commission-lazio-and-monza-unable-to-spend-jan/",
   "fee": null,
   "published": "2026-12-21T13:46:50+00:00"
- },
- {
-  "id": "a2e0982d083a",
-  "title": "WSL latest: Buurman signs new deal at Chelsea",
-  "player": null,
-  "title_ko": "WSL 최신 소식: 부어만, 첼시와 새 계약 체결",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 3,
-  "src": "Sky Sports Football",
-  "url": "https://www.skysports.com/football/live-blog/12040/13208899/wsl-news-transfers-rumours-gossip-and-womens-football-latest",
-  "fee": null,
-  "published": "2026-12-21T13:30:00+00:00"
  }
 ]
