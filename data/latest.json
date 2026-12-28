@@ -1,5 +1,18 @@
 [
  {
+  "id": "86ff24f94c84",
+  "title": "Mercato : Yildiz au PSG, serait-ce une bonne idée ?",
+  "player": null,
+  "title_ko": null,
+  "league": "LIGUE1",
+  "status": "rumor",
+  "lv": 3,
+  "src": "RMC Sport (FR)",
+  "url": "https://rmcsport.bfmtv.com/football/ligue-1/video-mercato-yildiz-au-psg-serait-ce-une-bonne-idee_VN-202612280482.html",
+  "fee": null,
+  "published": "2026-12-28T20:05:11+00:00"
+ },
+ {
   "id": "604287fa01c3",
   "title": "Dovbyk targeted by Valencia on free loan with option to buy for €17m",
   "player": "Artem Dovbyk",
@@ -1285,18 +1298,5 @@
   "url": "https://football-italia.net/lazio-assure-will-avoid-transfer-restrictions/",
   "fee": null,
   "published": "2026-12-21T15:26:50+00:00"
- },
- {
-  "id": "201743d0374f",
-  "title": "Striker, centre-back and left-back - rock bottom Man Utd's January transfer plan",
-  "player": null,
-  "title_ko": "스트라이커, 센터백, 레프트백 - 맨유의 1월 이적 시장 최저가 영입 계획",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 3,
-  "src": "BBC Sport Football",
-  "url": "https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo?at_medium=RSS&at_campaign=rss",
-  "fee": null,
-  "published": "2026-12-21T14:14:15+00:00"
  }
 ]
