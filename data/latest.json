@@ -1,5 +1,18 @@
 [
  {
+  "id": "1fbea00e5309",
+  "title": "Roma’s January transfer plans hinge on Chelsea decisions",
+  "player": "Alejandro Garnacho",
+  "title_ko": "로마의 1월 이적 계획은 첼시의 결정에 달려 있습니다.",
+  "league": "SERIEA",
+  "status": "rumor",
+  "lv": 2,
+  "src": "Football Italia",
+  "url": "https://football-italia.net/roma-january-transfer-plans-hinge-chelsea/",
+  "fee": null,
+  "published": "2026-12-28T11:32:46+00:00"
+ },
+ {
   "id": "c05a72b1f059",
   "title": "Bellingham, Endrick, Donnarumma... les info mercato du 28 décembre à midi",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://football-italia.net/newspaper-milan-top-3-targets-replace-gila/",
   "fee": null,
   "published": "2026-12-21T10:33:38+00:00"
- },
- {
-  "id": "f3d6b6248663",
-  "title": "Mercato: \"Nous n'avons besoin que de personnes qui se consacrent à 100% à notre projet\", De Bruyne sur le départ à Naples",
-  "player": null,
-  "title_ko": "이적 시장: \"우리는 우리 프로젝트에 100% 헌신하는 사람들만 필요합니다.\" 나폴리 이적에 대한 더 브뤼네의 발언",
-  "league": "LIGUE1",
-  "status": "rumor",
-  "lv": 3,
-  "src": "RMC Sport (FR)",
-  "url": "https://rmcsport.bfmtv.com/football/transferts/mercato-nous-avons-besoin-que-de-personnes-qui-se-consacrent-a-100-a-notre-projet-de-bruyne-sur-le-depart-a-naples_AP-202612210276.html",
-  "fee": null,
-  "published": "2026-12-21T10:00:29+00:00"
  }
 ]
