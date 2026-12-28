@@ -1,5 +1,18 @@
 [
  {
+  "id": "604287fa01c3",
+  "title": "Dovbyk targeted by Valencia on free loan with option to buy for €17m",
+  "player": "Artem Dovbyk",
+  "title_ko": "발렌시아, 도브비크를 임대 영입 목표로 삼아. 완전 영입 옵션 금액은 1,700만 유로",
+  "league": "LALIGA",
+  "status": "rumor",
+  "lv": 2,
+  "src": "Football Italia",
+  "url": "https://football-italia.net/dovbyk-targeted-by-valencia-on-free-loan-17m/",
+  "fee": "€17M",
+  "published": "2026-12-28T18:47:44+00:00"
+ },
+ {
   "id": "b5967427027f",
   "title": "Man Utd transfer stance could open door to Amad exit",
   "player": "Amad Diallo",
@@ -1285,18 +1298,5 @@
   "url": "https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo?at_medium=RSS&at_campaign=rss",
   "fee": null,
   "published": "2026-12-21T14:14:15+00:00"
- },
- {
-  "id": "5084c9ccba3f",
-  "title": "Man Utd's most significant transfer window ever - but can they spend?",
-  "player": null,
-  "title_ko": "맨유 사상 가장 중요한 이적 시장 - 하지만 과연 지출할 수 있을까?",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 3,
-  "src": "Sky Sports Football",
-  "url": "https://www.skysports.com/football/news/12040/13626463/man-utd-transfers",
-  "fee": null,
-  "published": "2026-12-21T14:00:00+00:00"
  }
 ]
