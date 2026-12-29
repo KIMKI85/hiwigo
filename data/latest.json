@@ -1,5 +1,18 @@
 [
  {
+  "id": "1d56e3011ac8",
+  "title": "Leihe mit anschließender Kaufpflicht: Kiel gibt Zec an Roter Stern Belgrad ab",
+  "player": null,
+  "title_ko": "임대 후 의무 매수: 키엘이 제치를 츠르베나 즈베즈다 베오그라드로 이적시킵니다",
+  "league": "BUND",
+  "status": "rumor",
+  "lv": 3,
+  "src": "kicker Fussball (DE)",
+  "url": "https://www.kicker.de/leihe-mit-anschliessender-kaufpflicht-kiel-gibt-zec-an-roter-stern-belgrad-ab-1284840/artikel#omrss",
+  "fee": null,
+  "published": "2026-12-29T15:39:39+00:00"
+ },
+ {
   "id": "e9277d9e6c9e",
   "title": "André medical tests with Napoli scheduled for Dec 30",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://rmcsport.bfmtv.com/football/transferts/mercato-l-enorme-somme-que-le-barca-devrait-debourser-pour-recruter-haaland_AV-202612220265.html",
   "fee": null,
   "published": "2026-12-22T09:38:28+00:00"
- },
- {
-  "id": "17ed29fac352",
-  "title": "Juventus and Napoli consider defender swap deal in January",
-  "player": "Mathias Olivera",
-  "title_ko": "유벤투스와 나폴리, 1월에 수비수 맞교환 거래를 고려 중",
-  "league": "SERIEA",
-  "status": "rumor",
-  "lv": 2,
-  "src": "Football Italia",
-  "url": "https://football-italia.net/juventus-and-napoli-defender-swap-deal-january/",
-  "fee": null,
-  "published": "2026-12-22T09:19:47+00:00"
  }
 ]
