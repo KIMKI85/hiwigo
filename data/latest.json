@@ -1,5 +1,18 @@
 [
  {
+  "id": "ff4801acb945",
+  "title": "Tottenham have agreement in place with former Inter director Ausilio",
+  "player": null,
+  "title_ko": "토트넘, 전 인터밀란 디렉터 아우실리오와 계약 체결",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 2,
+  "src": "Football Italia",
+  "url": "https://football-italia.net/tottenham-have-agreement-in-place-with-ausilio/",
+  "fee": null,
+  "published": "2026-12-29T11:11:41+00:00"
+ },
+ {
   "id": "6abf65547570",
   "title": "Cherki, Yildiz, Thauvin… les infos mercato du 29 décembre à 12h00",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://rmcsport.bfmtv.com/football/transferts/mercato-le-plan-de-l-ac-milan-pour-recruter-endrick-malgre-les-reticences-du-real-madrid_AV-202612220183.html",
   "fee": null,
   "published": "2026-12-22T07:56:22+00:00"
- },
- {
-  "id": "bc7bfc646e66",
-  "title": "Mercato: le Barça n'aura pas à payer son amende de 602€ dans le dossier Julian Alvarez",
-  "player": null,
-  "title_ko": "이적 시장: 바르셀로나, 훌리안 알바레스 관련 사안으로 602유로의 벌금을 내지 않아도 됩니다",
-  "league": "LALIGA",
-  "status": "rumor",
-  "lv": 3,
-  "src": "RMC Sport (FR)",
-  "url": "https://rmcsport.bfmtv.com/football/liga/mercato-le-barca-n-aura-pas-a-payer-son-amende-de-602-dans-le-dossier-julian-alvarez_AV-202612220131.html",
-  "fee": null,
-  "published": "2026-12-22T07:15:49+00:00"
  }
 ]
