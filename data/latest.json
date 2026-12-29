@@ -1,5 +1,18 @@
 [
  {
+  "id": "e795f677599b",
+  "title": "Mercato: qui est Kenan Yildiz, le prodige turc de la Juventus dont le profil plait au PSG",
+  "player": null,
+  "title_ko": "이적 시장: PSG가 관심을 보이는 유벤투스의 터키 신동 케난 윌디즈는 누구인가?",
+  "league": "SERIEA",
+  "status": "rumor",
+  "lv": 3,
+  "src": "RMC Sport (FR)",
+  "url": "https://rmcsport.bfmtv.com/football/transferts/mercato-qui-est-kenan-yildiz-le-prodige-turc-de-la-juventus-dont-le-profil-plait-au-psg_AV-202612290534.html",
+  "fee": null,
+  "published": "2026-12-29T23:02:16+00:00"
+ },
+ {
   "id": "f28d0ea00f69",
   "title": "Five star Leeds thrash Hull to move into top four",
   "player": "Hull City's",
@@ -1285,18 +1298,5 @@
   "url": "https://www.kicker.de/hoffenheims-moerstedt-vor-leihe-zu-hertha-1283586/artikel#omrss",
   "fee": null,
   "published": "2026-12-22T12:16:35+00:00"
- },
- {
-  "id": "479c04397e40",
-  "title": "Man Utd target Watkins has 'no interest' in Premier League return",
-  "player": "Ollie Watkins",
-  "title_ko": "맨유의 영입 대상인 왓킨스, 프리미어리그 복귀에 '관심 없다'",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 3,
-  "src": "BBC Sport Football",
-  "url": "https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o?at_medium=RSS&at_campaign=rss",
-  "fee": null,
-  "published": "2026-12-22T10:12:36+00:00"
  }
 ]
