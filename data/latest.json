@@ -1,5 +1,18 @@
 [
  {
+  "id": "3bfa6fd6bd4f",
+  "title": "Mercato: Thauvin a repoussé une offre de Besiktas",
+  "player": null,
+  "title_ko": "이적 시장: 토뱅, 베식타스의 제안을 거절하다",
+  "league": "LIGUE1",
+  "status": "rumor",
+  "lv": 3,
+  "src": "RMC Sport (FR)",
+  "url": "https://rmcsport.bfmtv.com/football/transferts/mercato-thauvin-a-repousse-une-offre-de-besiktas_AV-202612290057.html",
+  "fee": null,
+  "published": "2026-12-29T06:05:26+00:00"
+ },
+ {
   "id": "606be3da2d73",
   "title": "\"Vraiment une top recrue\": l’After Foot emballé par la perspective de voir Kenan Yildiz rejoindre le PSG",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://football-italia.net/milan-abandon-tomori-sale-plans-june-2027/",
   "fee": null,
   "published": "2026-12-21T18:30:32+00:00"
- },
- {
-  "id": "0cef21d862fe",
-  "title": "Manchester United target January move for Ollie Watkins in fight to avoid drop",
-  "player": "Ollie Watkins",
-  "title_ko": "맨체스터 유나이티드, 강등을 피하기 위한 노력의 일환으로 1월 이적 시장에서 올리 왓킨스 영입 목표",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 3,
-  "src": "Guardian Football",
-  "url": "https://www.theguardian.com/football/2026/dec/21/ollie-watkins-manchester-united-target-al-hilal-january-transfer-window",
-  "fee": null,
-  "published": "2026-12-21T15:44:46+00:00"
  }
 ]
