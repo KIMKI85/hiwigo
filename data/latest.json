@@ -1,5 +1,31 @@
 [
  {
+  "id": "6abf65547570",
+  "title": "Cherki, Yildiz, Thauvin… les infos mercato du 29 décembre à 12h00",
+  "player": null,
+  "title_ko": "셰르키, 일디즈, 토뱅… 12월 29일 정오 이적 시장 소식",
+  "league": "LIGUE1",
+  "status": "rumor",
+  "lv": 3,
+  "src": "RMC Sport (FR)",
+  "url": "https://rmcsport.bfmtv.com/football/transferts/video-cherki-yildiz-thauvin-les-infos-mercato-du-29-decembre-a-12h00_VN-202612290253.html",
+  "fee": null,
+  "published": "2026-12-29T10:58:17+00:00"
+ },
+ {
+  "id": "d01eeafab6da",
+  "title": "Report: Kone could help Roma land Garnacho deal with Chelsea",
+  "player": null,
+  "title_ko": "보도: 코네가 로마의 가르나초 영입에 도움을 줄 수 있음",
+  "league": "SERIEA",
+  "status": "rumor",
+  "lv": 2,
+  "src": "Football Italia",
+  "url": "https://football-italia.net/report-kone-could-help-roma-land-garnacho-deal/",
+  "fee": null,
+  "published": "2026-12-29T10:53:48+00:00"
+ },
+ {
   "id": "fde5de62afdd",
   "title": "Mercato: Cherki ne fermerait pas la porte à un départ de Manchester City dès cet hiver",
   "player": null,
@@ -1272,31 +1298,5 @@
   "url": "https://rmcsport.bfmtv.com/football/liga/mercato-le-barca-n-aura-pas-a-payer-son-amende-de-602-dans-le-dossier-julian-alvarez_AV-202612220131.html",
   "fee": null,
   "published": "2026-12-22T07:15:49+00:00"
- },
- {
-  "id": "9ce5279bf59d",
-  "title": "Mercato: Neymar prolonge avec Santos",
-  "player": null,
-  "title_ko": "이적 시장: 네이마르, 산토스와 계약 연장",
-  "league": "LIGUE1",
-  "status": "rumor",
-  "lv": 3,
-  "src": "RMC Sport (FR)",
-  "url": "https://rmcsport.bfmtv.com/football/transferts/mercato-neymar-prolonge-avec-santos_AV-202612220024.html",
-  "fee": null,
-  "published": "2026-12-22T04:54:59+00:00"
- },
- {
-  "id": "e8420a6ca31e",
-  "title": "Mercato: le Barça sur les traces du petit frère ultra-talentueux de Khvicha Kvaratskhelia",
-  "player": null,
-  "title_ko": "이적 시장: 바르셀로나, 흐비차 크바라츠헬리아의 재능 넘치는 동생을 주시하다",
-  "league": "LALIGA",
-  "status": "rumor",
-  "lv": 3,
-  "src": "RMC Sport (FR)",
-  "url": "https://rmcsport.bfmtv.com/football/transferts/mercato-le-barca-sur-les-traces-du-petit-frere-ultra-talentueux-de-khvicha-kvaratskhelia_AV-202612210673.html",
-  "fee": null,
-  "published": "2026-12-21T21:00:11+00:00"
  }
 ]
