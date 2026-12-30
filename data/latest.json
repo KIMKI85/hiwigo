@@ -1,5 +1,31 @@
 [
  {
+  "id": "e4056f32c1a1",
+  "title": "Report: Chiesa approves Roma move as Liverpool decision looms",
+  "player": "Il Corriere",
+  "title_ko": "보도: 리버풀의 결정이 임박한 가운데 키에사가 로마 이적을 승인하다",
+  "league": "SERIEA",
+  "status": "rumor",
+  "lv": 2,
+  "src": "Football Italia",
+  "url": "https://football-italia.net/chiesa-roma-move-liverpool-decision-looms/",
+  "fee": null,
+  "published": "2026-12-30T09:51:59+00:00"
+ },
+ {
+  "id": "91785a94b577",
+  "title": "Rangers set to offer Raskin new deal - Gossip",
+  "player": "Nicolas Raskin",
+  "title_ko": "레인저스, 라스킨에게 새 계약을 제안할 예정 - 소문",
+  "league": "LIGUE1",
+  "status": "nego",
+  "lv": 4,
+  "src": "BBC Sport Football",
+  "url": "https://www.bbc.co.uk/sport/football/articles/c3n00j4wlq51o?at_medium=RSS&at_campaign=rss",
+  "fee": null,
+  "published": "2026-12-30T09:43:08+00:00"
+ },
+ {
   "id": "18cf7c8d9597",
   "title": "L’Inter veut relancer Donnarumma, le Real blinde Bellingham, Lukaku attendu en Liga… les 10 rumeurs mercato du 30 décembre 2026",
   "player": null,
@@ -1272,31 +1298,5 @@
   "url": "https://football-italia.net/report-juventus-reach-decision-on-vicario/",
   "fee": null,
   "published": "2026-12-22T14:43:54+00:00"
- },
- {
-  "id": "8a18db35abbe",
-  "title": "Scotland forward Davidson to join Tottenham",
-  "player": "Lauren Davidson",
-  "title_ko": "스코틀랜드 공격수 데이비드슨, 토트넘 입단",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 3,
-  "src": "BBC Sport Football",
-  "url": "https://www.bbc.co.uk/sport/football/articles/c9333v514ynyo?at_medium=RSS&at_campaign=rss",
-  "fee": null,
-  "published": "2026-12-22T14:43:21+00:00"
- },
- {
-  "id": "f3df5ee2b511",
-  "title": "Mercato: le PSG penserait à Kobel pour succéder à Chevalier et concurrencer Safonov",
-  "player": null,
-  "title_ko": "이적 시장: PSG, 슈발리에의 후계자이자 사포노프의 경쟁자로 코벨 영입 고려 중",
-  "league": "LIGUE1",
-  "status": "rumor",
-  "lv": 3,
-  "src": "RMC Sport (FR)",
-  "url": "https://rmcsport.bfmtv.com/football/transferts/mercato-le-psg-penserait-a-kobel-pour-succeder-a-chevalier-et-concurrencer-safonov_AV-202612220445.html",
-  "fee": null,
-  "published": "2026-12-22T14:34:13+00:00"
  }
 ]
