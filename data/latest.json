@@ -1,5 +1,18 @@
 [
  {
+  "id": "d6e6febab873",
+  "title": "\"Le PSG s'apprête à passer aux choses sérieuses\": la presse italienne s'emballe sur le possible transfert de Kenan Yildiz à Paris",
+  "player": null,
+  "title_ko": "\"PSG, 본격적인 행보에 나설 준비\": 케난 윌디즈의 파리 이적 가능성에 대해 이탈리아 언론이 들썩이고 있습니다.",
+  "league": "LIGUE1",
+  "status": "rumor",
+  "lv": 3,
+  "src": "RMC Sport (FR)",
+  "url": "https://rmcsport.bfmtv.com/football/transferts/le-psg-s-apprete-a-passer-aux-choses-serieuses-la-presse-italienne-s-emballe-sur-le-possible-transfert-de-kenan-yildiz-a-paris_AV-202612300324.html",
+  "fee": null,
+  "published": "2026-12-30T12:51:29+00:00"
+ },
+ {
   "id": "d92c73b296f0",
   "title": "Nach Fink-Verpflichtung: Weitere Veränderungen im KSC-Trainerteam",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://football-italia.net/report-andre-ready-for-napoli-rao-recalled/",
   "fee": null,
   "published": "2026-12-22T17:42:25+00:00"
- },
- {
-  "id": "3164a31c09cc",
-  "title": "Winterwechsel für Top-Torjäger Otto? Berater \"meldet sich nur, wenn ernsthaftes Interesse da ist\"",
-  "player": null,
-  "title_ko": "최고의 득점자인 오토의 겨울 이적? 에이전트 \"진지한 관심이 있을 때만 연락합니다\"",
-  "league": "SERIEA",
-  "status": "rumor",
-  "lv": 3,
-  "src": "kicker Fussball (DE)",
-  "url": "https://www.kicker.de/winterwechsel-fuer-top-torjaeger-otto-berater-meldet-sich-nur-wenn-ernsthaftes-interesse-da-ist-1283669/artikel#omrss",
-  "fee": null,
-  "published": "2026-12-22T17:10:07+00:00"
  }
 ]
