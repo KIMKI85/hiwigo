@@ -1,5 +1,18 @@
 [
  {
+  "id": "3c2eaf89184c",
+  "title": "Cooper wechselt für Rekord-Ablöse nach Seattle",
+  "player": null,
+  "title_ko": "쿠퍼, 사상 최고 이적료로 시애틀 이적",
+  "league": "BUND",
+  "status": "rumor",
+  "lv": 3,
+  "src": "kicker Fussball (DE)",
+  "url": "https://www.kicker.de/cooper-wechselt-fuer-rekord-abloese-nach-seattle-1285072/artikel#omrss",
+  "fee": null,
+  "published": "2026-12-30T16:43:28+00:00"
+ },
+ {
   "id": "ace6e2397d78",
   "title": "Juventus injury news: Thuram targets mid-January return to training",
   "player": "Khéphren Thuram",
@@ -1285,18 +1298,5 @@
   "url": "https://www.skysports.com/football/news/12040/13626922/man-utd-make-espanyol-striker-roberto-fernandez-a-leading-transfer-target-in-january-window-paper-talk",
   "fee": null,
   "published": "2026-12-22T22:51:00+00:00"
- },
- {
-  "id": "4f158a29073f",
-  "title": "Man Utd consider move for England striker Toney",
-  "player": "Ivan Toney",
-  "title_ko": "맨유, 잉글랜드 공격수 토니 영입 고려",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 3,
-  "src": "BBC Sport Football",
-  "url": "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o?at_medium=RSS&at_campaign=rss",
-  "fee": null,
-  "published": "2026-12-22T19:46:42+00:00"
  }
 ]
