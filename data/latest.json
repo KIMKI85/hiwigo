@@ -1,5 +1,18 @@
 [
  {
+  "id": "4d61bb97f458",
+  "title": "Today’s Papers – Donnarumma closer to Inter, Chiesa wants Roma move",
+  "player": "Sport Calha",
+  "title_ko": "오늘의 신문 – 돈나룸마, 인터밀란 이적에 한 걸음 더 가까워져. 키에사, 로마 이적을 원해",
+  "league": "SERIEA",
+  "status": "rumor",
+  "lv": 2,
+  "src": "Football Italia",
+  "url": "https://football-italia.net/todays-papers-donnarumma-inter-chiesa-roma/",
+  "fee": null,
+  "published": "2026-12-30T08:21:29+00:00"
+ },
+ {
   "id": "2d19469a0a21",
   "title": "Donnarumma dropped & Leeds move into top four",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o?at_medium=RSS&at_campaign=rss",
   "fee": null,
   "published": "2026-12-22T13:27:14+00:00"
- },
- {
-  "id": "2538761d67bb",
-  "title": "Roma eye Tottenham and Man Utd defenders as Chelsea attacker remains top target",
-  "player": "Il Corriere",
-  "title_ko": "첼시 공격수가 여전히 최우선 영입 대상인 가운데, AS로마가 토트넘과 맨유의 수비수를 주시하고 있습니다.",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 2,
-  "src": "Football Italia",
-  "url": "https://football-italia.net/roma-tottenham-man-utd-chelsea-top-target/",
-  "fee": null,
-  "published": "2026-12-22T12:40:26+00:00"
  }
 ]
