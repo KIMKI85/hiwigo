@@ -1,5 +1,18 @@
 [
  {
+  "id": "7f6c4e86534f",
+  "title": "Donnarumma’s Man City benching fuels Inter transfer speculation in Italy",
+  "player": "Gianluigi Donnarumma",
+  "title_ko": "돈나룸마의 맨체스터 시티 벤치행으로 이탈리아에서 인터밀란 이적설이 고조",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 2,
+  "src": "Football Italia",
+  "url": "https://football-italia.net/donnarumma-man-city-benching-fuels-inter-links/",
+  "fee": null,
+  "published": "2026-12-30T11:59:42+00:00"
+ },
+ {
   "id": "eb60d9554364",
   "title": "Video: André leaves Brazil for Napoli medical",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://www.theguardian.com/football/2026/dec/22/sam-kerr-rejoins-chelsea-from-gotham-fc-in-shock-transfer-deal",
   "fee": null,
   "published": "2026-12-22T16:32:04+00:00"
- },
- {
-  "id": "72ab7f5139d2",
-  "title": "Club legend Kerr returns to sign for Chelsea",
-  "player": "Sam Kerr",
-  "title_ko": "클럽의 전설 커가 첼시와 계약을 맺고 복귀합니다",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 3,
-  "src": "Sky Sports Football",
-  "url": "https://www.skysports.com/football/news/12040/13626862/sam-kerr-chelseas-joint-record-womens-goalscorer-rejoins-on-three-and-a-half-year-deal",
-  "fee": null,
-  "published": "2026-12-22T16:30:00+00:00"
  }
 ]
