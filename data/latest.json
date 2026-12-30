@@ -1,5 +1,18 @@
 [
  {
+  "id": "24fee3e20e10",
+  "title": "Nottingham Forest push for Milan target Araújo and Atalanta’s Éderson",
+  "player": "Maximiliano Araújo",
+  "title_ko": "노팅엄 포레스트, AC밀란의 영입 대상인 아라우호와 아탈란타의 에데르송 영입 추진",
+  "league": "SERIEA",
+  "status": "nego",
+  "lv": 3,
+  "src": "Football Italia",
+  "url": "https://football-italia.net/nottingham-forest-push-for-araujo-ederson/",
+  "fee": null,
+  "published": "2026-12-30T13:33:52+00:00"
+ },
+ {
   "id": "04201a26dd6e",
   "title": "De Rossi already ‘asked for’ Lucca in June as Napoli striker arrives for medical",
   "player": "De Rossi",
@@ -1285,18 +1298,5 @@
   "url": "https://football-italia.net/maradona-medical-team-napoli-death-in-2020/",
   "fee": null,
   "published": "2026-12-22T18:11:10+00:00"
- },
- {
-  "id": "33683660beb5",
-  "title": "Braunschweiger Winter-Transfers? Hoffmann will \"stabiles Gerüst\" ergänzen",
-  "player": null,
-  "title_ko": "브라운슈바이크의 겨울 이적? 호프만 감독은 \"안정적인 팀 구성\"을 보완하고자 합니다",
-  "league": "SERIEA",
-  "status": "rumor",
-  "lv": 3,
-  "src": "kicker Fussball (DE)",
-  "url": "https://www.kicker.de/braunschweiger-winter-transfers-hoffmann-will-stabiles-geruest-ergaenzen-1283443/artikel#omrss",
-  "fee": null,
-  "published": "2026-12-22T18:08:59+00:00"
  }
 ]
