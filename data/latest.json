@@ -1,5 +1,18 @@
 [
  {
+  "id": "eb60d9554364",
+  "title": "Video: André leaves Brazil for Napoli medical",
+  "player": null,
+  "title_ko": "동영상: 안드레, 나폴리 메디컬 테스트를 위해 브라질을 떠남",
+  "league": "SERIEA",
+  "status": "rumor",
+  "lv": 2,
+  "src": "Football Italia",
+  "url": "https://football-italia.net/video-andre-leaves-brazil-for-napoli-medical/",
+  "fee": null,
+  "published": "2026-12-30T11:17:16+00:00"
+ },
+ {
   "id": "6ba71e51be50",
   "title": "Maza, Bellingham, Endrick... les infos mercato du 30 décembre à 12h00",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://www.skysports.com/football/news/12040/13626862/sam-kerr-chelseas-joint-record-womens-goalscorer-rejoins-on-three-and-a-half-year-deal",
   "fee": null,
   "published": "2026-12-22T16:30:00+00:00"
- },
- {
-  "id": "c43346c662a7",
-  "title": "Man Utd consider Toney move as January striker search intensifies",
-  "player": "Ivan Toney",
-  "title_ko": "맨유, 1월 이적 시장에서 스트라이커 영입 경쟁이 치열해지면서 토니 영입을 고려",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 3,
-  "src": "Sky Sports Football",
-  "url": "https://www.skysports.com/football/news/12040/13626854/man-utd-transfer-news-ivan-toney-among-striker-targets-as-united-consider-january-move-for-al-ahli-forward",
-  "fee": null,
-  "published": "2026-12-22T16:00:00+00:00"
  }
 ]
