@@ -39,6 +39,19 @@
   "published": "2026-12-30T18:05:37+00:00"
  },
  {
+  "id": "9f6fb0b804b1",
+  "title": "Man Utd beat Sunderland to move further clear of relegation zone LIVE!",
+  "player": null,
+  "title_ko": "맨유, 선덜랜드를 꺾고 강등권에서 한층 더 멀어지다 라이브!",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "Sky Sports Football",
+  "url": "https://www.skysports.com/football/manchester-united-vs-sunderland/live/559621",
+  "fee": null,
+  "published": "2026-12-30T18:00:00+00:00"
+ },
+ {
   "id": "3c2eaf89184c",
   "title": "Cooper wechselt für Rekord-Ablöse nach Seattle",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://football-italia.net/malen-could-become-romas-highest-paid-player/",
   "fee": null,
   "published": "2026-12-23T11:56:02+00:00"
- },
- {
-  "id": "e009167e0095",
-  "title": "Chelsea decide the best option to replace Sam Kerr … is to sign Sam Kerr",
-  "player": "Sam Kerr",
-  "title_ko": "첼시, 샘 커를 대체할 최선의 선택은... 샘 커 영입이라고 판단",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 3,
-  "src": "Guardian Football",
-  "url": "https://www.theguardian.com/football/2026/dec/23/chelsea-women-sam-kerr-re-signs-gotham-fc-womens-super-league",
-  "fee": null,
-  "published": "2026-12-23T10:00:31+00:00"
  }
 ]
