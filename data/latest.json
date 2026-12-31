@@ -1,5 +1,44 @@
 [
  {
+  "id": "aa0aa23ce3d6",
+  "title": "Yildiz, Thuram, Diallo... les infos mercato du 31 décembre à 13h00",
+  "player": null,
+  "title_ko": "일디즈, 튀랑, 디알로... 12월 31일 오후 1시 이적 시장 소식",
+  "league": "LIGUE1",
+  "status": "rumor",
+  "lv": 3,
+  "src": "RMC Sport (FR)",
+  "url": "https://rmcsport.bfmtv.com/football/transferts/video-yildiz-thuram-diallo-les-infos-mercato-du-31-decembre-a-13h00_VN-202612310320.html",
+  "fee": null,
+  "published": "2026-12-31T12:02:04+00:00"
+ },
+ {
+  "id": "a8bc5cd38aac",
+  "title": "Arsenal's Dowman signs first professional contract",
+  "player": "Arsenal's Dowman",
+  "title_ko": "아스널의 도우먼, 첫 프로 계약 체결",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "BBC Sport Football",
+  "url": "https://www.bbc.co.uk/sport/football/articles/crq55z5j50vjo?at_medium=RSS&at_campaign=rss",
+  "fee": null,
+  "published": "2026-12-31T12:01:21+00:00"
+ },
+ {
+  "id": "cf69e39f4f28",
+  "title": "Dowman signs first professional Arsenal contract after turning 17",
+  "player": "Max Dowman",
+  "title_ko": "도우먼, 17세가 된 후 첫 프로 계약 체결",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "Sky Sports Football",
+  "url": "https://www.skysports.com/football/news/12040/13628835/max-dowman-arsenal-midfielder-signs-first-professional-contract-with-gunners-after-turning-17",
+  "fee": null,
+  "published": "2026-12-31T12:00:00+00:00"
+ },
+ {
   "id": "fc60527a5dc8",
   "title": "Leoni finally earns Premier League debut 16 months on from €35m Parma transfer",
   "player": "Giovanni Leoni",
@@ -1259,44 +1298,5 @@
   "url": "https://www.bbc.co.uk/sport/football/articles/c6x22ywd0p9mo?at_medium=RSS&at_campaign=rss",
   "fee": null,
   "published": "2026-12-23T21:39:20+00:00"
- },
- {
-  "id": "bdbb1d2f6562",
-  "title": "De Roon eager to extend Roma contract beyond 2027",
-  "player": "De Roon",
-  "title_ko": "더 룬, 2027년 이후에도 로마와의 계약 연장 의사 밝혀",
-  "league": "SERIEA",
-  "status": "rumor",
-  "lv": 2,
-  "src": "Football Italia",
-  "url": "https://football-italia.net/de-roon-eager-to-extend-roma-contract-2027/",
-  "fee": null,
-  "published": "2026-12-23T20:33:55+00:00"
- },
- {
-  "id": "780d0ce0fb7b",
-  "title": "Premier League clubs want Thuram, but Inter discussing new contract",
-  "player": "Sky Sports",
-  "title_ko": "프리미어리그 구단들이 튀랑을 원하지만, 인터밀란은 새로운 계약을 논의 중입니다.",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 2,
-  "src": "Football Italia",
-  "url": "https://football-italia.net/premier-league-clubs-want-thuram-inter-deal/",
-  "fee": null,
-  "published": "2026-12-23T17:06:59+00:00"
- },
- {
-  "id": "98d5cdc12fb5",
-  "title": "Abraham has Frosinone medical in €4m deal, as Bologna ready to recall Raimondo",
-  "player": "Paulos Abraham",
-  "title_ko": "아브라함, 400만 유로 이적을 앞두고 프로시노네 메디컬 테스트 진행. 볼로냐는 라이몬도를 복귀시킬 준비 완료",
-  "league": "SERIEA",
-  "status": "rumor",
-  "lv": 2,
-  "src": "Football Italia",
-  "url": "https://football-italia.net/abraham-frosinone-medical-4m-raimondo-bologna/",
-  "fee": "€4M",
-  "published": "2026-12-23T15:27:45+00:00"
  }
 ]
