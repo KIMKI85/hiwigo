@@ -117,6 +117,19 @@
   "published": "2026-12-31T16:14:00+00:00"
  },
  {
+  "id": "ec5a4f330aa9",
+  "title": "OM : “Aucun mouvement au mercato va apporter de la stabilité”, souligne Mokolo",
+  "player": null,
+  "title_ko": null,
+  "league": "LIGUE1",
+  "status": "rumor",
+  "lv": 3,
+  "src": "RMC Sport (FR)",
+  "url": "https://rmcsport.bfmtv.com/football/video-om-aucun-mouvement-au-mercato-va-apporter-de-la-stabilite-souligne-mokolo_VN-202612310451.html",
+  "fee": null,
+  "published": "2026-12-31T15:42:53+00:00"
+ },
+ {
   "id": "30eafdaed8fd",
   "title": "Farke signs new Leeds contract",
   "player": "Daniel Farke",
@@ -1285,18 +1298,5 @@
   "url": "https://www.theguardian.com/football/live/2026/dec/26/boxing-day-buildup-to-premier-league-championship-and-more-matchday-live",
   "fee": null,
   "published": "2026-12-26T09:52:27+00:00"
- },
- {
-  "id": "fc8fcb415d9c",
-  "title": "Serie A stars out of contract in 2027: From Çalhanoğlu to De Bruyne",
-  "player": "De Bruyne",
-  "title_ko": "2027년에 계약이 만료되는 세리에 A 스타: 찰하노을루부터 드 브루인까지",
-  "league": "SERIEA",
-  "status": "rumor",
-  "lv": 2,
-  "src": "Football Italia",
-  "url": "https://football-italia.net/serie-a-stars-out-of-contract-in-2027/",
-  "fee": null,
-  "published": "2026-12-25T19:00:00+00:00"
  }
 ]
