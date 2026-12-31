@@ -1,5 +1,18 @@
 [
  {
+  "id": "fc60527a5dc8",
+  "title": "Leoni finally earns Premier League debut 16 months on from €35m Parma transfer",
+  "player": "Giovanni Leoni",
+  "title_ko": "레오니, 파르마에서 3,500만 유로에 이적한 지 16개월 만에 마침내 프리미어리그 데뷔",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 2,
+  "src": "Football Italia",
+  "url": "https://football-italia.net/leoni-finally-earns-premier-league-debut/",
+  "fee": "€35M",
+  "published": "2026-12-31T10:18:26+00:00"
+ },
+ {
   "id": "53ab8fed8c62",
   "title": "Marcus Thuram vers la Premier League, un jeune attaquant français aussi... Les dix rumeurs mercato du jeud 31 janvier 2026",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://football-italia.net/abraham-frosinone-medical-4m-raimondo-bologna/",
   "fee": "€4M",
   "published": "2026-12-23T15:27:45+00:00"
- },
- {
-  "id": "1b5633560302",
-  "title": "Northampton sign son of former Arsenal midfielder Edu",
-  "player": "Luigi Gaspar",
-  "title_ko": "노샘프턴, 전 아스널 미드필더 에두의 아들 영입",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 3,
-  "src": "BBC Sport Football",
-  "url": "https://www.bbc.co.uk/sport/football/articles/cw5yy01nvrp3o?at_medium=RSS&at_campaign=rss",
-  "fee": null,
-  "published": "2026-12-23T15:02:17+00:00"
  }
 ]
