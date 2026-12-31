@@ -1,5 +1,18 @@
 [
  {
+  "id": "4cb5505e82b7",
+  "title": "Mercato: le Bayern Munich fait le forcing pour Rio Ngumoha, la pépite de Liverpool",
+  "player": null,
+  "title_ko": null,
+  "league": "BUND",
+  "status": "rumor",
+  "lv": 3,
+  "src": "RMC Sport (FR)",
+  "url": "https://rmcsport.bfmtv.com/football/transferts/mercato-le-bayern-munich-fait-le-forcing-pour-rio-ngumoha-la-pepite-de-liverpool_AV-202612310386.html",
+  "fee": null,
+  "published": "2026-12-31T16:30:32+00:00"
+ },
+ {
   "id": "2e894fde0626",
   "title": "Real Madrid agree to sign Gabriel on three-year deal",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://www.skysports.com/football/live-blog/12040/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
   "fee": null,
   "published": "2026-12-25T10:03:00+00:00"
- },
- {
-  "id": "9539878a5ebd",
-  "title": "The Christmas transfer gifts needed in Serie A’s title and European races",
-  "player": null,
-  "title_ko": "세리에 A 우승 및 유럽 대항전 진출을 위해 필요한 크리스마스 이적 선물",
-  "league": "SERIEA",
-  "status": "rumor",
-  "lv": 2,
-  "src": "Football Italia",
-  "url": "https://football-italia.net/christmas-transfer-gifts-serie-a-title-race/",
-  "fee": null,
-  "published": "2026-12-25T10:00:00+00:00"
  }
 ]
