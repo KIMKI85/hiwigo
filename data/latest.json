@@ -1,5 +1,18 @@
 [
  {
+  "id": "b684a75bfb49",
+  "title": "Done deal: Roma have agreement to send Dovbyk to Valencia",
+  "player": null,
+  "title_ko": "계약 체결: 로마, 도브치크를 발렌시아로 임대하기로 합의",
+  "league": "SERIEA",
+  "status": "official",
+  "lv": 4,
+  "src": "Football Italia",
+  "url": "https://football-italia.net/done-deal-roma-valencia-dovbyk-agreement/",
+  "fee": null,
+  "published": "2026-12-31T12:21:53+00:00"
+ },
+ {
   "id": "aa0aa23ce3d6",
   "title": "Yildiz, Thuram, Diallo... les infos mercato du 31 décembre à 13h00",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://football-italia.net/fiorentina-real-madrid-end-mastantuono-loan/",
   "fee": null,
   "published": "2026-12-24T09:30:31+00:00"
- },
- {
-  "id": "949678703a2e",
-  "title": "Man Utd push for January Nunez deal - Thursday's gossip",
-  "player": "Mauricio Pochettino",
-  "title_ko": "맨유, 1월 누녜스 영입 추진 - 목요일 가십",
-  "league": "EPL",
-  "status": "nego",
-  "lv": 4,
-  "src": "BBC Sport Football",
-  "url": "https://www.bbc.co.uk/sport/football/articles/c6x22ywd0p9mo?at_medium=RSS&at_campaign=rss",
-  "fee": null,
-  "published": "2026-12-23T21:39:20+00:00"
  }
 ]
