@@ -1,5 +1,31 @@
 [
  {
+  "id": "24bcdd352204",
+  "title": "\"Il n'y aura pas de folie\": la mise au point de Lorenzi sur le mercato hivernal de l'OM",
+  "player": null,
+  "title_ko": null,
+  "league": "LIGUE1",
+  "status": "rumor",
+  "lv": 3,
+  "src": "RMC Sport (FR)",
+  "url": "https://rmcsport.bfmtv.com/football/clubs/olympique-marseille/transferts/il-n-y-aura-pas-de-folie-la-mise-au-point-de-lorenzi-sur-le-mercato-hivernal-de-l-om_AV-202612310341.html",
+  "fee": null,
+  "published": "2026-12-31T13:23:56+00:00"
+ },
+ {
+  "id": "e3c38a6b87ff",
+  "title": "Max Dowman signs Arsenal contract to 2029 and aims to build on ‘crazy’ start",
+  "player": "Max Dowman",
+  "title_ko": null,
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "Guardian Football",
+  "url": "https://www.theguardian.com/football/2026/dec/31/max-dowman-signs-arsenal-contract-2029-first-professional-deal",
+  "fee": null,
+  "published": "2026-12-31T13:13:57+00:00"
+ },
+ {
   "id": "55b8e06cc2dc",
   "title": "OM : \"Si arrivée il doit y avoir…\", Genesio détaille la stratégie du club sur le mercato hivernal",
   "player": null,
@@ -1272,31 +1298,5 @@
   "url": "https://football-italia.net/mastantuono-agents-fiorentina-madrid-stance/",
   "fee": null,
   "published": "2026-12-24T12:00:00+00:00"
- },
- {
-  "id": "47e9267481bf",
-  "title": "\"En 2027 ou 2028\": la prédiction d'un spécialiste allemand du mercato sur l'avenir de Michael Olise loin du Bayern Munich",
-  "player": null,
-  "title_ko": "\"2027년 또는 2028년에\": 독일 이적 시장 전문가가 미카엘 올리세의 바이에른 뮌헨 이적 가능성에 대해 예측",
-  "league": "BUND",
-  "status": "rumor",
-  "lv": 3,
-  "src": "RMC Sport (FR)",
-  "url": "https://rmcsport.bfmtv.com/football/transferts/en-2027-ou-2028-la-prediction-d-un-specialiste-allemand-du-mercato-sur-l-avenir-de-michael-olise-loin-du-bayern-munich_AV-202612240311.html",
-  "fee": null,
-  "published": "2026-12-24T11:15:05+00:00"
- },
- {
-  "id": "25a5b8b79397",
-  "title": "Scot Prem latest: Gassama signs new long-term Rangers deal",
-  "player": "Scot Prem",
-  "title_ko": "스코틀랜드 프리미어십 최신 소식: 가사마, 레인저스와 새로운 장기 계약 체결",
-  "league": "LIGUE1",
-  "status": "rumor",
-  "lv": 3,
-  "src": "Sky Sports Football",
-  "url": "https://www.skysports.com/football/live-blog/12040/13176154/scottish-premiership-news-transfers-rumours-gossip-and-more",
-  "fee": null,
-  "published": "2026-12-24T10:00:00+00:00"
  }
 ]
