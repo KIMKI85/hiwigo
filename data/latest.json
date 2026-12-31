@@ -1,9 +1,22 @@
 [
  {
+  "id": "30eafdaed8fd",
+  "title": "Farke signs new Leeds contract",
+  "player": "Daniel Farke",
+  "title_ko": "파르크 감독, 리즈와 새 계약 체결",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "Sky Sports Football",
+  "url": "https://www.skysports.com/football/news/12040/13628918/daniel-farke-leeds-manager-signs-new-contract-until-the-summer-of-2029",
+  "fee": null,
+  "published": "2026-12-31T14:00:00+00:00"
+ },
+ {
   "id": "ecb87ee47b47",
   "title": "Report: Inter have not ruled out bringing Donnarumma transfer forward to January",
   "player": "Gianluigi Donnarumma",
-  "title_ko": null,
+  "title_ko": "보도: 인테르, 돈나룸마 영입을 1월로 앞당기는 것을 배제하지 않음",
   "league": "SERIEA",
   "status": "rumor",
   "lv": 2,
@@ -11,6 +24,19 @@
   "url": "https://football-italia.net/report-inter-have-not-ruled-out-donnarumma-jan/",
   "fee": null,
   "published": "2026-12-31T14:00:00+00:00"
+ },
+ {
+  "id": "23b619196f65",
+  "title": "Farke signs new Leeds deal until 2029",
+  "player": "Daniel Farke",
+  "title_ko": "파르케 감독, 2029년까지 리즈와 새 계약 체결",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "BBC Sport Football",
+  "url": "https://www.bbc.co.uk/sport/football/articles/cw244qg6n9d2o?at_medium=RSS&at_campaign=rss",
+  "fee": null,
+  "published": "2026-12-31T13:59:50+00:00"
  },
  {
   "id": "f06bcabbbb28",
@@ -1272,31 +1298,5 @@
   "url": "https://rmcsport.bfmtv.com/football/transferts/mercato-pochettino-demande-des-guerriers-pour-sauver-manchester-united_AV-202612240396.html",
   "fee": null,
   "published": "2026-12-24T14:35:28+00:00"
- },
- {
-  "id": "19bc51d6f867",
-  "title": "Inter target Simakan as Atletico Madrid open door to Le Normand exit",
-  "player": "Mohamed Simakan",
-  "title_ko": "아틀레티코 마드리드가 르 노르망의 이적 가능성을 시사하며, 인터밀란이 시마캉을 영입 대상으로 고려",
-  "league": "LALIGA",
-  "status": "rumor",
-  "lv": 2,
-  "src": "Football Italia",
-  "url": "https://football-italia.net/inter-simakan-atletico-madrid-le-normand-2027/",
-  "fee": null,
-  "published": "2026-12-24T14:00:00+00:00"
- },
- {
-  "id": "0d8800fd7b54",
-  "title": "Richarlison departs Spurs to join Trabzonspor in £10m deal",
-  "player": null,
-  "title_ko": "히샤를리송, 1,000만 파운드에 토트넘을 떠나 트라브존스포르에 합류",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 3,
-  "src": "BBC Sport Football",
-  "url": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss",
-  "fee": "£10M",
-  "published": "2026-12-24T13:10:57+00:00"
  }
 ]
