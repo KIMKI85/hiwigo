@@ -1,5 +1,44 @@
 [
  {
+  "id": "2e894fde0626",
+  "title": "Real Madrid agree to sign Gabriel on three-year deal",
+  "player": null,
+  "title_ko": null,
+  "league": "LALIGA",
+  "status": "rumor",
+  "lv": 3,
+  "src": "BBC Sport Football",
+  "url": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss",
+  "fee": null,
+  "published": "2026-12-31T16:28:02+00:00"
+ },
+ {
+  "id": "e1d63830ae53",
+  "title": "Courtois fehlt Real wochenlang - Deal mit United-Juwel Gabriel vor Vollzug",
+  "player": null,
+  "title_ko": null,
+  "league": "BUND",
+  "status": "rumor",
+  "lv": 3,
+  "src": "kicker Fussball (DE)",
+  "url": "https://www.kicker.de/courtois-fehlt-real-wochenlang-deal-mit-united-juwel-gabriel-vor-vollzug-1285236/artikel#omrss",
+  "fee": null,
+  "published": "2026-12-31T16:24:41+00:00"
+ },
+ {
+  "id": "0142f212d8e3",
+  "title": "Real Madrid agree deal with Man Utd to sign 16-year-old JJ Gabriel",
+  "player": null,
+  "title_ko": null,
+  "league": "EPL",
+  "status": "herewego",
+  "lv": 5,
+  "src": "Sky Sports Football",
+  "url": "https://www.skysports.com/football/news/12040/13628940/jj-gabriel-transfer-news-real-madrid-agree-deal-with-manchester-united-to-sign-16-year-old-starlet",
+  "fee": null,
+  "published": "2026-12-31T16:14:00+00:00"
+ },
+ {
   "id": "30eafdaed8fd",
   "title": "Farke signs new Leeds contract",
   "player": "Daniel Farke",
@@ -1259,44 +1298,5 @@
   "url": "https://football-italia.net/christmas-transfer-gifts-serie-a-title-race/",
   "fee": null,
   "published": "2026-12-25T10:00:00+00:00"
- },
- {
-  "id": "55eb2a49c6e9",
-  "title": "Mercato: Arsenal pourrait revenir à la charge cet hiver pour Vinicius",
-  "player": null,
-  "title_ko": "이적 시장: 아스널이 이번 겨울 비니시우스 영입을 위해 다시 나설 수 있음",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 3,
-  "src": "RMC Sport (FR)",
-  "url": "https://rmcsport.bfmtv.com/football/transferts/mercato-arsenal-pourrait-revenir-a-la-charge-cet-hiver-pour-vinicius_AP-202612250141.html",
-  "fee": null,
-  "published": "2026-12-25T09:27:57+00:00"
- },
- {
-  "id": "4c2532596669",
-  "title": "Atalanta set asking price for Juventus target Bernasconi",
-  "player": "Lorenzo Bernasconi",
-  "title_ko": "아탈란타, 유벤투스의 영입 대상인 베르나스코니의 이적료 책정",
-  "league": "SERIEA",
-  "status": "rumor",
-  "lv": 2,
-  "src": "Football Italia",
-  "url": "https://football-italia.net/atalanta-ask-price-juventus-target-bernasconi/",
-  "fee": null,
-  "published": "2026-12-24T16:00:00+00:00"
- },
- {
-  "id": "cef1fa3c5e0e",
-  "title": "Mercato: Pochettino demande des \"guerriers\" pour sauver Manchester United",
-  "player": null,
-  "title_ko": "이적 시장: 포체티노 감독, 맨체스터 유나이티드를 구하기 위해 '전사'를 요청하다",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 3,
-  "src": "RMC Sport (FR)",
-  "url": "https://rmcsport.bfmtv.com/football/transferts/mercato-pochettino-demande-des-guerriers-pour-sauver-manchester-united_AV-202612240396.html",
-  "fee": null,
-  "published": "2026-12-24T14:35:28+00:00"
  }
 ]

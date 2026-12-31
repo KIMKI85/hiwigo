@@ -1,5 +1,44 @@
 [
  {
+  "id": "2e894fde0626",
+  "title": "Real Madrid agree to sign Gabriel on three-year deal",
+  "player": null,
+  "title_ko": null,
+  "league": "LALIGA",
+  "status": "rumor",
+  "lv": 3,
+  "src": "BBC Sport Football",
+  "url": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss",
+  "fee": null,
+  "published": "2026-12-31T16:28:02+00:00"
+ },
+ {
+  "id": "e1d63830ae53",
+  "title": "Courtois fehlt Real wochenlang - Deal mit United-Juwel Gabriel vor Vollzug",
+  "player": null,
+  "title_ko": null,
+  "league": "BUND",
+  "status": "rumor",
+  "lv": 3,
+  "src": "kicker Fussball (DE)",
+  "url": "https://www.kicker.de/courtois-fehlt-real-wochenlang-deal-mit-united-juwel-gabriel-vor-vollzug-1285236/artikel#omrss",
+  "fee": null,
+  "published": "2026-12-31T16:24:41+00:00"
+ },
+ {
+  "id": "0142f212d8e3",
+  "title": "Real Madrid agree deal with Man Utd to sign 16-year-old JJ Gabriel",
+  "player": null,
+  "title_ko": null,
+  "league": "EPL",
+  "status": "herewego",
+  "lv": 5,
+  "src": "Sky Sports Football",
+  "url": "https://www.skysports.com/football/news/12040/13628940/jj-gabriel-transfer-news-real-madrid-agree-deal-with-manchester-united-to-sign-16-year-old-starlet",
+  "fee": null,
+  "published": "2026-12-31T16:14:00+00:00"
+ },
+ {
   "id": "ecb87ee47b47",
   "title": "Report: Inter have not ruled out bringing Donnarumma transfer forward to January",
   "player": "Gianluigi Donnarumma",
