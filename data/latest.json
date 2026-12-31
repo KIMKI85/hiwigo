@@ -1,5 +1,18 @@
 [
  {
+  "id": "fac3b8d98084",
+  "title": "January transfer window 2027: what every Premier League club wants",
+  "player": "Mikel Arteta",
+  "title_ko": null,
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "Guardian Football",
+  "url": "https://www.theguardian.com/football/2026/dec/31/january-transfer-window-2027-what-every-premier-league-club-wants",
+  "fee": null,
+  "published": "2026-12-31T07:00:46+00:00"
+ },
+ {
   "id": "06edb23bc82d",
   "title": "Besiktas close in on deal for Napoli defender Rrahmani",
   "player": "Amir Rrahmani",
@@ -1285,18 +1298,5 @@
   "url": "https://rmcsport.bfmtv.com/football/transferts/video-thuram-hojbjerg-osimhen-quelles-sont-les-rumeurs-du-mercato-de-ce-23-decembre_VN-202612230370.html",
   "fee": null,
   "published": "2026-12-23T12:10:43+00:00"
- },
- {
-  "id": "5c5495db9a26",
-  "title": "Malen could become Roma’s highest-paid player with new contract to fend off Man United",
-  "player": "Donyell Malen",
-  "title_ko": "말렌, 맨유의 관심을 차단하기 위한 새 계약으로 AS로마 최고 연봉 선수로 등극할 가능성",
-  "league": "SERIEA",
-  "status": "rumor",
-  "lv": 2,
-  "src": "Football Italia",
-  "url": "https://football-italia.net/malen-could-become-romas-highest-paid-player/",
-  "fee": null,
-  "published": "2026-12-23T11:56:02+00:00"
  }
 ]
