@@ -1,5 +1,44 @@
 [
  {
+  "id": "adefbd00d2d7",
+  "title": "Mercato: le PSG veut recruter un joueur offensif, où en est le dossier Yildiz ?",
+  "player": null,
+  "title_ko": null,
+  "league": "LIGUE1",
+  "status": "rumor",
+  "lv": 3,
+  "src": "RMC Sport (FR)",
+  "url": "https://rmcsport.bfmtv.com/football/transferts/mercato-le-psg-veut-recruter-un-joueur-offensif-ou-en-est-le-dossier-yildiz_AV-202612310429.html",
+  "fee": null,
+  "published": "2026-12-31T17:50:57+00:00"
+ },
+ {
+  "id": "63801c9ebab2",
+  "title": "JJ Gabriel seals Real Madrid move as Manchester United get fee and sell-on clause",
+  "player": null,
+  "title_ko": null,
+  "league": "EPL",
+  "status": "official",
+  "lv": 5,
+  "src": "Guardian Football",
+  "url": "https://www.theguardian.com/football/2026/dec/31/jj-gabriel-seals-real-madrid-move-manchester-united-fee-sell-on-clause",
+  "fee": null,
+  "published": "2026-12-31T17:43:10+00:00"
+ },
+ {
+  "id": "c9ce98a6cd57",
+  "title": "Parkinson on setting standards that help Wrexham's Premier League bid",
+  "player": "Phil Parkinson",
+  "title_ko": null,
+  "league": "EPL",
+  "status": "nego",
+  "lv": 4,
+  "src": "Sky Sports Football",
+  "url": "https://www.skysports.com/football/news/12040/13628381/phil-parkinson-discusses-wrexhams-progression-as-welsh-club-try-again-to-pull-off-the-premier-league-dream",
+  "fee": null,
+  "published": "2026-12-31T17:00:00+00:00"
+ },
+ {
   "id": "4cb5505e82b7",
   "title": "Mercato: le Bayern Munich fait le forcing pour Rio Ngumoha, la pépite de Liverpool",
   "player": null,

@@ -1,5 +1,44 @@
 [
  {
+  "id": "adefbd00d2d7",
+  "title": "Mercato: le PSG veut recruter un joueur offensif, où en est le dossier Yildiz ?",
+  "player": null,
+  "title_ko": null,
+  "league": "LIGUE1",
+  "status": "rumor",
+  "lv": 3,
+  "src": "RMC Sport (FR)",
+  "url": "https://rmcsport.bfmtv.com/football/transferts/mercato-le-psg-veut-recruter-un-joueur-offensif-ou-en-est-le-dossier-yildiz_AV-202612310429.html",
+  "fee": null,
+  "published": "2026-12-31T17:50:57+00:00"
+ },
+ {
+  "id": "63801c9ebab2",
+  "title": "JJ Gabriel seals Real Madrid move as Manchester United get fee and sell-on clause",
+  "player": null,
+  "title_ko": null,
+  "league": "EPL",
+  "status": "official",
+  "lv": 5,
+  "src": "Guardian Football",
+  "url": "https://www.theguardian.com/football/2026/dec/31/jj-gabriel-seals-real-madrid-move-manchester-united-fee-sell-on-clause",
+  "fee": null,
+  "published": "2026-12-31T17:43:10+00:00"
+ },
+ {
+  "id": "c9ce98a6cd57",
+  "title": "Parkinson on setting standards that help Wrexham's Premier League bid",
+  "player": "Phil Parkinson",
+  "title_ko": null,
+  "league": "EPL",
+  "status": "nego",
+  "lv": 4,
+  "src": "Sky Sports Football",
+  "url": "https://www.skysports.com/football/news/12040/13628381/phil-parkinson-discusses-wrexhams-progression-as-welsh-club-try-again-to-pull-off-the-premier-league-dream",
+  "fee": null,
+  "published": "2026-12-31T17:00:00+00:00"
+ },
+ {
   "id": "4cb5505e82b7",
   "title": "Mercato: le Bayern Munich fait le forcing pour Rio Ngumoha, la pépite de Liverpool",
   "player": null,
@@ -1259,44 +1298,5 @@
   "url": "https://rmcsport.bfmtv.com/football/transferts/video-vinicius-endrick-rodrygo-quelles-sont-les-rumeurs-du-mercato-de-ce-25-decembre_VN-202612250214.html",
   "fee": null,
   "published": "2026-12-25T13:55:14+00:00"
- },
- {
-  "id": "2894166e2d95",
-  "title": "Arsenal fonce sur Vinicius, Fonseca pioche en Ligue 1, Endrick tient tête au Real... les 10 rumeurs mercato du 25 décembre 2026",
-  "player": null,
-  "title_ko": "아스널, 비니시우스 영입에 박차를 가하다. 폰세카, 리그 1에서 선수 영입. 엔드릭, 레알에 맞서다... 2026년 12월 25일 이적 시장 소문 10가지",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 3,
-  "src": "RMC Sport (FR)",
-  "url": "https://rmcsport.bfmtv.com/football/transferts/arsenal-fonce-sur-vinicius-fonseca-pioche-en-ligue-1-endrick-tient-tete-au-real-les-10-rumeurs-mercato-du-25-decembre-2026_AV-202612250202.html",
-  "fee": null,
-  "published": "2026-12-25T13:04:21+00:00"
- },
- {
-  "id": "fad1eacbefbb",
-  "title": "Top at Christmas: An encouraging sign for Lazio but not a guaranteed Scudetto",
-  "player": null,
-  "title_ko": "크리스마스에 선두: 라치오에게는 고무적인 신호이지만 스쿠데토를 보장하지는 않습니다.",
-  "league": "SERIEA",
-  "status": "rumor",
-  "lv": 2,
-  "src": "Football Italia",
-  "url": "https://football-italia.net/top-of-serie-a-christmas-encouraging-for-lazio/",
-  "fee": null,
-  "published": "2026-12-25T11:00:00+00:00"
- },
- {
-  "id": "ec8c5c917707",
-  "title": "Aston Villa latest: Buendia pens new Villa deal",
-  "player": null,
-  "title_ko": "애스턴 빌라 최신 소식: 부엔디아, 새로운 빌라 계약 체결",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 3,
-  "src": "Sky Sports Football",
-  "url": "https://www.skysports.com/football/live-blog/12040/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-  "fee": null,
-  "published": "2026-12-25T10:03:00+00:00"
  }
 ]
