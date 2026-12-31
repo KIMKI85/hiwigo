@@ -1,9 +1,22 @@
 [
  {
+  "id": "f5e33debc18a",
+  "title": "Five great Premier League free transfers, from Gullit to Okocha",
+  "player": "With Dominic Calvert-Lewin",
+  "title_ko": "굴리트부터 오코차까지, 프리미어리그의 5대 자유 계약 이적",
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "Guardian Football",
+  "url": "https://www.theguardian.com/football/2026/dec/31/five-great-premier-league-free-signings",
+  "fee": null,
+  "published": "2026-12-31T18:00:02+00:00"
+ },
+ {
   "id": "adefbd00d2d7",
   "title": "Mercato: le PSG veut recruter un joueur offensif, où en est le dossier Yildiz ?",
   "player": null,
-  "title_ko": null,
+  "title_ko": "이적 시장: PSG가 공격수를 영입하고자 합니다. 윌리즈 영입 건은 어떻게 진행되고 있나요?",
   "league": "LIGUE1",
   "status": "rumor",
   "lv": 3,
@@ -16,7 +29,7 @@
   "id": "63801c9ebab2",
   "title": "JJ Gabriel seals Real Madrid move as Manchester United get fee and sell-on clause",
   "player": null,
-  "title_ko": null,
+  "title_ko": "맨체스터 유나이티드가 이적료와 셀온 조항을 확보하며 JJ 가브리엘의 레알 마드리드 이적을 확정하다",
   "league": "EPL",
   "status": "official",
   "lv": 5,
@@ -29,7 +42,7 @@
   "id": "c9ce98a6cd57",
   "title": "Parkinson on setting standards that help Wrexham's Premier League bid",
   "player": "Phil Parkinson",
-  "title_ko": null,
+  "title_ko": "렉섬의 프리미어리그 진출에 도움이 되는 기준을 설정하는 것에 대한 파킨슨 감독의 의견",
   "league": "EPL",
   "status": "nego",
   "lv": 4,
@@ -1285,18 +1298,5 @@
   "url": "https://www.skysports.com/football/news/12040/13627396/man-utd-want-to-reunite-mauricio-pochettino-and-folarin-balogun-with-crystal-palace-star-jean-philippe-mateta-very-open-to-joining-paper-talk",
   "fee": null,
   "published": "2026-12-25T16:35:00+00:00"
- },
- {
-  "id": "063c5b1e5a41",
-  "title": "Vinicius, Endrick, Rodrygo...Quelles sont les rumeurs du mercato de ce 25 décembre ?",
-  "player": null,
-  "title_ko": "비니시우스, 엔드릭, 호드리구... 12월 25일 이적 시장 소식은 무엇인가요?",
-  "league": "LIGUE1",
-  "status": "rumor",
-  "lv": 3,
-  "src": "RMC Sport (FR)",
-  "url": "https://rmcsport.bfmtv.com/football/transferts/video-vinicius-endrick-rodrygo-quelles-sont-les-rumeurs-du-mercato-de-ce-25-decembre_VN-202612250214.html",
-  "fee": null,
-  "published": "2026-12-25T13:55:14+00:00"
  }
 ]
