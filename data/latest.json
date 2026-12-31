@@ -1,5 +1,18 @@
 [
  {
+  "id": "ecb87ee47b47",
+  "title": "Report: Inter have not ruled out bringing Donnarumma transfer forward to January",
+  "player": "Gianluigi Donnarumma",
+  "title_ko": null,
+  "league": "SERIEA",
+  "status": "rumor",
+  "lv": 2,
+  "src": "Football Italia",
+  "url": "https://football-italia.net/report-inter-have-not-ruled-out-donnarumma-jan/",
+  "fee": null,
+  "published": "2026-12-31T14:00:00+00:00"
+ },
+ {
   "id": "f06bcabbbb28",
   "title": "Mercato: \"On se doit de respecter des engagements\", Genesio rappelle les contraintes de l'OM sous la pression de la DNCG",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss",
   "fee": "£10M",
   "published": "2026-12-24T13:10:57+00:00"
- },
- {
-  "id": "a55d57441d4d",
-  "title": "Report Inter plot Donnarumma move as Man City exit expected in 2027",
-  "player": "Gianluigi Donnarumma",
-  "title_ko": "인터밀란, 돈나룸마 영입 계획 보도... 맨시티는 2027년 이적 예상",
-  "league": "SERIEA",
-  "status": "rumor",
-  "lv": 2,
-  "src": "Football Italia",
-  "url": "https://football-italia.net/report-inter-donnarumma-man-city-exit-2027/",
-  "fee": null,
-  "published": "2026-12-24T12:36:22+00:00"
  }
 ]
