@@ -1,5 +1,18 @@
 [
  {
+  "id": "55b8e06cc2dc",
+  "title": "OM : \"Si arrivée il doit y avoir…\", Genesio détaille la stratégie du club sur le mercato hivernal",
+  "player": null,
+  "title_ko": null,
+  "league": "LIGUE1",
+  "status": "rumor",
+  "lv": 3,
+  "src": "RMC Sport (FR)",
+  "url": "https://rmcsport.bfmtv.com/football/ligue-1/video-om-si-arrivee-il-doit-y-avoir-genesio-detaille-la-strategie-du-club-sur-le-mercato-hivernal_VN-202612310333.html",
+  "fee": null,
+  "published": "2026-12-31T13:01:09+00:00"
+ },
+ {
   "id": "b16cb013e100",
   "title": "OM: mercato, polémique Abdallah, déplacement à Brest... les mises au point de Genesio",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://www.skysports.com/football/live-blog/12040/13176154/scottish-premiership-news-transfers-rumours-gossip-and-more",
   "fee": null,
   "published": "2026-12-24T10:00:00+00:00"
- },
- {
-  "id": "618a7502ae80",
-  "title": "Olise au Real en 2027, le PSG sur une nouvelle piste en Serie A... Les 10 rumeurs mercato du 24 décembre 2026",
-  "player": null,
-  "title_ko": "2027년 레알 마드리드로 이적하는 올리세, 세리에 A의 새로운 타깃을 노리는 PSG... 2026년 12월 24일 이적시장 소식 10가지",
-  "league": "LIGUE1",
-  "status": "rumor",
-  "lv": 3,
-  "src": "RMC Sport (FR)",
-  "url": "https://rmcsport.bfmtv.com/football/transferts/olise-au-real-en-2027-le-psg-sur-une-nouvelle-piste-en-serie-a-les-10-rumeurs-mercato-du-24-decembre-2026_AV-202612240241.html",
-  "fee": null,
-  "published": "2026-12-24T09:53:04+00:00"
  }
 ]
