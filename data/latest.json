@@ -1,5 +1,18 @@
 [
  {
+  "id": "b84ff9c754ff",
+  "title": "Zurück in der 2. Liga: Teuchert wechselt nach Darmstadt",
+  "player": null,
+  "title_ko": "2부 리그로 복귀: 토이허트, 다름슈타트로 이적",
+  "league": "BUND",
+  "status": "rumor",
+  "lv": 3,
+  "src": "kicker Fussball (DE)",
+  "url": "https://www.kicker.de/zurueck-in-der-2-liga-teuchert-wechselt-nach-darmstadt-1250864/artikel#omrss",
+  "fee": null,
+  "published": "2027-01-01T11:19:03+00:00"
+ },
+ {
   "id": "ff8cb2ff3c80",
   "title": "Three players to watch for potential free Serie A transfers in 2027",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://rmcsport.bfmtv.com/football/transferts/video-vinicius-olise-mateta-les-5-infos-mercato-du-26-decembre_VN-202612260180.html",
   "fee": null,
   "published": "2026-12-26T16:08:02+00:00"
- },
- {
-  "id": "cc09cc18350a",
-  "title": "Pochettino wants Man Utd players to ignore transfer rumours",
-  "player": "Mauricio Pochettino",
-  "title_ko": "포체티노 감독, 맨유 선수들에게 이적설 무시하라고 당부",
-  "league": "EPL",
-  "status": "rumor",
-  "lv": 3,
-  "src": "BBC Sport Football",
-  "url": "https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o?at_medium=RSS&at_campaign=rss",
-  "fee": null,
-  "published": "2026-12-26T15:56:53+00:00"
  }
 ]
