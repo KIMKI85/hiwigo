@@ -208,6 +208,19 @@
   "published": "2026-12-31T16:14:00+00:00"
  },
  {
+  "id": "96e67c93b179",
+  "title": "VfB bricht Arevalo-Leihe ab - Bayern spricht mit Liverpool wegen Ngumoha",
+  "player": null,
+  "title_ko": "VfB가 아레발로 임대 계약을 해지합니다 - 바이에른이 응우모하 영입을 위해 리버풀과 협상 중입니다",
+  "league": "BUND",
+  "status": "rumor",
+  "lv": 3,
+  "src": "kicker Bundesliga (DE)",
+  "url": "https://www.kicker.de/transferticker-953155/artikel#omrss",
+  "fee": null,
+  "published": "2026-12-31T16:02:49+00:00"
+ },
+ {
   "id": "ec5a4f330aa9",
   "title": "OM : “Aucun mouvement au mercato va apporter de la stabilité”, souligne Mokolo",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://www.skysports.com/football/ipswich-town-vs-brentford/report/559610",
   "fee": null,
   "published": "2026-12-26T17:05:00+00:00"
- },
- {
-  "id": "8cfbdebb86e9",
-  "title": "Vinicius, Olise, Mateta… les 5 infos mercato du 26 décembre",
-  "player": null,
-  "title_ko": "비니시우스, 올리세, 마테타… 12월 26일 이적 시장 소식 5가지",
-  "league": "LIGUE1",
-  "status": "rumor",
-  "lv": 3,
-  "src": "RMC Sport (FR)",
-  "url": "https://rmcsport.bfmtv.com/football/transferts/video-vinicius-olise-mateta-les-5-infos-mercato-du-26-decembre_VN-202612260180.html",
-  "fee": null,
-  "published": "2026-12-26T16:08:02+00:00"
  }
 ]
