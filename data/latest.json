@@ -1,5 +1,18 @@
 [
  {
+  "id": "b52d18cd4023",
+  "title": "Transfer window opens, full EFL programme, Premier League news and more: football – live",
+  "player": null,
+  "title_ko": null,
+  "league": "EPL",
+  "status": "rumor",
+  "lv": 3,
+  "src": "Guardian Football",
+  "url": "https://www.theguardian.com/football/live/2027/jan/01/transfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live",
+  "fee": null,
+  "published": "2027-01-01T09:17:44+00:00"
+ },
+ {
   "id": "9de6e1db7aba",
   "title": "Alexis Sanchez bientôt libre, une lessive hivernale à Rennes et les conséquences de la blessure d’Endrick…Les dix rumeurs mercato du vendredi 1er janvier 2027",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://www.skysports.com/football/fulham-vs-brighton-and-hove-albion/live/559608",
   "fee": null,
   "published": "2026-12-26T12:51:00+00:00"
- },
- {
-  "id": "2e105df82b58",
-  "title": "Alexander-Arnold linked with Bayern move - Saturday's gossip",
-  "player": "Trent Alexander-Arnold",
-  "title_ko": "알렉산더-아놀드, 바이에른 이적설 - 토요일 가십",
-  "league": "BUND",
-  "status": "rumor",
-  "lv": 3,
-  "src": "BBC Sport Football",
-  "url": "https://www.bbc.co.uk/sport/football/articles/cmgrrwdljenno?at_medium=RSS&at_campaign=rss",
-  "fee": null,
-  "published": "2026-12-26T12:17:02+00:00"
  }
 ]
