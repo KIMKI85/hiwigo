@@ -1,5 +1,18 @@
 [
  {
+  "id": "63507d1324cb",
+  "title": "Nouveau souffle, première de Regragui en Ligue 1 et mercato: ce qui attend le Stade Rennais pour démarrer 2027",
+  "player": null,
+  "title_ko": null,
+  "league": "LIGUE1",
+  "status": "rumor",
+  "lv": 3,
+  "src": "RMC Sport (FR)",
+  "url": "https://rmcsport.bfmtv.com/football/ligue-1/nouveau-souffle-premiere-de-regragui-en-ligue-1-et-mercato-ce-qui-attend-le-stade-rennais-pour-demarrer-2027_AV-202701010289.html",
+  "fee": null,
+  "published": "2027-01-01T16:45:18+00:00"
+ },
+ {
   "id": "ab666f18d511",
   "title": "Kvara, Coutinho, Van Dijk… Les transferts records du mercato d'hiver",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://www.kicker.de/united-coach-pochettino-ueber-moegliche-winter-transfers-natuerlich-bemuehen-wir-uns-1284335/video#omrss",
   "fee": null,
   "published": "2026-12-27T10:02:59+00:00"
- },
- {
-  "id": "7c5220f2a544",
-  "title": "Mercato: Marcus Rashford dans le viseur du Bayern? Manchester United pose ses conditions",
-  "player": null,
-  "title_ko": "이적 시장: 바이에른이 마커스 래시포드를 노리고 있나? 맨체스터 유나이티드가 조건을 제시하다",
-  "league": "BUND",
-  "status": "rumor",
-  "lv": 3,
-  "src": "RMC Sport (FR)",
-  "url": "https://rmcsport.bfmtv.com/football/transferts/mercato-marcus-rashford-dans-le-viseur-du-bayern-manchester-united-pose-ses-conditions_AV-202612260237.html",
-  "fee": null,
-  "published": "2026-12-26T21:04:40+00:00"
  }
 ]
