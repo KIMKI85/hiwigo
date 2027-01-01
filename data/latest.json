@@ -1,5 +1,18 @@
 [
  {
+  "id": "210924a53d16",
+  "title": "Transfer fix: Union holt Selke zurück nach Deutschland",
+  "player": null,
+  "title_ko": "이적 확정: 우니온 베를린, 젤케를 독일로 데려옴",
+  "league": "BUND",
+  "status": "rumor",
+  "lv": 3,
+  "src": "kicker Bundesliga (DE)",
+  "url": "https://www.kicker.de/transfer-fix-union-holt-selke-zurueck-nach-deutschland-1285337/artikel#omrss",
+  "fee": null,
+  "published": "2027-01-01T19:07:17+00:00"
+ },
+ {
   "id": "63507d1324cb",
   "title": "Nouveau souffle, première de Regragui en Ligue 1 et mercato: ce qui attend le Stade Rennais pour démarrer 2027",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://rmcsport.bfmtv.com/football/transferts/deja-un-pretendant-pour-donnarumma-porte-fermee-pour-balde-vers-un-pret-de-ben-seghir-les-10-rumeurs-mercato-du-27-decembre-2026_AV-202612270112.html",
   "fee": null,
   "published": "2026-12-27T10:55:17+00:00"
- },
- {
-  "id": "d8f1301a0f91",
-  "title": "United-Coach Pochettino über mögliche Winter-Transfers: \"Natürlich bemühen wir uns\"",
-  "player": null,
-  "title_ko": "맨유의 포체티노 감독, 겨울 이적 가능성에 대해: \"물론 노력하고 있습니다\"",
-  "league": "SERIEA",
-  "status": "rumor",
-  "lv": 3,
-  "src": "kicker Fussball (DE)",
-  "url": "https://www.kicker.de/united-coach-pochettino-ueber-moegliche-winter-transfers-natuerlich-bemuehen-wir-uns-1284335/video#omrss",
-  "fee": null,
-  "published": "2026-12-27T10:02:59+00:00"
  }
 ]
