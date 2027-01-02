@@ -1,5 +1,18 @@
 [
  {
+  "id": "5d4fab23561b",
+  "title": "Endrick transfer ruled out for Milan after serious injury diagnosis",
+  "player": null,
+  "title_ko": "엔드릭, 심각한 부상 진단으로 밀란 이적 불발",
+  "league": "SERIEA",
+  "status": "rumor",
+  "lv": 2,
+  "src": "Football Italia",
+  "url": "https://football-italia.net/endrick-transfer-ruled-out-for-milan/",
+  "fee": null,
+  "published": "2027-01-02T10:08:22+00:00"
+ },
+ {
   "id": "6aa34f0fac10",
   "title": "Brighton v Manchester United buildup, transfer news and more – matchday live",
   "player": "Mail Dominic",
@@ -1285,18 +1298,5 @@
   "url": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo?at_medium=RSS&at_campaign=rss",
   "fee": null,
   "published": "2026-12-27T18:24:04+00:00"
- },
- {
-  "id": "69490c9a5865",
-  "title": "Report: Lazio and Napoli eye Newcastle winger Touré on loan",
-  "player": "Bazoumana Touré",
-  "title_ko": "보도: 라치오와 나폴리, 뉴캐슬 윙어 투레 임대 영입 검토",
-  "league": "SERIEA",
-  "status": "rumor",
-  "lv": 2,
-  "src": "Football Italia",
-  "url": "https://football-italia.net/lazio-and-napoli-eye-newcastle-winger-toure/",
-  "fee": null,
-  "published": "2026-12-27T18:00:00+00:00"
  }
 ]
