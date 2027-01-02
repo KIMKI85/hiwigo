@@ -1,5 +1,44 @@
 [
  {
+  "id": "04f6ce8937f1",
+  "title": "Mercato: Thauvin révèle avoir repoussé \"des offres\" cet hiver pour rester à Lens",
+  "player": null,
+  "title_ko": "이적 시장: 토뱅, 랑스에 남기 위해 올겨울 \"이적 제안\"을 거절했다고 밝혀",
+  "league": "LIGUE1",
+  "status": "rumor",
+  "lv": 3,
+  "src": "RMC Sport (FR)",
+  "url": "https://rmcsport.bfmtv.com/football/clubs/rc-lens/mercato-thauvin-revele-avoir-repousse-des-offres-cet-hiver-pour-rester-a-lens_AV-202701020193.html",
+  "fee": null,
+  "published": "2027-01-02T13:52:45+00:00"
+ },
+ {
+  "id": "82b762864dfe",
+  "title": "Bayern-Talent Dalpiaz wechselt nach Magdeburg",
+  "player": null,
+  "title_ko": "바이에른의 유망주 달피아츠, 마그데부르크로 이적",
+  "league": "BUND",
+  "status": "rumor",
+  "lv": 3,
+  "src": "kicker Fussball (DE)",
+  "url": "https://www.kicker.de/bayern-talent-dalpiaz-wechselt-nach-magdeburg-1285454/artikel#omrss",
+  "fee": null,
+  "published": "2027-01-02T13:51:57+00:00"
+ },
+ {
+  "id": "3c2a9b778ee8",
+  "title": "Mercato Lens : “On a eu des offres et on les a refusées”, Thauvin écarte les rumeurs de départ",
+  "player": null,
+  "title_ko": "이적 시장 랑스: \"제안을 받았지만 거절했습니다.\" 토뱅, 이적설 일축",
+  "league": "LIGUE1",
+  "status": "rumor",
+  "lv": 3,
+  "src": "RMC Sport (FR)",
+  "url": "https://rmcsport.bfmtv.com/football/transferts/video-mercato-lens-on-a-eu-des-offres-et-on-les-a-refusees-thauvin-ecarte-les-rumeurs-de-depart_VN-202701020192.html",
+  "fee": null,
+  "published": "2027-01-02T13:50:10+00:00"
+ },
+ {
   "id": "b3fbb84d4dd9",
   "title": "Viktoria holt \"Wunschspieler\" Milligramm per Leihe aus Paderborn",
   "player": null,
@@ -1259,44 +1298,5 @@
   "url": "https://football-italia.net/lecce-unveil-emoational-calabro-no-gps-here/",
   "fee": null,
   "published": "2026-12-28T13:06:50+00:00"
- },
- {
-  "id": "9fad2533665c",
-  "title": "La Juve surveille Hojbjerg, nouvelle piste pour le PSG... les 10 rumeurs mercato du 28 décembre 2026",
-  "player": null,
-  "title_ko": "유벤투스가 회비에르를 주시하고, PSG의 새로운 영입 후보... 2026년 12월 28일 이적 시장 소식 10가지",
-  "league": "SERIEA",
-  "status": "rumor",
-  "lv": 3,
-  "src": "RMC Sport (FR)",
-  "url": "https://rmcsport.bfmtv.com/football/transferts/la-juve-surveille-hojbjerg-nouvelle-piste-pour-le-psg-les-10-rumeurs-mercato-du-28-decembre-2026_AV-202612280300.html",
-  "fee": null,
-  "published": "2026-12-28T13:06:46+00:00"
- },
- {
-  "id": "91a52845ed9c",
-  "title": "Pourquoi le mercato d'hiver ouvre ce lundi en Italie, plusieurs jours avant les autres championnats",
-  "player": null,
-  "title_ko": "이적 시장이 왜 이탈리아에서는 다른 리그보다 며칠 앞선 월요일에 열리는가?",
-  "league": "LIGUE1",
-  "status": "rumor",
-  "lv": 3,
-  "src": "RMC Sport (FR)",
-  "url": "https://rmcsport.bfmtv.com/football/transferts/pourquoi-le-mercato-d-hiver-ouvre-ce-lundi-en-italie-plusieurs-jours-avant-les-autres-championnats_AV-202612280290.html",
-  "fee": null,
-  "published": "2026-12-28T12:22:17+00:00"
- },
- {
-  "id": "1fbea00e5309",
-  "title": "Roma’s January transfer plans hinge on Chelsea decisions",
-  "player": "Alejandro Garnacho",
-  "title_ko": "로마의 1월 이적 계획은 첼시의 결정에 달려 있습니다.",
-  "league": "SERIEA",
-  "status": "rumor",
-  "lv": 2,
-  "src": "Football Italia",
-  "url": "https://football-italia.net/roma-january-transfer-plans-hinge-chelsea/",
-  "fee": null,
-  "published": "2026-12-28T11:32:46+00:00"
  }
 ]
