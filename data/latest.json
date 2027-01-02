@@ -1,5 +1,18 @@
 [
  {
+  "id": "a4ba33ec0170",
+  "title": "Mercato: Liam Rosenior répond aux rumeurs Kevin De Bruyne au Paris FC",
+  "player": null,
+  "title_ko": "이적 시장: 리암 로제니어가 파리 FC의 케빈 더 브뤼네 영입설에 답하다",
+  "league": "LIGUE1",
+  "status": "rumor",
+  "lv": 3,
+  "src": "RMC Sport (FR)",
+  "url": "https://rmcsport.bfmtv.com/football/ligue-1/mercato-liam-rosenior-repond-aux-rumeurs-kevin-de-bruyne-au-paris-fc_AN-202701020207.html",
+  "fee": null,
+  "published": "2027-01-02T14:41:54+00:00"
+ },
+ {
   "id": "4ed2bdbd0149",
   "title": "OL : Niakhaté, attaquant… la mise au point de Vicens sur le mercato lyonnais",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://football-italia.net/napoli-manna-invite-besiktas-rrahmani-politano/",
   "fee": null,
   "published": "2026-12-28T17:07:40+00:00"
- },
- {
-  "id": "3db8ab1aa39b",
-  "title": "Manchester United reject Dorgu and Zirkzee loan proposals from Juventus and Como",
-  "player": "Patrick Dorgu",
-  "title_ko": "맨체스터 유나이티드, 유벤투스와 코모의 도르구 및 지르크지 임대 제안 거절",
-  "league": "SERIEA",
-  "status": "rumor",
-  "lv": 2,
-  "src": "Football Italia",
-  "url": "https://football-italia.net/manchester-united-reject-dorgu-zirkzee-loan/",
-  "fee": null,
-  "published": "2026-12-28T15:32:48+00:00"
  }
 ]
