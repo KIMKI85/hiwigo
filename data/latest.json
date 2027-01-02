@@ -1,5 +1,18 @@
 [
  {
+  "id": "4e66007f4977",
+  "title": "PSG: mercato, objectifs pour 2027... revivez la conférence de presse de Luis Enrique avant Lens",
+  "player": null,
+  "title_ko": null,
+  "league": "LIGUE1",
+  "status": "rumor",
+  "lv": 3,
+  "src": "RMC Sport (FR)",
+  "url": "https://rmcsport.bfmtv.com/football/clubs/paris-saint-germain/direct-psg-suivez-la-conference-de-presse-de-luis-enrique-avant-le-match-contre-lens_LS-202701020114.html",
+  "fee": null,
+  "published": "2027-01-02T12:33:36+00:00"
+ },
+ {
   "id": "3b6a52b2f783",
   "title": "Mercato PSG : “Difficile de trouver des joueurs capables de performer ici”, reconnaît Luis Enrique",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://rmcsport.bfmtv.com/football/transferts/mercato-la-juventus-dement-des-contacts-avec-le-psg-pour-kenan-yildiz_AV-202612280190.html",
   "fee": null,
   "published": "2026-12-28T09:06:55+00:00"
- },
- {
-  "id": "6cd7fb1e1697",
-  "title": "De Bruyne misses Napoli training as PSV agreement nears",
-  "player": "De Bruyne",
-  "title_ko": "PSV와의 계약이 임박한 드 브라위너, 나폴리 훈련 불참",
-  "league": "SERIEA",
-  "status": "rumor",
-  "lv": 2,
-  "src": "Football Italia",
-  "url": "https://football-italia.net/de-bruyne-misses-napoli-training-psv-agreement/",
-  "fee": null,
-  "published": "2026-12-28T09:01:08+00:00"
  }
 ]
