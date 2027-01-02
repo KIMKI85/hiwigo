@@ -1,5 +1,18 @@
 [
  {
+  "id": "ee9c7cc99a62",
+  "title": "Mercato: viré par l'OL pour raisons disciplinaires, Zekovic devrait rebondir à Monaco",
+  "player": null,
+  "title_ko": null,
+  "league": "LIGUE1",
+  "status": "rumor",
+  "lv": 3,
+  "src": "RMC Sport (FR)",
+  "url": "https://rmcsport.bfmtv.com/football/transferts/mercato-vire-par-l-ol-pour-raisons-disciplinaires-zekovic-devrait-rebondir-a-monaco_AV-202701020239.html",
+  "fee": null,
+  "published": "2027-01-02T16:28:07+00:00"
+ },
+ {
   "id": "a4ba33ec0170",
   "title": "Mercato: Liam Rosenior répond aux rumeurs Kevin De Bruyne au Paris FC",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://www.bbc.co.uk/sport/football/articles/cqzrrl5lxvlgo?at_medium=RSS&at_campaign=rss",
   "fee": null,
   "published": "2026-12-28T17:25:57+00:00"
- },
- {
-  "id": "9a9dc197c81e",
-  "title": "Napoli director Manna inviting Besiktas bids for Rrahmani and Politano",
-  "player": "Giovanni Manna",
-  "title_ko": "나폴리 단장 마나, 베식타시에 라흐마니와 폴리타노 영입 제안",
-  "league": "SERIEA",
-  "status": "nego",
-  "lv": 3,
-  "src": "Football Italia",
-  "url": "https://football-italia.net/napoli-manna-invite-besiktas-rrahmani-politano/",
-  "fee": null,
-  "published": "2026-12-28T17:07:40+00:00"
  }
 ]
