@@ -1,5 +1,18 @@
 [
  {
+  "id": "420ce195f455",
+  "title": "\"J'aimerais vous donner des infos et vous dire la vérité, mais ce serait mauvais pour le club\": Luis Enrique clarifie la position du PSG sur ce mercato d'hiver",
+  "player": null,
+  "title_ko": null,
+  "league": "LIGUE1",
+  "status": "rumor",
+  "lv": 3,
+  "src": "RMC Sport (FR)",
+  "url": "https://rmcsport.bfmtv.com/football/clubs/paris-saint-germain/j-aimerais-vous-donner-des-infos-et-vous-dire-la-verite-mais-ce-serait-mauvais-pour-le-club-luis-enrique-clarifie-la-position-du-psg-sur-ce-mercato-d-hiver_AV-202701020181.html",
+  "fee": null,
+  "published": "2027-01-02T13:08:24+00:00"
+ },
+ {
   "id": "4e66007f4977",
   "title": "PSG: mercato, objectifs pour 2027... revivez la conférence de presse de Luis Enrique avant Lens",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://rmcsport.bfmtv.com/football/transferts/haaland-plebiscite-messi-toujours-desire-kounde-pas-retenu-les-souhaits-des-fans-du-barca-au-mercato_AV-202612280239.html",
   "fee": null,
   "published": "2026-12-28T10:37:19+00:00"
- },
- {
-  "id": "5c45f5280a5a",
-  "title": "Mercato: la Juventus dément des contacts avec le PSG pour Kenan Yildiz",
-  "player": null,
-  "title_ko": "이적 시장: 유벤투스가 케난 윌디즈와 관련해 PSG와의 접촉을 부인하다",
-  "league": "SERIEA",
-  "status": "rumor",
-  "lv": 3,
-  "src": "RMC Sport (FR)",
-  "url": "https://rmcsport.bfmtv.com/football/transferts/mercato-la-juventus-dement-des-contacts-avec-le-psg-pour-kenan-yildiz_AV-202612280190.html",
-  "fee": null,
-  "published": "2026-12-28T09:06:55+00:00"
  }
 ]
