@@ -1,5 +1,18 @@
 [
  {
+  "id": "3b6a52b2f783",
+  "title": "Mercato PSG : “Difficile de trouver des joueurs capables de performer ici”, reconnaît Luis Enrique",
+  "player": null,
+  "title_ko": null,
+  "league": "LIGUE1",
+  "status": "rumor",
+  "lv": 3,
+  "src": "RMC Sport (FR)",
+  "url": "https://rmcsport.bfmtv.com/football/transferts/video-mercato-psg-difficile-de-trouver-des-joueurs-capables-de-performer-ici-reconnait-luis-enrique_VN-202701020171.html",
+  "fee": null,
+  "published": "2027-01-02T12:21:19+00:00"
+ },
+ {
   "id": "62efa5ed80bb",
   "title": "Yildiz, Cherki, Alisson… les infos mercato du 2 janvier 2027 à 12h",
   "player": null,
@@ -1285,18 +1298,5 @@
   "url": "https://football-italia.net/de-bruyne-misses-napoli-training-psv-agreement/",
   "fee": null,
   "published": "2026-12-28T09:01:08+00:00"
- },
- {
-  "id": "66eef7e13d02",
-  "title": "Mercato : Rashford convoité par le Bayern… un dossier \"pas sur la table\" insiste Pochettino",
-  "player": null,
-  "title_ko": "이적 시장: 바이에른이 라슈포드를 원하지만... 포체티노 감독은 \"협상 테이블에 올라 있지 않다\"고 강조",
-  "league": "BUND",
-  "status": "rumor",
-  "lv": 3,
-  "src": "RMC Sport (FR)",
-  "url": "https://rmcsport.bfmtv.com/football/transferts/video-mercato-rashford-convoite-par-le-bayern-un-dossier-pas-sur-la-table-insiste-pochettino_VN-202612280175.html",
-  "fee": null,
-  "published": "2026-12-28T08:36:17+00:00"
  }
 ]
